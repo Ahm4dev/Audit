@@ -73,7 +73,7 @@ function areaProcs(a){return PROCS.filter(p=>p.src==='acc'&&a.lines.indexOf(p.ac
 function areaRisks(a){return RISKS.filter(r=>r.src==='acc'&&a.lines.indexOf(r.acc)>-1)}
 function areaCtrls(a){return CTRLS.filter(c=>c.src==='acc'&&a.lines.indexOf(c.acc)>-1)}
 XP.a101=function(it,p,ref){const a=CT.areaBy[it.area];const X=AREA_X[a.id]||{};const risks=areaRisks(a),ctls=areaCtrls(a),procs=areaProcs(a);
- const xrisks=(X.rk||[]).map(r=>({id:'x:'+a.id,lv:r[0],sig:r[1].indexOf('S')>-1,fr:r[1].indexOf('F')>-1,as:split(r[2]),d:r[3],src:'مجال',sn:a.ar,href:L('wp/'+encodeURIComponent(a.main))}));
+ const xrisks=(X.rk||[]).map(r=>({id:'x:'+a.id,lv:r[0],sig:r[1].indexOf('S')>-1,fr:r[1].indexOf('F')>-1,as:split(r[2]),d:r[3],src:'مجال',sn:a.ar,href:'wp/'+encodeURIComponent(a.main)}));
  const stat=a.items.filter(r=>CT.items[r].kind==='tod')[0];
  const sub=(t,b)=>`<h2 class="subh">${t}</h2>${b}`;
  return areaTitleBar(a,ref)+
@@ -81,7 +81,7 @@ XP.a101=function(it,p,ref){const a=CT.areaBy[it.area];const X=AREA_X[a.id]||{};c
  sub('٢) تقييم مخاطر التحريف الجوهري حسب التأكيد',rmmMatrix(a))+
  `<h3>مخاطر من مكتبة المجال <span class="cnt">${risks.length+xrisks.length}</span></h3>`+riskTable(xrisks.concat(risks))+
  `<h3>مخاطر إضافية حددها الفريق</h3>`+cgReg(ref,'crk',CRK_SPEC)+
- sub('٣) الضوابط ذات الصلة',ctls.length||(X.ctl||[]).length?ctrlTable(ctls.concat((X.ctl||[]).map((c,i)=>({id:a.id+'-X'+(i+1),d:c,src:'acc',risk:'',ty:'',na:'',fq:'',as:[],test:'',sn:a.ar,href:L('wp/'+encodeURIComponent(a.main))}))) ):'<p class="mut">لا ضوابط معرّفة في المكتبة — وثّق فهم الضوابط في B300.</p>')+
+ sub('٣) الضوابط ذات الصلة',ctls.length||(X.ctl||[]).length?ctrlTable(ctls.concat((X.ctl||[]).map((c,i)=>({id:a.id+'-X'+(i+1),d:c,src:'acc',risk:'',ty:'',na:'',fq:'',as:[],test:'',sn:a.ar,href:'wp/'+encodeURIComponent(a.main)}))) ):'<p class="mut">لا ضوابط معرّفة في المكتبة — وثّق فهم الضوابط في B300.</p>')+
  sub('٤) استجابة المراجعة المخططة',`<div class="fgrid"><label>منهج المراجعة المخطط<select class="sel" data-k="wp.${ref}.appr" data-dv="" aria-label="المنهج"${RO()?' disabled':''}>${['','اختبارات جوهرية فقط','اختبارات رقابة + جوهرية (اعتماد على الضوابط)','اختبارات جوهرية موسعة (خطر جوهري)'].map(o=>`<option${G('wp.'+ref+'.appr','')===o?' selected':''}>${esc(o)}</option>`).join('')}</select></label>
  <label class="full">مبررات المنهج (طبيعة وتوقيت ومدى الاختبارات)${edc('wp.'+ref+'.t.apprwhy',{label:'المبررات',ph:'اربط المنهج بنتائج RMM أعلاه وبأهمية الأداء…'})}</label></div>
  <p>${a.items.filter(r=>r!==ref).map(r=>CT.items[r]).filter(Boolean).filter(x=>x.kind!=='query'&&x.kind!=='est').map(x=>`<a class="btn o sm" href="${L('wp/'+encodeURIComponent(x.ref))}">${esc(x.disp)} — ${esc(x.kind==='an'?'تحليلية':x.kind==='tod'?'عينات وتفاصيل':x.ar.slice(0,30))}</a>`).join(' ')}</p>
