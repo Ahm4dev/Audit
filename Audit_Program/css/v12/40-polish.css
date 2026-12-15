@@ -1,0 +1,80 @@
+/* Audit-Plus · v12 · polish layer (loaded last: wins over older layers)
+   - engagement tabs: always one row (scrolls sideways instead of wrapping), with soft edge fades
+   - tables: headers, status pills and numbers no longer break in the middle of a word / number
+   - overview: 2×2 indicator cards on phones, «مسار العمل» stepper
+   - small refinements: focus ring, smoother cards, tabular numbers */
+
+/* ---------- engagement header ---------- */
+.eng2 .etabrow{flex-wrap:nowrap;justify-content:flex-start;gap:.1rem;
+  -webkit-mask-image:linear-gradient(to left,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+          mask-image:linear-gradient(to left,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+  padding-inline:10px}
+.eng2 .etabrow a{white-space:nowrap;padding:.5rem .7rem}
+@media (min-width:1081px){.eng2 .etabrow{justify-content:safe center}}
+@media (min-width:1081px) and (max-width:1500px){.eng2 .etabrow a{padding:.45rem .55rem;font-size:.85rem}}
+.eng2 .eb-id{flex:0 1 300px}
+.eng2 .eb-co{max-width:300px}
+.eng2 .eb-sub{text-overflow:clip}
+
+/* ---------- tables ---------- */
+.tw th{white-space:nowrap}
+.tw td .b,.b.st4,.tw td .pill{white-space:nowrap}
+.tw td{overflow-wrap:normal}
+.tw td.tx,.tw td .tx{overflow-wrap:anywhere}
+td.num,td[dir=ltr],.tw td:has(> b[dir=ltr]){white-space:nowrap}
+table{font-variant-numeric:tabular-nums}
+
+/* ---------- overview cards ---------- */
+@media (max-width:600px){
+  .dcards{grid-template-columns:1fr 1fr;gap:8px}
+  .dcards .dc{padding:12px}
+  .dcards .dc-h{font-size:.85rem}
+  .dcards .dc-b b{font-size:1.45rem}
+  .dcards .dc-s{font-size:.72rem}
+}
+
+/* ---------- مسار العمل ---------- */
+.wf{margin:14px 0;padding:16px 18px}
+.wf-h{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.wf-h h3{margin:0}
+.wf-s{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;counter-reset:wf}
+.wf-s li{position:relative;min-width:0}
+.wf-s li a{display:flex;flex-direction:column;gap:8px;height:100%;padding:10px;border:1px solid var(--bd);border-radius:var(--rs);background:var(--card);color:var(--tx);text-decoration:none;transition:border-color .15s,box-shadow .15s,transform .15s}
+.wf-s li a:hover{border-color:var(--acc);box-shadow:var(--sh);transform:translateY(-1px)}
+.wf-n{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--soft);color:var(--mut);font-weight:700;font-size:.85rem;border:1px solid var(--bd)}
+.wf-t{display:flex;flex-direction:column;gap:3px;min-width:0}
+.wf-t b{font-size:.86rem;line-height:1.35}
+.wf-t small{font-size:.72rem;color:var(--mut);line-height:1.4}
+.wf-b{display:block;height:4px;border-radius:4px;background:var(--soft);margin-top:4px;position:relative;overflow:hidden}
+.wf-b::after{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:var(--p);background:var(--acc);border-radius:4px}
+.wf-s li.done .wf-n{background:var(--st-dn);border-color:var(--st-dn);color:#fff}
+.wf-s li.part .wf-n{background:color-mix(in srgb,var(--st-pg) 18%,var(--card));border-color:var(--st-pg);color:var(--st-pg)}
+.wf-s li.cur a{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 22%,transparent)}
+.wf-s li.cur .wf-n{background:var(--acc);border-color:var(--acc);color:#fff}
+@media (max-width:1560px){.wf-s{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:640px){
+  .wf{padding:12px}
+  .wf-s{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px;scrollbar-width:thin}
+  .wf-s li{flex:0 0 72%;scroll-snap-align:start}
+}
+
+/* ---------- small refinements ---------- */
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.card{transition:box-shadow .15s}
+@media print{.wf{display:none}}
+
+/* ---------- phone tables («stack» cards): label beside value, one clean card per row ---------- */
+@media (max-width:640px){
+  .tw:has(> table.stack){border:0;background:none;box-shadow:none;overflow:visible}
+  table.stack tbody{display:flex;flex-direction:column;gap:8px}
+  table.stack tr{grid-template-columns:1fr;gap:0;padding:.55rem .8rem;border:1px solid var(--bd);border-radius:var(--rs);background:var(--card)}
+  table.stack tbody tr:last-child{border-bottom:1px solid var(--bd)}
+  table.stack td{display:grid;grid-template-columns:minmax(84px,36%) minmax(0,1fr);gap:.6rem;align-items:baseline;padding:.34rem 0;background:none!important;border-bottom:1px dashed var(--bd)}
+  table.stack td:last-child{border-bottom:0}
+  table.stack td::before{margin:0;font-weight:600}
+  table.stack td[data-label=""]{display:block}
+  table.stack td:first-child{font-size:1rem}
+  table.stack tbody tr,table.stack tbody tr:nth-child(even){background:var(--card)!important}
+  table.stack td>.b,table.stack td>.pill,table.stack td>.btn,table.stack td>select{justify-self:start}
+  [dir=rtl] table.stack td[dir=ltr]{direction:rtl}
+}
