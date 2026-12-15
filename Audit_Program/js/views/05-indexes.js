@@ -52,7 +52,8 @@ function keyLabel(k){const p=k.split('.');
 /* ---------- UI fragments ---------- */
 const lvB=l=>`<span class="b ${l}">${{H:'مرتفع High',M:'متوسط Medium',L:'منخفض Low'}[l]||esc(l)}</span>`;
 const asB=a=>(a||[]).map(k=>ASR[k]?`<span class="b as" title="${esc(ASR[k][0]+' — '+ASR[k][2])}">${ASR[k][1]}</span>`:'').join('');
-const isaL=a=>(a||[]).map(n=>`<a class="b isa" href="${L('isa/'+n)}">ISA ${esc(n)}</a>`).join('');
+/* ISA numbers link to the ISA index; other standards (ISQM 1, ISRE…) are shown as plain chips with their own name */
+const isaL=a=>(a||[]).map(n=>{n=String(n);return ISA.some(s=>String(s[0])===n)?`<a class="b isa" href="${L('isa/'+n)}">ISA ${esc(n)}</a>`:`<span class="b isa">${esc(n.replace(/^([A-Z]+)(\d)/,'$1 $2'))}</span>`}).join('');
 let wpL=s=>split(s).map(r=>WP[r]?`<a class="wpl" href="${L('wp/'+encodeURIComponent(r))}" title="${esc(WP[r].ar+' · '+WP[r].en)}">${esc(r)}</a>`:`<span class="wpl">${esc(r)}</span>`).join(' ');
 const ptB=tp=>`<span class="pt" title="${esc(PT[tp]?PT[tp][1]:tp)}">${PT[tp]?PT[tp][0]:esc(tp)}</span>`;
 function stSel(id){const v=G('st.'+id,'NS');return `<select class="st st-${v}" data-k="st.${esc(id)}" data-dv="NS" aria-label="حالة الإجراء"${RO()?' disabled':''}>${STATUS.map(s=>`<option value="${s[0]}"${s[0]===v?' selected':''}${(s[0]==='RV'||s[0]==='CL')&&!can('review')?' disabled':''}>${s[1]}</option>`).join('')}</select>`}

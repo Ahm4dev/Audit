@@ -24,7 +24,8 @@
   }
 
   // عند التحميل الكامل
-  window.addEventListener('load', sendHeight);
+  // (في النسخة الخفيفة قد يُنفَّذ هذا السكربت بعد حدث load)
+  if (document.readyState === 'complete') setTimeout(sendHeight, 0); else window.addEventListener('load', sendHeight);
 
   // عند تغيير حجم النافذة
   window.addEventListener('resize', function () {

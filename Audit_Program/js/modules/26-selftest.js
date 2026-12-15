@@ -10,11 +10,11 @@ const SELFTEST={res:null,running:false,
   if(/[?&]selftest\b/.test(location.search)&&!this.res&&!this.running)this.run()},
  go(hash){return new Promise(res=>{let done=false;const fin=()=>{if(!done){done=true;document.removeEventListener('meap:routed',fin);setTimeout(res,30)}};document.addEventListener('meap:routed',fin);if(location.hash===hash)route(true);else location.hash=hash;setTimeout(fin,8000)})},
  /* validate a hash route without navigating */
- valid(h,ctx){if(!/^#\//.test(h))return 'ليس مسارًا داخليًا';const p=h.replace(/^#\/?/,'').split('/').map(x=>{try{return decodeURIComponent(x)}catch(e){return null}});if(p.some(x=>x===null))return 'ترميز غير صالح';const a=p[0]||'';
+ valid(h,ctx){if(!/^#\//.test(h))return 'ليس مسارًا داخليًا';const p=h.replace(/^#\/?/,'').split('/').map(x=>{try{return decodeURIComponent(x)}catch(e){return null}});if(p.some(x=>x===null))return 'ترميز غير صالح';if(p[3])p[3]=p[3].split('#')[0];const a=p[0]||'';
   if(a===''||a==='selftest')return '';if(a==='c')return ctx.cos.has(p[1])?'':'شركة غير موجودة: '+p[1];if(a==='settings')return !p[1]||STABS.some(x=>x[0]===p[1])?'':'تبويب إعدادات غير موجود: '+p[1];if(a==='find')return '';
   if(a!=='e')return 'مسار غير معروف: '+a;if(!ctx.engs.has(p[1]+'/'+p[2]))return 'ارتباط غير موجود: '+p[1]+'/'+p[2];const view=p[3]||'dash',arg=p.slice(4).join('/');
   const VX={fs:x=>['','A','L','E','P','O'].includes(x),acc:x=>!x||AC[x],cyc:x=>!x||CY[x],cx:x=>!x||CXM[x],ind:x=>!x||IN[x],ph:x=>!x||PHM[x],isa:x=>!x||ISA.some(s=>String(s[0])===x),wp:x=>WP[x],form:x=>TPLM[x],forms:x=>!x||TPLM[x],refs:x=>!x||refById(x),proc:x=>PIDX[x],logs:x=>['','f','a','r'].includes(x),risks:x=>['','sig','fr','H'].includes(x)||x.length<20,rcm:x=>!x||CY[x],
-   tb:x=>['','upload','map','ver','ana','cls'].includes(x)||(x.startsWith('acct:')&&(!TBSTORE.ready()||TBSTORE.by.has(x.slice(5)))),jet:x=>!x||!!CUR.eng.get('jet.'+x+'.sum',null),search:()=>true};
+   pbc:x=>!x||(typeof PB_TABS!=='undefined'&&PB_TABS.some(t=>t[0]===x)),tb:x=>['','upload','map','ver','ana','cls','fs','link'].includes(x)||(x.startsWith('acct:')&&(!TBSTORE.ready()||TBSTORE.by.has(x.slice(5)))),jet:x=>!x||!!CUR.eng.get('jet.'+x+'.sum',null),search:()=>true};
   if(!V[view]&&!['refs','forms'].includes(view))return 'صفحة غير موجودة: '+view;const f=VX[view];if(f&&!f(arg))return 'هدف غير موجود: '+view+'/'+arg;if(!f&&arg)return 'معامل غير متوقع: '+view+'/'+arg;return ''},
  routes(base,ctx){const R=new Set(['#/','#/settings/general','#/find/'+encodeURIComponent('نقدية')]);STABS.forEach(s=>R.add('#/settings/'+s[0]));ctx.cos.forEach(c=>R.add('#/c/'+encodeURIComponent(c)));
   const e=v=>R.add(base+'/'+v);NAV.forEach(g=>g[2].forEach(i=>e(i[0])));TABS.forEach(x=>e(x[0]));['logs/f','logs/a','logs/r','risks/sig','risks/fr','risks/H','tb/upload','tb/map','tb/ver','tb/ana','refs','model','inbox','print','jet','search/'+encodeURIComponent('النقدية')].forEach(e);
@@ -25,7 +25,7 @@ const SELFTEST={res:null,running:false,
   if(main.querySelector('.note.bad')&&/تعذر عرض الصفحة|الصفحة غير موجودة|غير موجود/.test(main.querySelector('.note.bad').textContent))add('render','الصفحة عرضت رسالة خطأ: '+main.querySelector('.note.bad').textContent.slice(0,80));
   const scope=[main,$('#nav'),$('#etabs'),$('#top')].filter(Boolean);const seen=new Set();
   for(const root of scope)for(const a of root.querySelectorAll('a')){const h=a.getAttribute('href');if(h==null){if(!a.hasAttribute('name'))add('dead','رابط بلا href',a.textContent.trim().slice(0,30));continue}
-   if(h===''||h==='#'||/^javascript:/i.test(h)){add('dead','رابط ميت',h);continue}
+   if(h==='#'&&(a.getAttribute('role')==='tab'||a.hasAttribute('data-v4act')||a.hasAttribute('data-act')))continue;if(h===''||h==='#'||/^javascript:/i.test(h)){add('dead','رابط ميت',h);continue}
    if(/^https?:/i.test(h)||a.target==='_blank'){const rel=(a.getAttribute('rel')||'').split(/\s+/);if(!(rel.includes('noopener')&&rel.includes('noreferrer')))add('rel','رابط خارجي بدون rel="noopener noreferrer"',h);continue}
    if(/^blob:/.test(h))continue;if(seen.has(h))continue;seen.add(h);const err=this.valid(h,ctx);if(err)add('href',err,h);else ctx.ok++}
   for(const j of main.querySelectorAll('[data-jump]')){const id=j.dataset.jump;if(id!=='main'&&!document.getElementById(id))add('anchor','مرساة غير موجودة: #'+id,id);else ctx.ok++}
