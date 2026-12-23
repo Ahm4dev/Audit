@@ -1,0 +1,64 @@
+/** اختبار قيود اليومية: الاستيراد، التشغيل، النتائج، ومتابعة القيود. */
+import { app, G, readOnly } from '../core/app.js';
+import { users } from '../core/auth.js';
+import { readJSON, writeJSON } from '../core/data.js';
+import { L, SEP } from '../core/i18n.js';
+import { codeKey, fmt0, fmtDT, uid } from '../core/util.js';
+import { detectJetColumns, JET_FIELDS, JET_TESTS } from '../engine/jet.js';
+import { act, badge, btn, card, empty, esc, fold, note, pickFile, toast } from './dom.js';
+import { field, select } from './fields.js';
+import { page } from './shell.js';
+import { href, ledger, mat, paperLink, tbReady } from './model.js';
+import { job, readFile } from './jobs.js';
+import { columns } from './charts.js';
+import { head } from './records.js';
+
+let W = null, res = null; const flt = { t: '', st: '', n: 100 };
+const testName = id => { const t = JET_TESTS.find(x => x[0] === id); return t ? L(t[1], t[2]) : id; };
+const FST = [['', 'لم يُفحص', 'Not examined'], ['ok', 'سليم', 'OK'], ['ex', 'استثناء', 'Exception'], ['fu', 'يحتاج متابعة', 'Follow-up']];
+async function load(f, sheet) {
+  const t = await readFile(f, sheet); let hr = 0, map = {};
+  /* صف العناوين هو الصف الذي يُتعرف فيه على أكبر عدد من الأعمدة */
+  t.rows.slice(0, 30).forEach((r, i) => { const m = detectJetColumns((r || []).map(x => typeof x === 'string' ? x : '')); if (Object.keys(m).length > Object.keys(map).length) { map = m; hr = i; } });
+  W = { f, ...t, hr, map, opt: W?.opt || { weekend: '5,6', limit: '', users: '', nearDays: 5 } }; app.redraw();
+}
+function setup() {
+  const h = (W.rows[W.hr] || []).map((x, i) => [i, `${String(x ?? '').trim() || L('عمود', 'Column')} (${i + 1})`]), miss = JET_FIELDS.filter(x => x[3] && W.map[x[0]] == null).map(x => L(x[1], x[2])), amt = W.map.amt != null || W.map.dr != null, o = (k, l, hint = '') => `<label class="f"><span>${l}</span><input data-act-ch="jt.opt" data-f="${k}" value="${esc(W.opt[k])}"${hint ? ` placeholder="${esc(hint)}"` : ''}></label>`;
+  return card(`${esc(W.f.name)} — ${(W.rows.length - W.hr - 1).toLocaleString('en-US')} ${L('سطر', 'lines')}`, `<div class="fgrid">${W.sheets?.length > 1 ? `<label class="f"><span>${L('الورقة', 'Sheet')}</span><select data-act-ch="jt.sheet">${W.sheets.map(s => `<option${s === W.sheet ? ' selected' : ''}>${esc(s)}</option>`).join('')}</select></label>` : ''}${JET_FIELDS.map(x => `<label class="f"><span>${L(x[1], x[2])}${x[3] ? ' *' : ''}</span><select data-act-ch="jt.map" data-f="${x[0]}"><option value="">—</option>${h.map(y => `<option value="${y[0]}"${W.map[x[0]] === y[0] ? ' selected' : ''}>${esc(y[1])}</option>`).join('')}</select></label>`).join('')}</div>
+    <h3>${L('معايير الاختبار', 'Test parameters')}</h3><div class="fgrid"><label class="f"><span>${L('أيام العطلة', 'Weekend')}</span><select data-act-ch="jt.opt" data-f="weekend">${[['5,6', L('الجمعة والسبت', 'Friday and Saturday')], ['6,0', L('السبت والأحد', 'Saturday and Sunday')], ['5', L('الجمعة', 'Friday')]].map(x => `<option value="${x[0]}"${W.opt.weekend === x[0] ? ' selected' : ''}>${x[1]}</option>`).join('')}</select></label>${o('limit', L('حد الاعتماد', 'Approval limit'), L('اختياري', 'Optional'))}${o('nearDays', L('أيام قرب نهاية الفترة', 'Days near period end'))}${o('users', L('المستخدمون المصرح لهم', 'Authorised users'), L('مفصولون بفاصلة، اختياري', 'Comma separated, optional'))}</div>
+    ${miss.length || !amt ? note(L('حدد الأعمدة: ', 'Choose columns: ') + [...miss, ...(amt ? [] : [L('المبلغ أو المدين والدائن', 'Amount, or debit and credit')])].map(esc).join(SEP()), 'warn') : ''}${G('eng.period') ? '' : note(L('تاريخ نهاية الفترة غير محدد في بيانات الارتباط، فلن تعمل اختبارات نهاية الفترة.', 'The period end is not set in the engagement setup, so period-end tests will not run.'), 'warn')}${tbReady() ? '' : note(L('لا يوجد ميزان، فلن يُفحص اكتمال القيود مقابل حركة الحسابات.', 'No trial balance: completeness against account movements will not be checked.'), 'warn')}
+    <div class="row">${btn(L('تشغيل الاختبارات', 'Run tests'), 'jt.run', { kind: 'pri', ic: 'check', disabled: !!miss.length || !amt })}${btn(L('إلغاء', 'Cancel'), 'jt.cancel')}</div>`);
+}
+/** تصنيف الحسابات لاختبار «إيراد مقابل حساب غير معتاد». */
+const kinds = () => { const usual = new Set(['tr', 'nr', 'orc', 'rpr', 'cash', 'ca', 'cl', 'taxp', 'rev', 'inv', 'cos']), o = {}; for (const x of ledger()?.rows || []) o[x.code] = x.c ? x.c.line === 'rev' ? 'rev' : usual.has(x.c.line) ? 'ok' : 'odd' : 'ok'; return o; };
+const runs = () => [...app.eng.entries('jet.')].filter(([k]) => /^jet\.[^.]+\.sum$/.test(k)).map(([k, v]) => ({ id: k.split('.')[1], ...v })).sort((a, b) => b.at - a.at);
+function results(R) {
+  const s = k => G(`jet.${R.runId}.sel.${codeKey(k)}.st`, ''), all = R.flagged || [], l = all.filter(x => (!flt.t || x.flags.includes(flt.t)) && (!flt.st || (flt.st === 'none' ? !s(x.e) : s(x.e) === flt.st))), done = all.filter(x => s(x.e)).length, c = R.completeness, b = R.benford;
+  return `<div class="stats"><div><span>${L('القيود', 'Entries')}</span><b>${(R.entries || 0).toLocaleString('en-US')}</b></div><div><span>${L('السطور', 'Lines')}</span><b>${(R.lines || 0).toLocaleString('en-US')}</b></div><div><span>${L('قيود بمؤشرات', 'Flagged')}</span><b>${(R.flaggedTotal ?? all.length).toLocaleString('en-US')}</b></div><div><span>${L('فُحص منها', 'Examined')}</span><b>${done}</b></div></div>
+    ${c ? note(c.ok ? L('مجتمع القيود مكتمل: حركة كل الحسابات مطابقة للميزان.', 'Population is complete: all account movements agree to the trial balance.') : L(`حركة ${c.diffs.length} حساب لا تطابق الميزان. لا تعتمد على النتائج قبل تفسير الفرق.`, `Movements of ${c.diffs.length} account(s) do not agree to the trial balance. Explain this before relying on the results.`), c.ok ? 'ok' : 'bad') + (c.ok ? '' : fold('jc', L('الحسابات المختلفة', 'Accounts with differences'), () => `<div class="tw"><table><thead><tr><th>${L('الحساب', 'Account')}</th><th class="num">${L('الميزان', 'Trial balance')}</th><th class="num">${L('القيود', 'Journals')}</th><th class="num">${L('الفرق', 'Difference')}</th></tr></thead><tbody>${c.diffs.slice(0, 200).map(d => `<tr><td>${esc(d.a)} ${esc(d.n || '')}</td><td class="num">${fmt0(d.tb)}</td><td class="num">${fmt0(d.je)}</td><td class="num">${fmt0(d.d)}</td></tr>`).join('')}</tbody></table></div>`)) : ''}
+    <div class="tw"><table><thead><tr><th>${L('الاختبار', 'Test')}</th><th class="num">${L('القيود', 'Entries')}</th></tr></thead><tbody>${JET_TESTS.map(t => { const n = R.tests?.[t[0]]?.count || 0; return `<tr${flt.t === t[0] ? ' class="tot"' : ''}><td>${n ? `<button type="button" class="lnk" data-act="jt.t" data-v="${t[0]}">${L(t[1], t[2])}</button>` : L(t[1], t[2])}</td><td class="num">${n}</td></tr>`; }).join('')}</tbody></table></div>
+    ${b?.ok ? fold('jb', L('قانون بنفورد', "Benford's law"), () => columns(b.rows.map(r => ({ label: String(r.d), a: r.o * 100, b: r.e * 100 })), { nameA: L('الفعلي %', 'Actual %'), nameB: L('المتوقع %', 'Expected %'), fmt: v => v.toFixed(1) }) + `<p class="hint">${L('متوسط الانحراف', 'Mean deviation')} ${b.mad.toFixed(4)}: ${{ close: L('توافق قوي', 'close conformity'), acceptable: L('توافق مقبول', 'acceptable conformity'), marginal: L('توافق حدي', 'marginal conformity'), non: L('عدم توافق؛ مؤشر للفحص وليس دليل غش', 'non-conformity; a pointer for testing, not proof of fraud') }[b.conf]}</p>`) : ''}
+    <h3>${L('القيود للمتابعة', 'Entries to follow up')}${flt.t ? ': ' + testName(flt.t) : ''}</h3><div class="filters">${flt.t ? btn(L('كل الاختبارات', 'All tests'), 'jt.t', { data: { v: '' }, sm: 1 }) : ''}<select data-act-ch="jt.st" aria-label="${L('حالة المتابعة', 'Follow-up status')}"><option value="">${L('كل الحالات', 'Any status')}</option>${FST.map(x => `<option value="${x[0] || 'none'}"${flt.st === (x[0] || 'none') ? ' selected' : ''}>${L(x[1], x[2])}</option>`).join('')}</select>${btn('Excel', 'jt.xlsx', { ic: 'down' })}</div>
+    ${l.length ? `<div class="tw"><table class="grid"><thead><tr><th>${L('القيد', 'Entry')}</th><th>${L('التاريخ', 'Date')}</th><th>${L('المستخدم', 'User')}</th><th class="txt">${L('البيان', 'Description')}</th><th class="num">${L('المبلغ', 'Amount')}</th><th>${L('المؤشرات', 'Flags')}</th><th>${L('النتيجة', 'Result')}</th><th class="txt">${L('الدليل', 'Evidence')}</th></tr></thead><tbody>${l.slice(0, flt.n).map(x => { const k = `jet.${R.runId}.sel.${codeKey(x.e)}`; return `<tr>${[x.e, x.d || '—', x.u || '', x.ds || ''].map(v => `<td style="padding:7px 9px">${esc(v)}</td>`).join('')}<td class="num" style="padding:7px 9px">${fmt0(Math.max(x.dr, x.cr))}</td><td style="padding:7px 9px">${x.flags.map(f => badge(testName(f))).join(' ')}</td><td>${select(k + '.st', FST.map(o => [o[0], L(o[1], o[2])]), { al: L('النتيجة', 'Result') + ' ' + x.e })}</td><td>${field(k + '.nt', { al: L('الدليل', 'Evidence') + ' ' + x.e })}</td></tr>`; }).join('')}</tbody></table></div>${l.length > flt.n ? btn(L(`عرض المزيد (${l.length - flt.n})`, `Show more (${l.length - flt.n})`), 'jt.more') : ''}` : empty(L('لا قيود مطابقة', 'No matching entries'))}`;
+}
+page('jet', {
+  needs: 'eng', title: () => L('اختبار القيود', 'Journal testing'),
+  async before(arg) { flt.n = 100; if (!arg) { res = null; return; } W = null; if (res?.runId !== arg || res?._p !== app.eng.path) { res = await readJSON(`${app.eng.path}/jet/${arg}/results.json`); if (res) { res._p = app.eng.path; res.runId ||= arg; } } },
+  html(arg) {
+    const h = head(L('اختبار قيود اليومية', 'Journal entry testing'), L('فحص كل القيود آليًا بحثًا عن مؤشرات تجاوز الإدارة للضوابط (ISA 240.33).', 'Tests every entry for indicators of management override (ISA 240.33).'), arg ? `<a class="btn" href="${href('jet')}">${L('كل التشغيلات', 'All runs')}</a>` : paperLink('C145'));
+    if (arg) return h + (res ? card(`${esc(res.file || '')} · ${fmtDT(Date.parse(res.createdAt) || res.createdAt)}`, results(res)) : empty(L('ملف النتائج غير موجود', 'Results file not found'), L('قد يكون حُذف من مجلد الارتباط.', 'It may have been removed from the engagement folder.')));
+    const l = runs(); return h + (W ? setup() : readOnly() ? '' : card('', `<div class="drop" data-drop="jet">${L('اسحب ملف دفتر اليومية هنا أو', 'Drag the journal file here or')} ${btn(L('اختر الملف', 'Choose file'), 'jt.pick', { ic: 'up', kind: 'pri' })}</div><p class="hint">${L('Excel أو CSV، سطر لكل طرف من القيد. تُعالج الملفات الكبيرة دون تجميد الصفحة، ولا يُرفع شيء إلى الإنترنت.', 'Excel or CSV with one row per journal line. Large files run in the background and nothing leaves your computer.')}</p>`)) + (l.length ? card(L('التشغيلات السابقة', 'Previous runs'), `<ul class="list">${l.map(r => `<li><span class="g"><a href="${href('jet', r.id)}">${esc(r.file)}</a><br><small>${fmtDT(r.at)} · ${esc(users.nameOf(r.by))} · ${(r.entries || 0).toLocaleString('en-US')} ${L('قيد', 'entries')}</small></span>${r.complete == null ? '' : badge(r.complete ? L('مكتمل', 'Complete') : L('فروق مع الميزان', 'Differs from TB'), r.complete ? 'ok' : 'bad')}${badge(`${r.flagged} ${L('للفحص', 'flagged')}`, 'warn')}</li>`).join('')}</ul>`) : '');
+  },
+});
+export const jetResult = () => res;
+export const dropJet = f => load(f);
+act({
+  'jt.pick': async () => { const f = await pickFile('.xlsx,.xlsm,.csv,.tsv,.txt'); if (f) await load(f); }, 'jt.cancel': () => { W = null; app.redraw(); }, 'jt.sheet': el => load(W.f, el.value), 'jt.map': el => { if (el.value === '') delete W.map[el.dataset.f]; else W.map[el.dataset.f] = +el.value; app.redraw(); }, 'jt.opt': el => { W.opt[el.dataset.f] = el.value; },
+  'jt.t': el => { flt.t = el.dataset.v; flt.n = 100; app.redraw(); }, 'jt.st': el => { flt.st = el.value; app.redraw(); }, 'jt.more': () => { flt.n += 300; app.redraw(); }, 'jt.xlsx': async () => (await import('./exports.js')).exportJet(res),
+  'jt.run': async el => {
+    el.disabled = true; toast(L('جارٍ فحص القيود…', 'Testing entries…')); const m = mat(), tb = tbReady() ? app.tb.rows.map(r => ({ code: r.code, name: r.name, mv: (r.mvDr || 0) - (r.mvCr || 0) })) : null, useTb = tb?.some(r => r.mv) ? tb : null;
+    const r = await job('jet', { rows: W.rows, header: W.hr, map: W.map, opt: { ...W.opt, period: G('eng.period', ''), ct: m.ct, pm: m.pm }, tb: useTb, kinds: kinds() }), id = uid('jet_'), at = Date.now();
+    const out = { runId: id, createdAt: new Date(at).toISOString(), by: app.session.id, file: W.f.name, period: G('eng.period', ''), options: W.opt, ...r }; await writeJSON(`${app.eng.path}/jet/${id}/results.json`, out);
+    app.eng.set(`jet.${id}.sum`, { at, by: app.session.id, file: W.f.name, lines: r.lines, entries: r.entries, flagged: r.flaggedTotal ?? r.flagged.length, counts: Object.fromEntries(Object.entries(r.tests).map(([k, x]) => [k, x.count])), complete: r.completeness ? r.completeness.ok : null }, { noUndo: true }); W = null; location.hash = href('jet', id).slice(1);
+  },
+});

@@ -1,0 +1,42 @@
+/** الرقابة الداخلية: COSO، اختبارات الرقابة، وأوجه القصور. */
+import { app, G, readOnly } from '../core/app.js';
+import { L, T, SEP } from '../core/i18n.js';
+import { areas, assertions, catalog, coso as C, cycles, library, order, items } from '../content/index.js';
+import { principle, STATES } from '../engine/coso.js';
+import { gridKey, gridRows, N, R, Sel, T as Tx } from '../engine/grid.js';
+import { CONTROL_FREQ } from '../engine/sampling.js';
+import { badge, btn, card, esc, fold, note, slot } from './dom.js';
+import { check, field, grid, select } from './fields.js';
+import { page } from './shell.js';
+import { cosoState, dispOf, href, paperLink, titleOf } from './model.js';
+import { sampler } from './area.js';
+import { procList } from './programme.js';
+import { head } from './records.js';
+
+const REF = R('w', 'المرجع / التعليق'), O = k => C[k].map(x => [x[0], T(x[1])]);
+const st = s => badge(L(STATES[s][0], STATES[s][1]), STATES[s][2]);
+const VERDICT = { open: ['لم يكتمل تقييم كل المبادئ.', 'Not all principles are assessed yet.', 'info'], effective: ['المبادئ السبعة عشر قائمة وتعمل، فنظام الرقابة فعّال.', 'All 17 principles are present and functioning: the system is effective.', 'ok'], deficient: ['توجد أوجه قصور لا ترقى إلى قصور مهم.', 'There are deficiencies, none significant.', 'warn'], ineffective: ['يوجد قصور مهم، فلا يمكن وصف نظام الرقابة بالفعال (COSO 2013). أبلغ المكلفين بالحوكمة كتابةً (ISA 265).', 'A significant deficiency exists, so the system cannot be called effective (COSO 2013). Report it in writing to those charged with governance (ISA 265).', 'bad'] };
+function principleBody(p) {
+  const k = f => `coso.${p.n}.${f}`;
+  return `<ul class="hint">${p.points.map(x => `<li>${esc(T(x))}</li>`).join('')}</ul>${field(k('dsc'), { label: L('كيف يطبق العميل هذا المبدأ؟', 'How does the client apply this principle?'), t: 'area' })}
+    <div class="fgrid">${select(k('des'), O('design'), { label: L('التصميم', 'Design') })}${select(k('imp'), O('impl'), { label: L('التنفيذ', 'Implementation') })}${select(k('ope'), O('oper'), { label: L('فاعلية التشغيل', 'Operating effectiveness') })}${select(k('tst'), O('test'), { label: L('نوع الاختبار', 'Test type') })}</div>${field(k('evd'), { label: L('الدليل', 'Evidence'), t: 'area', rows: 1 })}
+    ${slot('cw:' + p.n, () => { const r = principle(G, p.n); return !r.weak ? '' : `${note(r.decided ? L('صُنّف القصور.', 'The deficiency is classified.') : r.suggested === 'S' ? L('المقترح: قصور مهم. أكّد التصنيف.', 'Suggested: significant deficiency. Confirm the classification.') : L('المقترح: قصور في الرقابة. أكّد التصنيف.', 'Suggested: control deficiency. Confirm the classification.'), r.sev === 'S' ? 'bad' : 'warn')}`; })}
+    ${fold('cd:' + p.n, L('تقييم القصور إن وُجد', 'Deficiency evaluation, if any'), () => `<div class="fgrid">${select(k('lk'), O('level'), { label: L('احتمال التحريف', 'Likelihood') })}${select(k('mg'), O('level'), { label: L('حجم الأثر', 'Magnitude') })}${select(k('sev'), O('sev'), { label: L('التصنيف', 'Classification') })}${select(k('area'), [['', '—'], ...areas.map(a => [a.id, L(a.ar, a.en)])], { label: L('المجال المتأثر', 'Affected area') })}</div>${field(k('cmp'), { label: L('ضوابط معوضة', 'Compensating controls'), t: 'area', rows: 1 })}${field(k('nt'), { label: L('وصف القصور وأثره', 'Deficiency and effect'), t: 'area' })}<div class="row">${Object.keys(assertions).map(a => check(k('as_' + a), L(assertions[a][0], assertions[a][1]))).join('')}</div>`, principle(G, p.n).weak)}`;
+}
+export function cosoHtml() {
+  const a = cosoState();
+  return `${slot('cosov', () => { const x = cosoState(), w = VERDICT[x.verdict]; return `<p>${L('المبادئ المقيّمة', 'Principles assessed')}: <b>${x.done} / ${x.total}</b></p>${note(L(w[0], w[1]), w[2])}`; })}${a.comps.map(c => `<h3>${esc(L(c.c.ar, c.c.en))}</h3>${c.list.map(r => fold('cp:' + r.n, `${r.n}. ${esc(L(r.p.ar, r.p.en))}`, () => principleBody(r.p), false, st(r.state) + (r.weak && r.sev === 'S' ? ' ' + badge(L('مهم', 'Significant'), 'bad') : ''))).join('')}`).join('')}${field('coso.conclusion', { label: L('الخلاصة وأثرها على استراتيجية المراجعة', 'Conclusion and effect on the audit strategy'), t: 'area' })}${fold('elc', L('ضوابط نموذجية على مستوى المنشأة وتقنية المعلومات', 'Typical entity-level and IT controls'), () => `<div class="tw"><table><thead><tr><th>${L('الموضوع', 'Topic')}</th><th>${L('الضابط المتوقع', 'Expected control')}</th><th>${L('الاختبار', 'Test')}</th></tr></thead><tbody>${C.itgc.map(x => `<tr><td>${esc(L(x.n, x.en))}</td><td>${esc(T(x.ctl))}</td><td>${esc(T(x.test))}</td></tr>`).join('')}</tbody></table></div>`, false, badge(C.itgc.length))}`;
+}
+const CTL = { cols: [Tx('c', 'الضابط'), Sel('f', 'التكرار', CONTROL_FREQ.map(f => f[0])), N('n', 'العينة'), N('d', 'انحرافات', 1), Sel('r', 'النتيجة', ['فعّال', 'فعّال مع ملاحظات', 'غير فعّال']), REF], n: 6 };
+export function toc(it, p, ref) {
+  const ids = catalog.tocMap[p] || [], ctl = library.controls.filter(c => (c.src === 'cyc' && ids.includes(c.cy)) || (p === 'entity' && c.src === 'itc')), pr = library.procedures.filter(x => ids.includes(x.cy) && x.src === 'cyc' && x.t === 'TOC');
+  return `<p class="hint">${ids.map(i => esc(L(cycles[i]?.n || i, cycles[i]?.en || i))).join(SEP())}. ${L('اختبر فقط الضوابط التي ستعتمد عليها أو التي لا تكفي معها الإجراءات الجوهرية وحدها (ISA 330.8).', 'Test only controls you will rely on, or where substantive procedures alone are not enough (ISA 330.8).')}</p>
+    ${fold('tl:' + ref, L('ضوابط الدورة من المكتبة', 'Library controls for this cycle'), () => `<ul class="list">${ctl.map(c => `<li><span class="g">${esc(T(c.d))}</span></li>`).join('')}</ul>`, false, badge(ctl.length))}${pr.length ? fold('tp:' + ref, L('اختبارات الرقابة من البرنامج', 'Programme tests of controls'), () => procList(pr), false, badge(pr.length)) : ''}
+    <h3>${L('الضوابط المختبرة', 'Controls tested')}</h3>${grid(gridKey(ref, 'ctl'), CTL)}${slot('tc:' + ref, () => { const b = gridRows(G, gridKey(ref, 'ctl'), CTL).filter(r => r.r === 'غير فعّال' || (r.d > 0 && !r.r)); return b.length ? `${note(L(`${b.length} ضابط به انحرافات أو غير فعّال. عدّل خطر الرقابة ومدى الإجراءات الجوهرية، وسجّل القصور.`, `${b.length} control(s) with deviations or ineffective. Revise control risk and substantive procedures, and record the deficiency.`), 'warn')}${readOnly() ? '' : btn(L('تسجيل قصور', 'Record deficiency'), 'f.new', { data: { ref, type: 'Control Deficiency قصور رقابي' }, sm: 1 })}` : ''; })}
+    ${fold('ts:' + ref, L('حجم العينة واختيارها', 'Sample size and selection'), () => sampler(ref), !!G(`wp.${ref}.sm.res`, null))}`;
+}
+export const controlReport = ref => { const f = app.eng.records('f').filter(x => /Deficiency/.test(x.type || '')), w = cosoState().rows.filter(r => r.weak); return `<div class="stats"><div><span>${L('أوجه قصور مسجلة', 'Recorded deficiencies')}</span><b>${f.length}</b></div><div><span>${L('مبادئ COSO بها قصور', 'COSO principles with gaps')}</span><b>${w.length}</b></div></div>${f.length ? `<ul class="list">${f.map(x => `<li><span class="g">${esc(x.title || x.desc)}</span>${/Significant/.test(x.type) ? badge(L('مهم', 'Significant'), 'bad') : badge(L('قصور', 'Deficiency'), 'warn')}</li>`).join('')}</ul>` : ''}${grid(gridKey(ref, 'def'), { cols: [Tx('d', 'وجه القصور'), Tx('p', 'العملية / الدورة'), Sel('l', 'التصنيف', ['قصور رقابي', 'قصور جوهري', 'ضعف جوهري']), Tx('e', 'الأثر على الاستراتيجية'), Sel('c', 'أُبلغت الإدارة؟', ['لا', 'نعم']), REF], n: 4 }, { title: 'أوجه القصور وأثرها' })}<p>${paperLink('D530')} · <a href="${href('document', 'mgmtletter')}">${L('خطاب الإدارة', 'Management letter')}</a></p>`; };
+page('controls', {
+  needs: 'eng', title: () => L('الرقابة الداخلية', 'Internal control'),
+  html: () => head(L('الرقابة الداخلية', 'Internal control'), L('تقييم مبادئ COSO السبعة عشر، واختبارات الرقابة على الدورات.', 'The 17 COSO principles and tests of controls by cycle.')) + card(L('اختبارات الرقابة', 'Tests of controls'), `<ul class="list">${order.filter(r => items[r].ty.some(t => t.t === 'X' && t.p.startsWith('toc:'))).map(r => { const g = gridRows(G, gridKey(r, 'ctl'), CTL).filter(x => x.c || x.r), bad = g.filter(x => x.r === 'غير فعّال').length; return `<li><a class="ref" href="${href('paper', r)}">${esc(dispOf(r))}</a><span class="g">${esc(titleOf(r))}</span>${g.length ? badge(`${g.length} ${L('ضابط', 'controls')}`, 'info') : ''}${bad ? badge(`${bad} ${L('غير فعّال', 'ineffective')}`, 'bad') : ''}</li>`; }).join('')}</ul>`) + card('COSO 2013', cosoHtml()),
+});

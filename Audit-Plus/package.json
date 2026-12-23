@@ -1,0 +1,15 @@
+{
+  "name": "audit-plus",
+  "private": true,
+  "version": "5.0.0",
+  "type": "module",
+  "description": "Audit-Plus: برنامج مراجعة خارجية يعمل بلا إنترنت من ملف واحد",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test \"test/unit/*.test.mjs\"",
+    "e2e": "node test/e2e/run.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
