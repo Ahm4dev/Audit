@@ -19,12 +19,13 @@ function fillFold(z, id) {
 export const pages = {};
 export const page = (id, def) => { pages[id] = { id, ...def }; };
 
+/** روابط ثابتة في الأعلى، ثم مجموعات حسب مرحلة العمل تُفتح واحدة واحدة. */
+const TOP = () => [['home', 'home', L('نظرة عامة', 'Overview')], ['papers', 'file', L('أوراق العمل', 'Working papers')]];
 const NAV = () => [
-  ['', [['home', 'home', L('نظرة عامة', 'Overview')], ['setup', 'edit', L('بيانات الارتباط', 'Engagement setup')], ['papers', 'file', L('أوراق العمل', 'Working papers')]]],
-  [L('الأرقام', 'Numbers'), [['tb', 'table', L('ميزان المراجعة', 'Trial balance')], ['fs', 'chart', L('القوائم المالية', 'Financial statements')], ['analytics', 'chart', L('التحليلات', 'Analytics')]]],
-  [L('المخاطر والاستجابة', 'Risk and response'), [['materiality', 'shield', L('الأهمية النسبية', 'Materiality')], ['risks', 'alert', L('تقييم المخاطر', 'Risk assessment')], ['controls', 'shield', L('الرقابة الداخلية', 'Internal control')], ['sampling', 'dice', L('العينات', 'Sampling')], ['jet', 'search', L('اختبار القيود', 'Journal testing')], ['programme', 'check', L('برنامج المراجعة', 'Audit programme')]]],
-  [L('العميل', 'Client'), [['requests', 'inbox', L('طلبات المستندات', 'Document requests')], ['inquiries', 'chat', L('الاستفسارات', 'Inquiries')]]],
-  [L('المراجعة والإقفال', 'Review and completion'), [['review', 'eye', L('قائمة المراجعة', 'Review queue')], ['findings', 'flag', L('الملاحظات', 'Findings')], ['adjustments', 'edit', L('التسويات', 'Adjustments')], ['completion', 'check', L('إقفال الارتباط', 'Completion')], ['documents', 'doc', L('الخطابات والتقارير', 'Letters and reports')], ['exports', 'down', L('التصدير والطباعة', 'Export and print')], ['activity', 'clock', L('سجل النشاط', 'Activity log')]]],
+  ['plan', 'shield', L('التخطيط والمخاطر', 'Planning and risk'), [['setup', L('بيانات الارتباط', 'Engagement setup')], ['materiality', L('الأهمية النسبية', 'Materiality')], ['risks', L('تقييم المخاطر', 'Risk assessment')], ['controls', L('الرقابة الداخلية', 'Internal control')]]],
+  ['num', 'table', L('الميزان والقوائم', 'Trial balance and FS'), [['tb', L('ميزان المراجعة', 'Trial balance')], ['adjustments', L('التسويات', 'Adjustments')], ['fs', L('القوائم المالية', 'Financial statements')], ['analytics', L('التحليلات', 'Analytics')]]],
+  ['work', 'check', L('التنفيذ والاختبارات', 'Fieldwork and testing'), [['programme', L('برنامج المراجعة', 'Audit programme')], ['sampling', L('العينات', 'Sampling')], ['jet', L('اختبار القيود', 'Journal testing')], ['requests', L('طلبات المستندات', 'Document requests')], ['inquiries', L('الاستفسارات', 'Inquiries')], ['findings', L('الملاحظات', 'Findings')]]],
+  ['close', 'flag', L('المراجعة والإقفال', 'Review and completion'), [['review', L('قائمة المراجعة', 'Review queue')], ['completion', L('إقفال الارتباط', 'Completion')], ['documents', L('الخطابات والتقارير', 'Letters and reports')], ['exports', L('التصدير والطباعة', 'Export and print')], ['activity', L('سجل النشاط', 'Activity log')]]],
 ];
 const GLOBAL = () => [['', 'building', L('الشركات', 'Companies')], ['library', 'book', L('المكتبة المهنية', 'Library')], ['users', 'users', L('المستخدمون', 'Users'), 'users'], ['backup', 'save', L('النسخ الاحتياطي', 'Backups')], ['settings', 'gear', L('الإعدادات', 'Settings')], ['help', 'eye', L('دليل الاستخدام', 'Guide')]];
 
@@ -34,9 +35,14 @@ export function counts() {
   const rev = can('review') ? liveRefs().filter(r => { const s = paperState(r); return s.prepared && !s.reviewed && s.prep?.u !== me; }).length : 0;
   return { findings: open, review: rn + rev, tb: ledger()?.unclassified.length || 0 };
 }
+const nav = { open: 'plan', at: '' };
 function navHtml() {
-  const c = counts(), item = (h, id, ic, label, n) => `<a class="i" href="${h}"${app.route.page === id || (id === 'papers' && app.route.page === 'paper') || (id === 'documents' && app.route.page === 'document') ? ' aria-current="page"' : ''}>${icon(ic)}<span>${esc(label)}</span>${n ? `<b>${n}</b>` : ''}</a>`;
-  return `<a class="brand" href="#/"><i>A+</i>Audit-Plus</a>${app.eng ? `<a class="co" href="#/company/${encodeURIComponent(app.company.id)}">${esc(app.company.name)}<small>${L('السنة المالية', 'Fiscal year')} ${esc(G('eng.year', ''))}${G('eng.status') === 'archived' ? ' · ' + L('مؤرشف', 'Archived') : ''}</small></a>${NAV().map(g => (g[0] ? `<h6>${esc(g[0])}</h6>` : '') + g[1].map(x => item(href(x[0]), x[0], x[1], x[2], c[x[0]])).join('')).join('')}<h6>${L('المكتب', 'Firm')}</h6>` : ''}${GLOBAL().filter(x => !x[3] || can(x[3])).map(x => item('#/' + x[0], x[0] || 'companies', x[1], x[2])).join('')}`;
+  const c = counts(), at = { paper: 'papers', document: 'documents' }[app.route.page] || app.route.page, groups = app.eng ? NAV() : [], firm = GLOBAL().filter(x => !x[3] || can(x[3]));
+  if (nav.at !== at) { nav.at = at; const g = groups.find(x => x[3].some(y => y[0] === at)); if (g) nav.open = g[0]; else if (app.eng && firm.some(x => (x[0] || 'companies') === at)) nav.open = 'firm'; }
+  const item = (h, id, ic, label, n) => `<a class="i${ic ? '' : ' s'}" href="${h}"${at === id ? ' aria-current="page"' : ''}>${ic ? icon(ic) : ''}<span>${esc(label)}</span>${n ? `<b>${n}</b>` : ''}</a>`;
+  const group = (id, ic, label, n, inner) => { const o = nav.open === id; return `<button type="button" class="ng" data-act="nav.g" data-g="${id}" aria-expanded="${o}">${icon(ic)}<span>${esc(label)}</span>${n && !o ? `<b>${n}</b>` : ''}${icon('chev', 'cv')}</button>${o ? `<div class="gs">${inner}</div>` : ''}`; };
+  const firmItems = sub => firm.map(x => item('#/' + x[0], x[0] || 'companies', sub ? '' : x[1], x[2])).join('');
+  return `<a class="brand" href="#/"><i>A+</i>Audit-Plus</a>${!app.eng ? firmItems() : `<a class="co" href="#/company/${encodeURIComponent(app.company.id)}">${esc(app.company.name)}<small>${L('السنة المالية', 'Fiscal year')} ${esc(G('eng.year', ''))}${G('eng.status') === 'archived' ? ' · ' + L('مؤرشف', 'Archived') : ''}</small></a>${TOP().map(x => item(href(x[0]), x[0], x[1], x[2])).join('')}<hr>${groups.map(g => group(g[0], g[1], g[2], g[3].reduce((a, x) => a + (c[x[0]] || 0), 0), g[3].map(x => item(href(x[0]), x[0], '', x[1], c[x[0]])).join(''))).join('')}<span class="sp"></span><hr>${group('firm', 'building', L('المكتب والإعدادات', 'Firm and settings'), 0, firmItems(true))}`}`;
 }
 export const saveHtml = () => { const s = saver.state; return `${icon(s === 'error' ? 'alert' : s === 'saving' ? 'clock' : 'check')}<span>${s === 'error' ? esc(L('تعذر الحفظ: ', 'Not saved: ') + saver.err) : s === 'saving' ? L('جارٍ الحفظ…', 'Saving…') : L('محفوظ', 'Saved')}</span>`; };
 function shellHtml() {
@@ -130,7 +136,7 @@ export function wireShell() {
     if ((ev.ctrlKey || ev.metaKey) && ev.code === 'KeyK') { ev.preventDefault(); palette(); } else if ((ev.ctrlKey || ev.metaKey) && ev.code === 'KeyZ' && !typing) { ev.preventDefault(); undoLast(); } else if ((ev.ctrlKey || ev.metaKey) && ev.code === 'KeyS') { ev.preventDefault(); commitAll(); saver.flush(); } else if (ev.key === 'Escape') document.body.classList.remove('navopen');
   });
   document.addEventListener('toggle', ev => { const d = ev.target; if (!d.dataset?.d) return; openSet.set(d.dataset.d, d.open); const z = d.open && d.querySelector(':scope>[data-lazy]'); if (z) fillFold(z, d.dataset.d); }, true);
-  document.addEventListener('click', ev => { if (document.body.classList.contains('navopen') && !ev.target.closest('.nav,.menu-b')) document.body.classList.remove('navopen'); });
+  document.addEventListener('click', ev => { for (const m of $$('details.menu[open]')) if (!m.contains(ev.target) || ev.target.closest('.menu>div')) m.open = false; if (document.body.classList.contains('navopen') && !ev.composedPath().some(e => e.matches?.('.nav,.menu-b'))) document.body.classList.remove('navopen'); });
   addEventListener('beforeunload', ev => { commitAll(); if (saver.pending()) { saver.flush(); ev.preventDefault(); } });
   document.addEventListener('visibilitychange', () => { if (document.hidden) { commitAll(); saver.flush(); } });
   app.hooks.saveState = () => { const s = $('.save'); if (s) { s.className = 'save ' + saver.state; s.innerHTML = saveHtml(); } };
@@ -143,4 +149,4 @@ export function wireShell() {
   };
 }
 const undoLast = () => { commitAll(); if (undo.pop()) { toast(L('تم التراجع.', 'Undone.'), 'ok', 2000); draw(); } };
-act({ nav: () => document.body.classList.toggle('navopen'), search: palette, undo: undoLast });
+act({ 'nav.g': el => { nav.open = nav.open === el.dataset.g ? '' : el.dataset.g; $('.nav').innerHTML = navHtml(); $(`.nav [data-g="${el.dataset.g}"]`)?.focus(); }, nav: () => document.body.classList.toggle('navopen'), search: palette, undo: undoLast });

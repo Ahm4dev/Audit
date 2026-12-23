@@ -38,4 +38,4 @@ npm test
 npm run e2e
 ```
 
-`npm run e2e` يحتاج Playwright، ويقبل اسم مجموعة واحدة: `workflow` أو `folder` أو `legacy` أو `pages` أو `papers`.
+`npm run e2e` يحتاج Playwright، ويقبل اسم مجموعة واحدة: `workflow` أو `folder` أو `legacy` أو `layout` أو `pages` أو `papers`.
