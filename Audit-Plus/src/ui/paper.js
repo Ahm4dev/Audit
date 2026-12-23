@@ -7,7 +7,7 @@ import { areaBy, extras, formsData, items, papers, papersData, procsByPaper, res
 import { fillLetter } from '../engine/docs.js';
 import { gridKey } from '../engine/grid.js';
 import { forPaper } from '../engine/inquiries.js';
-import { $, act, ask, badge, btn, card, confirm, empty, esc, fold, icon, note, slot, toast, view } from './dom.js';
+import { $, act, ask, badge, btn, card, confirm, empty, esc, fold, icon, note, slot, toast, view, menu, bar } from './dom.js';
 import { attachBox, attachments, checklist, field, grid, legacyGrid, userSelect } from './fields.js';
 import { page } from './shell.js';
 import { applies, customPapers, dispOf, href, isOn, liveRefs, paper, paperLink, paperState, progress, STATE, titleOf, unitOf } from './model.js';
@@ -16,13 +16,13 @@ import { procList } from './programme.js';
 import { inquiryList } from './client.js';
 import { entryRow, findingRow, noteRow } from './records.js';
 
-export const isaTags = l => (l || []).slice(0, 5).map(x => `<a class="badge" href="#/library/isa">ISA ${esc(x)}</a>`).join(' ');
-export const stateBadge = ref => { const s = paperState(ref), x = STATE[s.st]; return badge(L(x[0], x[1]), x[2]) + (s.stale ? ' ' + badge(L('عُدّلت بعد التوقيع', 'Changed after sign-off'), 'bad') : ''); };
+export const isaTags = l => (l || []).slice(0, 5).map(x => `<a class="badge" href="#/library/isa">${/^\d/.test(x) ? 'ISA ' : ''}${esc(x)}</a>`).join(' ');
+export const stateBadge = ref => { const s = paperState(ref), x = STATE[s.st]; return badge(L(x[0], x[1]), x[2] || 'quiet') + (s.stale ? ' ' + badge(L('عُدّلت بعد التوقيع', 'Changed after sign-off'), 'bad') : ''); };
 
 /* ---------- محتوى الأوراق ---------- */
 function form(ref, key) {
   const f = FORMS[key]; if (!f) return note(esc(key), 'warn');
-  return (f.obj ? `<p class="hint">${esc(T(f.obj))}</p>` : '') + (f.blocks || [f]).map((b, i) => {
+  return (f.obj && f.obj !== objective(paper(ref) || {}) ? `<p class="hint">${esc(T(f.obj))}</p>` : '') + (f.blocks || [f]).map((b, i) => {
     const id = key.replace(/\W/g, '') + i, kp = `wp.${ref}.${id}`; let h = b.h ? `<h3>${esc(T(b.h))}</h3>` : '';
     if (b.chk) h += checklist(b.chk, q => `${kp}.ck.${fnv(q)}`, q => `${kp}.ckc.${fnv(q)}`);
     if (b.memo) h += b.memo.map(q => field(`${kp}.memo.${fnv(q)}`, { label: T(q), t: 'area' })).join('');
@@ -142,10 +142,13 @@ page('paper', {
     const u = unitOf(ref), it = paper(u), a = it.area && areaBy[it.area], act0 = it0, ap = applies(u), s = paperState(u), sec = sections.find(x => x.id === it.sec), live = liveRefs(), i = live.indexOf(u);
     app.lock = !!s.part; const k = 'wp.' + u;
     const over = s.due && !s.reviewed && daysBetween(today(), s.due) < 0;
-    const h = `<div class="wph"><div class="t"><div><div class="crumb"><a href="${href('papers', it.sec)}">${esc(L(sec?.ar || 'أوراق مخصصة', sec?.en || 'Custom papers'))}</a></div><h1><span class="ref">${esc(it.disp)}</span> ${esc(titleOf(u))}</h1></div><div class="row">${slot('st:' + u, () => stateBadge(u), 'span')}${i > 0 ? `<a class="btn icon" title="${L('السابقة', 'Previous')}: ${esc(titleOf(live[i - 1]))}" href="${href('paper', live[i - 1])}">${icon('up')}</a>` : ''}${i >= 0 && live[i + 1] ? `<a class="btn icon" title="${L('التالية', 'Next')}: ${esc(titleOf(live[i + 1]))}" href="${href('paper', live[i + 1])}">${icon('down')}</a>` : ''}${btn('', 'paper.print', { ic: 'print', title: L('طباعة', 'Print'), data: { ref: u } })}${btn('Excel', 'paper.xlsx', { ic: 'down', data: { ref: u }, sm: 1 })}${readOnly() && !s.part ? '' : btn(ap.on ? L('استبعاد', 'Exclude') : L('إدراج', 'Include'), 'paper.toggle', { data: { ref: u }, sm: 1 })}</div></div>
+    const step = (r, back) => r ? `<a class="btn icon sm" title="${back ? L('السابقة', 'Previous') : L('التالية', 'Next')}: ${esc(titleOf(r))}" aria-label="${back ? L('الورقة السابقة', 'Previous paper') : L('الورقة التالية', 'Next paper')}" href="${href('paper', r)}">${icon('chev', back ? 'bk' : 'fw')}</a>` : '';
+    const more = btn(L('طباعة', 'Print'), 'paper.print', { ic: 'print', data: { ref: u } }) + btn(L('تنزيل Excel', 'Download Excel'), 'paper.xlsx', { ic: 'down', data: { ref: u } }) + (readOnly() && !s.part ? '' : btn(ap.on ? L('استبعاد من الارتباط', 'Exclude from engagement') : L('إدراج في الارتباط', 'Include in engagement'), 'paper.toggle', { ic: ap.on ? 'x' : 'plus', data: { ref: u } }));
+    const h = `<div class="wph"><div class="t"><div><div class="crumb"><a href="${href('papers', it.sec)}">${esc(L(sec?.ar || 'أوراق مخصصة', sec?.en || 'Custom papers'))}</a> ${slot('st:' + u, () => stateBadge(u), 'span')}${over ? ' ' + badge(L('متأخرة', 'Overdue'), 'bad') : ''}</div><h1><span class="ref">${esc(it.disp)}</span> ${esc(titleOf(u))}</h1></div><div class="tools">${step(i > 0 && live[i - 1], 1)}${step(i >= 0 && live[i + 1])}${menu(more, L('إجراءات', 'Actions'))}</div></div>
       ${ap.on ? '' : note(ap.why === 'manual' ? L('هذه الورقة مستبعدة من الارتباط ولا تدخل في التقدم.', 'This paper is excluded from the engagement and not counted in progress.') : ap.why === 'tb' ? L('لا يوجد رصيد لهذا المجال في الميزان، لذلك لا تُحتسب الورقة في التقدم. اضغط «إدراج» إن كانت لازمة.', 'This area has no trial balance amount, so the paper is not counted. Choose "Include" if you need it.') : L('أُجيب في بيانات المنشأة بأن هذا البند لا ينطبق.', 'Marked not applicable in the entity profile.'), 'warn')}
       ${s.part ? note(L('الورقة مقفلة بتوقيع الشريك. لتعديلها يُلغى توقيع الشريك أولًا.', 'Locked by partner sign-off. Remove the partner sign-off to edit.'), 'ok') : ''}${s.stale ? note(L('عُدّل المحتوى بعد آخر توقيع. راجع التعديل وأعد التوقيع.', 'Content changed after the last sign-off. Review the change and sign again.'), 'warn') : ''}
-      ${field(k + '.h.obj', { ph: L('هدف الورقة', 'Objective'), al: L('الهدف', 'Objective'), t: 'area', rows: 1, dv: T(objective(it)) })}<div class="row">${isaTags(it.isa)}<label class="row"><span class="mut">${L('المكلَّف', 'Assigned to')}</span>${userSelect(k + '.as', { al: L('المكلَّف', 'Assigned to'), cls: 'w' })}</label><label class="row"><span class="mut">${L('الاستحقاق', 'Due')}</span>${field(k + '.due', { t: 'date', al: L('الاستحقاق', 'Due') })}</label>${over ? badge(L('متأخرة', 'Overdue'), 'bad') : ''}</div>${signBar(u)}</div>`;
+      <div class="obj">${field(k + '.h.obj', { ph: L('هدف الورقة', 'Objective'), al: L('الهدف', 'Objective'), t: 'area', rows: 1, dv: T(objective(it)) })}</div>
+      <div class="wpm"><label><span>${L('المكلَّف', 'Assigned to')}</span>${userSelect(k + '.as', { al: L('المكلَّف', 'Assigned to'), cls: 'w' })}</label><label><span>${L('الاستحقاق', 'Due')}</span>${field(k + '.due', { t: 'date', al: L('الاستحقاق', 'Due') })}</label><div class="isa">${isaTags(it.isa)}</div>${signBar(u)}</div></div>`;
     const tabs = a ? `<nav class="tabs">${a.items.filter(r => r === u || isOn(r) || r === ref).map(r => `<a href="${href('paper', r)}"${r === ref ? ' aria-current="page"' : ''}>${esc(L(...(KIND[items[r].kind] || [items[r].ar, items[r].en])))}</a>`).join('')}</nav>` : '';
     const out = h + tabs + card('', body(act0, papers[arg] ? arg : '')) + shared(it) + paperOptions(); app.lock = false; return out;
   },
@@ -162,7 +165,7 @@ act({
 });
 
 /* ---------- قائمة الأوراق ---------- */
-const flt = { q: '', st: '', who: '' };
+const flt = { q: '', st: '', who: '', sec: '' };
 const matchPaper = r => { const s = paperState(r); return (!flt.st || (flt.st === 'stale' ? s.stale : flt.st === 'late' ? s.due && !s.reviewed && s.due < today() : s.st === flt.st)) && (!flt.who || s.as === flt.who); };
 export const paperRow = r => { const s = paperState(r), on = isOn(r); return `<li data-q="${esc((dispOf(r) + ' ' + titleOf(r)).toLowerCase())}"><a class="ref" href="${href('paper', r)}">${esc(dispOf(r))}</a><a class="n${on ? '' : ' off'}" href="${href('paper', r)}">${esc(titleOf(r))}</a><div class="m">${s.as ? `<small>${esc(users.nameOf(s.as))}</small>` : ''}${s.due && !s.reviewed ? `<small class="${s.due < today() ? 'badge bad' : ''}">${esc(s.due)}</small>` : ''}${on ? stateBadge(r) : badge(L('لا تنطبق', 'Not applicable')) + (readOnly() ? '' : btn(L('إدراج', 'Include'), 'paper.toggle', { data: { ref: r }, sm: 1 }))}</div></li>`; };
 const groupsOf = s => {
@@ -173,16 +176,25 @@ const areasIn = (s, g) => s.id === 'PP' ? Object.values(areaBy).filter(a => 'PP-
 page('papers', {
   needs: 'eng', title: () => L('أوراق العمل', 'Working papers'),
   html(arg) {
-    const id = sections.some(s => s.id === arg) ? arg : '', shown = sections.filter(s => !id || s.id === id), any = flt.st || flt.who;
-    const nav = `<nav>${[{ id: '', ar: 'كل الأقسام', en: 'All sections' }, ...sections].map(s => { const p = progress(s.id ? groupsOf(s).flatMap(g => g.refs).filter(isOn) : undefined); return `<a href="${href('papers', s.id)}"${s.id === id ? ' aria-current="page"' : ''}><span>${esc(L(s.ar, s.en))}</span><small>${p.prepared}/${p.total}</small></a>`; }).join('')}</nav>`;
-    const part = s => { const gs = groupsOf(s).map(g => { const all = g.refs.filter(matchPaper), on = all.filter(isOn), off = any ? [] : all.filter(r => !isOn(r)); return on.length + off.length ? `<h3>${esc(L(g.ar, g.en))}</h3><ul class="wl">${on.map(paperRow).join('')}</ul>${off.length ? fold('off:' + g.id, `<span class="mut">${L('لا تنطبق على هذا الارتباط', 'Not applicable to this engagement')}</span>`, () => `<ul class="wl">${off.map(paperRow).join('')}</ul>`, false, badge(off.length)) : ''}` : ''; }).join(''); return gs ? card(esc(L(s.ar, s.en)), gs) : ''; };
-    return `<div class="ph"><div><h1>${L('أوراق العمل', 'Working papers')}</h1><p>${L('تظهر الأوراق التي تنطبق حسب الميزان وبيانات المنشأة.', 'Papers shown apply based on the trial balance and entity profile.')}</p></div>${readOnly() ? '' : btn(L('ورقة مخصصة', 'Custom paper'), 'paper.new', { ic: 'plus', data: { sec: id } })}</div>
-      <div class="filters"><input type="search" data-act-in="papers.q" value="${esc(flt.q)}" placeholder="${L('بحث بالرقم أو الاسم', 'Search by reference or title')}" aria-label="${L('بحث', 'Search')}"><select data-act-ch="papers.f" data-f="st" aria-label="${L('الحالة', 'Status')}">${[['', L('كل الحالات', 'Any status')], ...Object.entries(STATE).map(([k, v]) => [k, L(v[0], v[1])]), ['stale', L('عُدّلت بعد التوقيع', 'Changed after sign-off')], ['late', L('متأخرة', 'Overdue')]].map(o => `<option value="${o[0]}"${flt.st === o[0] ? ' selected' : ''}>${o[1]}</option>`).join('')}</select><select data-act-ch="papers.f" data-f="who" aria-label="${L('المكلَّف', 'Assignee')}"><option value="">${L('كل الفريق', 'Everyone')}</option>${users.active().map(x => `<option value="${x.id}"${flt.who === x.id ? ' selected' : ''}>${esc(users.nameOf(x.id))}</option>`).join('')}</select></div>
-      <div class="tree">${nav}<div id="plist">${shown.map(part).join('') || empty(L('لا أوراق مطابقة', 'No matching papers'))}</div></div>`;
+    const secRefs = s => groupsOf(s).flatMap(g => g.refs).filter(isOn), any = flt.st || flt.who;
+    if (arg === 'all' || sections.some(s => s.id === arg)) flt.sec = arg; const id = flt.sec || sections.find(s => { const p = progress(secRefs(s)); return p.prepared < p.total; })?.id || 'all';
+    const nav = `<nav>${[...sections, { id: 'all', ar: 'كل الأقسام', en: 'All sections' }].map(s => { const p = progress(s.id === 'all' ? undefined : secRefs(s)); return `<a href="${href('papers', s.id)}"${s.id === id ? ' aria-current="page"' : ''}><span>${esc(L(s.ar, s.en))}</span><small>${p.prepared}/${p.total}</small>${bar(p.pct)}</a>`; }).join('')}</nav>`;
+    const part = s => { const gs = groupsOf(s).map(g => { const all = g.refs.filter(matchPaper), on = all.filter(isOn), off = any ? [] : all.filter(r => !isOn(r)); return on.length + off.length ? `<h3>${esc(L(g.ar, g.en))}</h3><ul class="wl">${on.map(paperRow).join('')}</ul>${off.length ? fold('off:' + g.id, `<span class="mut">${L('لا تنطبق على هذا الارتباط', 'Not applicable to this engagement')}</span>`, `<ul class="wl">${off.map(paperRow).join('')}</ul>`, false, badge(off.length)) : ''}` : ''; }).join(''); return gs ? `<div data-sec="${s.id}"${id === 'all' || id === s.id ? '' : ' data-off'}>${card(esc(L(s.ar, s.en)), gs)}</div>` : ''; };
+    return `<div class="ph"><div><h1>${L('أوراق العمل', 'Working papers')}</h1><p>${L('تظهر الأوراق التي تنطبق حسب الميزان وبيانات المنشأة.', 'Papers shown apply based on the trial balance and entity profile.')}</p></div>${readOnly() ? '' : btn(L('ورقة مخصصة', 'Custom paper'), 'paper.new', { ic: 'plus', data: { sec: id === 'all' ? '' : id } })}</div>
+      <div class="filters"><input type="search" data-act-in="papers.q" value="${esc(flt.q)}" placeholder="${L('بحث في كل الأقسام بالرقم أو الاسم', 'Search all sections by reference or title')}" aria-label="${L('بحث', 'Search')}"><select data-act-ch="papers.f" data-f="st" aria-label="${L('الحالة', 'Status')}">${[['', L('كل الحالات', 'Any status')], ...Object.entries(STATE).map(([k, v]) => [k, L(v[0], v[1])]), ['stale', L('عُدّلت بعد التوقيع', 'Changed after sign-off')], ['late', L('متأخرة', 'Overdue')]].map(o => `<option value="${o[0]}"${flt.st === o[0] ? ' selected' : ''}>${o[1]}</option>`).join('')}</select><select data-act-ch="papers.f" data-f="who" aria-label="${L('المكلَّف', 'Assignee')}"><option value="">${L('كل الفريق', 'Everyone')}</option>${users.active().map(x => `<option value="${x.id}"${flt.who === x.id ? ' selected' : ''}>${esc(users.nameOf(x.id))}</option>`).join('')}</select></div>
+      <div class="tree">${nav}<div id="plist">${sections.map(part).join('')}<div id="pnone" hidden>${empty(L('لا أوراق مطابقة', 'No matching papers'))}</div></div></div>`;
   },
   after() { filterPapers(); },
 });
-function filterPapers() { const q = flt.q.trim().toLowerCase(); for (const li of document.querySelectorAll('#plist li[data-q]')) li.hidden = !!q && !q.split(/\s+/).every(w => li.dataset.q.includes(w)); for (const c of document.querySelectorAll('#plist .card')) c.hidden = !!q && !c.querySelector('li[data-q]:not([hidden])'); }
+/** البحث والتصفية يشملان كل الأقسام؛ بدونهما يظهر القسم المختار فقط. */
+function filterPapers() {
+  const ws = flt.q.trim().toLowerCase().split(/\s+/).filter(Boolean), wide = ws.length || flt.st || flt.who, box = document.querySelector('#plist'); if (!box) return;
+  for (const li of box.querySelectorAll('li[data-q]')) li.hidden = !ws.every(w => li.dataset.q.includes(w));
+  for (const h of box.querySelectorAll('h3')) if (h.nextElementSibling?.matches('.wl')) h.hidden = h.nextElementSibling.hidden = !h.nextElementSibling.querySelector('li:not([hidden])');
+  for (const d of box.querySelectorAll('details')) { const hit = !!d.querySelector('li:not([hidden])'); d.hidden = !hit; if (ws.length && hit) d.open = true; }
+  let n = 0; for (const s of box.querySelectorAll('[data-sec]')) { s.hidden = (!wide && 'off' in s.dataset) || (ws.length > 0 && !s.querySelector('li[data-q]:not([hidden])')); if (!s.hidden) n++; }
+  document.querySelector('#pnone').hidden = n > 0;
+}
 act({
   'papers.q': el => { flt.q = el.value; filterPapers(); },
   'papers.f': el => { flt[el.dataset.f] = el.value; app.redraw(); },

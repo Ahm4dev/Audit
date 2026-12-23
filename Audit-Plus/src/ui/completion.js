@@ -8,7 +8,7 @@ import { areas, items, library } from '../content/index.js';
 import { assemblyDays, listState, readiness } from '../engine/completion.js';
 import { option } from '../engine/docs.js';
 import { summary } from '../engine/pbc.js';
-import { act, ask, badge, bar, btn, card, confirm, esc, fold, note, toast } from './dom.js';
+import { act, ask, badge, bar, btn, card, confirm, esc, fold, note, toast, icon } from './dom.js';
 import { check, checklist, field } from './fields.js';
 import { page } from './shell.js';
 import { cosoState, fs, href, isOn, ledger, liveRefs, mat, mis, openTies, paperState, tbReady } from './model.js';
@@ -21,10 +21,10 @@ export const ready = () => app.eng.cached('ready', () => readiness({
   get: G, refs: liveRefs(), state: paperState, tb: tbReady(), unclassified: ledger()?.unclassified.filter(x => Math.abs(x.cy) > 0.5).length || 0, sfpDiff: fs()?.difference().cy || 0, m: mat(), mis: mis(), records: k => app.eng.records(k), ties: openTies(),
   staleSamples: areas.filter(a => isOn(a.main)).flatMap(a => a.items).filter(r => items[r].kind === 'tod' && sampleStale(r)), sigNoResponse: riskRegister().filter(x => x.sg && !x.rs && !x.lib).length, pbc: summary(pbcData(), today()), coso: cosoState(), opinion: option(G, 'audrep', 'op'), jetRuns: [...app.eng.entries('jet.')].length > 0,
 }));
-const row = x => `<li>${badge(x.ok ? L('مكتمل', 'Done') : x.tone === 'bad' ? L('يلزم قبل الإصدار', 'Required') : L('يحتاج قرارًا', 'Needs decision'), x.ok ? 'ok' : x.tone)}<span class="g">${esc(x.t)}</span>${x.n && !x.ok ? `<b>${x.n}</b>` : ''}${x.ok ? '' : `<a class="btn sm" href="${href(x.page, x.arg || '')}">${L('فتح', 'Open')}</a>`}</li>`;
+const row = x => `<li>${icon(x.ok ? 'check' : 'alert', x.ok ? 'ok' : x.tone)}<span class="g">${esc(x.t)} <small>${esc(x.grp)}</small></span>${x.n && !x.ok ? `<b>${x.n}</b>` : ''}${x.ok ? '' : `<a class="btn sm" href="${href(x.page, x.arg || '')}">${L('فتح', 'Open')}</a>`}</li>`;
 export function completionBody() {
-  const r = ready(), g = [...new Set(r.list.map(x => x.grp))];
-  return `<p>${L('مكتمل', 'Done')} ${r.done} / ${r.list.length}</p>${bar(r.done / r.list.length * 100)}${r.blocking.length ? '' : note(L('لا توجد موانع آلية للإصدار. القرار النهائي للشريك.', 'No automatic blocks to issue. The final decision is the partner’s.'), 'ok')}${g.map(n => `<h3>${esc(n)}</h3><ul class="list">${r.list.filter(x => x.grp === n).sort((a, b) => a.ok - b.ok).map(row).join('')}</ul>`).join('')}`;
+  const r = ready(), done = r.list.filter(x => x.ok), left = r.list.filter(x => !x.ok), need = left.filter(x => x.tone === 'bad'), dec = left.filter(x => x.tone !== 'bad'), ul = l => `<ul class="list">${l.map(row).join('')}</ul>`;
+  return `<p>${L('مكتمل', 'Done')} ${done.length} / ${r.list.length}</p>${bar(done.length / r.list.length * 100)}${r.blocking.length ? '' : note(L('لا توجد موانع آلية للإصدار. القرار النهائي للشريك.', 'No automatic blocks to issue. The final decision is the partner’s.'), 'ok')}${need.length ? `<h3>${L('يلزم قبل إصدار التقرير', 'Required before issue')} (${need.length})</h3>${ul(need)}` : ''}${dec.length ? `<h3>${L('يحتاج قرارًا', 'Needs a decision')} (${dec.length})</h3>${ul(dec)}` : ''}${done.length ? fold('cmp:done', L('البنود المكتملة', 'Completed items'), () => ul(done), !left.length, badge(done.length, 'ok')) : ''}`;
 }
 const lists = (kind, src) => src.map(c => { const s = listState(G, kind, c); return fold(kind + ':' + c.id, esc(L(c.n, c.en)), () => checklist(c.it, q => `ck.${kind}:${c.id}:${fnv(q)}`, q => `ckc.${kind}:${c.id}:${fnv(q)}`) + field(`cc.${kind}:${c.id}`, { label: L('الخلاصة', 'Conclusion'), t: 'area', rows: 1 }), false, badge(`${s.n} / ${s.total}`, s.no ? 'warn' : s.done ? 'ok' : '')); }).join('');
 function archive() {
