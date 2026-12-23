@@ -1,0 +1,10047 @@
+{
+ "secs": [
+  {
+   "id": "PL",
+   "ar": "التخطيط",
+   "en": "Planning",
+   "groups": [
+    {
+     "id": "PL-setup",
+     "ar": "تأسيس الارتباط",
+     "en": "Engagement Set-up",
+     "items": [
+      "A100"
+     ]
+    },
+    {
+     "id": "PL-general",
+     "ar": "عام",
+     "en": "General",
+     "items": [
+      "A105",
+      "A110"
+     ]
+    },
+    {
+     "id": "PL-accept",
+     "ar": "قبول العميل / استمرار العلاقة",
+     "en": "Client Acceptance/Continuance",
+     "items": [
+      "A200",
+      "A205",
+      "A215",
+      "A220",
+      "A225",
+      "A230"
+     ]
+    },
+    {
+     "id": "PL-strategy",
+     "ar": "استراتيجية المراجعة العامة",
+     "en": "Overall Audit Strategy",
+     "items": [
+      "A300",
+      "A305",
+      "A315",
+      "A315-1",
+      "A315-2",
+      "A315-3",
+      "A315-4",
+      "A320",
+      "A330",
+      "A335",
+      "A340",
+      "A360"
+     ]
+    },
+    {
+     "id": "PL-eg",
+     "ar": "الالتزام القانوني والتنظيمي المصري",
+     "en": "Egypt Statutory and Regulatory Compliance",
+     "items": [
+      "A600",
+      "A610",
+      "A620",
+      "A630",
+      "A640"
+     ]
+    },
+    {
+     "id": "PL-meetings",
+     "ar": "اجتماعات العميل والمخرجات",
+     "en": "Client Meetings and Deliverables",
+     "items": [
+      "A350",
+      "A355Q"
+     ]
+    },
+    {
+     "id": "PL-team",
+     "ar": "مناقشات الفريق",
+     "en": "Team Discussions",
+     "items": [
+      "A400",
+      "A405",
+      "A410",
+      "A415"
+     ]
+    },
+    {
+     "id": "PL-mat",
+     "ar": "الأهمية النسبية",
+     "en": "Materiality",
+     "items": [
+      "A500"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "RA",
+   "ar": "تقييم المخاطر",
+   "en": "Risk Assessment",
+   "groups": [
+    {
+     "id": "RA-analytics",
+     "ar": "التحليلات",
+     "en": "Analytics",
+     "items": [
+      "B020",
+      "B030",
+      "B031"
+     ]
+    },
+    {
+     "id": "RA-review",
+     "ar": "المراجعة التحليلية",
+     "en": "Analytical Review",
+     "items": [
+      "B100"
+     ]
+    },
+    {
+     "id": "RA-entity",
+     "ar": "فهم المنشأة",
+     "en": "Understanding the Entity",
+     "items": [
+      "B200",
+      "B205",
+      "B210",
+      "B215",
+      "B220",
+      "B225",
+      "B230"
+     ]
+    },
+    {
+     "id": "RA-est",
+     "ar": "التقديرات المحاسبية",
+     "en": "Accounting Estimates",
+     "items": [
+      "B240",
+      "B250",
+      "B255",
+      "B260",
+      "B265"
+     ]
+    },
+    {
+     "id": "RA-ic",
+     "ar": "فهم مكونات الرقابة الداخلية",
+     "en": "Understanding Components of Internal Control",
+     "items": [
+      "B300",
+      "B305",
+      "B310",
+      "B315",
+      "B320",
+      "B325",
+      "B330",
+      "B335",
+      "B340",
+      "B350"
+     ]
+    },
+    {
+     "id": "RA-rmm",
+     "ar": "مجالات زيادة خطر التحريف الجوهري",
+     "en": "Identified Areas of Increased Risk of Material Misstatement",
+     "items": [
+      "B400",
+      "B405",
+      "B450"
+     ]
+    },
+    {
+     "id": "RA-summary",
+     "ar": "ملخص تقييم المخاطر",
+     "en": "Risk Assessment Summary",
+     "items": [
+      "B500",
+      "B510"
+     ]
+    },
+    {
+     "id": "RA-proc",
+     "ar": "إجراءات تقييم المخاطر",
+     "en": "Risk Assessment Procedures",
+     "items": [
+      "B600",
+      "B610"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "RR",
+   "ar": "الاستجابة للمخاطر",
+   "en": "Risk Response",
+   "groups": [
+    {
+     "id": "RR-toc",
+     "ar": "اختبارات الرقابة",
+     "en": "Tests of Control",
+     "items": [
+      "C050",
+      "C055",
+      "C060",
+      "C065",
+      "C070",
+      "C075",
+      "C080",
+      "C085",
+      "C090"
+     ]
+    },
+    {
+     "id": "RR-general",
+     "ar": "إجراءات المراجعة العامة",
+     "en": "General Audit Procedures",
+     "items": [
+      "C100",
+      "C110",
+      "C115",
+      "C120",
+      "C130",
+      "C135",
+      "C140",
+      "C145",
+      "C150",
+      "C155",
+      "C160",
+      "C165"
+     ]
+    },
+    {
+     "id": "RR-comp",
+     "ar": "التواصل مع مراجعي المكونات",
+     "en": "Component Auditor Communication",
+     "items": [
+      "C205",
+      "C210"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP",
+   "ar": "الخطط والإجراءات",
+   "en": "Plans and Procedures",
+   "groups": [
+    {
+     "id": "PP-NCA",
+     "ar": "الموجودات غير المتداولة",
+     "en": "Non-current assets",
+     "items": []
+    },
+    {
+     "id": "PP-CA",
+     "ar": "الموجودات المتداولة",
+     "en": "Current assets",
+     "items": []
+    },
+    {
+     "id": "PP-EQ",
+     "ar": "حقوق الملكية",
+     "en": "Equity",
+     "items": []
+    },
+    {
+     "id": "PP-NCL",
+     "ar": "المطلوبات غير المتداولة",
+     "en": "Non-current liabilities",
+     "items": []
+    },
+    {
+     "id": "PP-CL",
+     "ar": "المطلوبات المتداولة",
+     "en": "Current liabilities",
+     "items": []
+    },
+    {
+     "id": "PP-PL",
+     "ar": "قائمة الدخل والدخل الشامل",
+     "en": "Income statement",
+     "items": []
+    },
+    {
+     "id": "PP-sup",
+     "ar": "أوراق مكمّلة من المكتبة (مدمجة)",
+     "en": "Supplementary library papers",
+     "items": [
+      "SUP-U",
+      "SUP-Z"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CO",
+   "ar": "الإقفال",
+   "en": "Completion",
+   "groups": [
+    {
+     "id": "CO-mis",
+     "ar": "التحريفات المحددة",
+     "en": "Identified Misstatements",
+     "items": [
+      "D100",
+      "D200"
+     ]
+    },
+    {
+     "id": "CO-evidence",
+     "ar": "تقييم أدلة المراجعة",
+     "en": "Evaluate Audit Evidence",
+     "items": [
+      "D300",
+      "D305",
+      "D350"
+     ]
+    },
+    {
+     "id": "CO-findings",
+     "ar": "نتائج المراجعة",
+     "en": "Audit Findings",
+     "items": [
+      "D360"
+     ]
+    },
+    {
+     "id": "CO-fs",
+     "ar": "القوائم المالية وتقرير المراجعة",
+     "en": "Financial Statements and Audit Report",
+     "items": [
+      "D400",
+      "D401",
+      "D402",
+      "D403",
+      "D404",
+      "D406",
+      "D407",
+      "D405",
+      "D410",
+      "D415",
+      "D420",
+      "D425",
+      "D430"
+     ]
+    },
+    {
+     "id": "CO-tcwg",
+     "ar": "التقارير إلى المكلفين بالحوكمة",
+     "en": "Reports to Those Charged with Governance",
+     "items": [
+      "D500",
+      "D505",
+      "D510",
+      "D515",
+      "D520",
+      "D525",
+      "D530"
+     ]
+    },
+    {
+     "id": "CO-gov",
+     "ar": "محاضر اجتماعات الحوكمة",
+     "en": "Governance Meeting Notes",
+     "items": [
+      "D535"
+     ]
+    },
+    {
+     "id": "CO-reps",
+     "ar": "إقرارات الإدارة",
+     "en": "Management Representations",
+     "items": [
+      "D545"
+     ]
+    },
+    {
+     "id": "CO-wrap",
+     "ar": "الإقفال النهائي للارتباط",
+     "en": "Engagement Wrap-Up",
+     "items": [
+      "D600",
+      "D610",
+      "D615",
+      "D620",
+      "D625",
+      "D630"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PF",
+   "ar": "الملف الدائم",
+   "en": "Permanent File",
+   "groups": [
+    {
+     "id": "PF-file",
+     "ar": "الملف الدائم",
+     "en": "Permanent File",
+     "items": [
+      "D710",
+      "D720",
+      "D730",
+      "D740",
+      "D750",
+      "D760",
+      "D770",
+      "D780",
+      "D790",
+      "D795"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SD",
+   "ar": "مستندات النظام",
+   "en": "System Documents",
+   "groups": [
+    {
+     "id": "SD-art",
+     "ar": "مستندات جدول الاستجابة للمخاطر",
+     "en": "ART documents",
+     "items": [
+      "SD-1",
+      "SD-3",
+      "SD-4",
+      "SD-5"
+     ]
+    }
+   ]
+  }
+ ],
+ "items": {
+  "A100": {
+   "isa": [
+    "210",
+    "220",
+    "ISQM1"
+   ],
+   "disp": "A100",
+   "en": "Optimiser checklist - Initial Engagement Decisions",
+   "ar": "قائمة فحص — القرارات الأولية للارتباط",
+   "sec": "PL",
+   "grp": "PL-setup",
+   "ty": [
+    {
+     "t": "F",
+     "p": "eng_decisions"
+    }
+   ]
+  },
+  "A105": {
+   "disp": "A105",
+   "en": "Working papers supporting statement of cash flows",
+   "ar": "أوراق العمل المؤيدة لقائمة التدفقات النقدية",
+   "sec": "PL",
+   "grp": "PL-general",
+   "ty": [
+    {
+     "t": "X",
+     "p": "cfsupport"
+    }
+   ]
+  },
+  "A110": {
+   "disp": "A110",
+   "en": "Financial groupings assignment tool",
+   "ar": "أداة إسناد التجميعات المالية (التبويب)",
+   "sec": "PL",
+   "grp": "PL-general",
+   "ty": [
+    {
+     "t": "X",
+     "p": "groupings"
+    }
+   ]
+  },
+  "A200": {
+   "isa": [
+    "220",
+    "210",
+    "200"
+   ],
+   "disp": "A200",
+   "en": "Preliminary engagement activities",
+   "ar": "الأنشطة التمهيدية للارتباط",
+   "sec": "PL",
+   "grp": "PL-accept",
+   "ty": [
+    {
+     "t": "L",
+     "p": "A-01,A-02,A-03"
+    }
+   ]
+  },
+  "A205": {
+   "isa": [
+    "210"
+   ],
+   "disp": "A205",
+   "en": "Terms of engagement (engagement letter) - signed",
+   "ar": "شروط الارتباط (خطاب الارتباط) — موقّع",
+   "sec": "PL",
+   "grp": "PL-accept",
+   "ty": [
+    {
+     "t": "L",
+     "p": "A-04,A-05"
+    },
+    {
+     "t": "ATT",
+     "p": ""
+    }
+   ]
+  },
+  "A215": {
+   "isa": [
+    "510",
+    "220"
+   ],
+   "disp": "A215",
+   "en": "Letter to a predecessor accounting firm - signed",
+   "ar": "خطاب إلى مكتب المراجعة السابق — موقّع",
+   "sec": "PL",
+   "grp": "PL-accept",
+   "ty": [
+    {
+     "t": "L",
+     "p": "A-06"
+    },
+    {
+     "t": "ATT",
+     "p": ""
+    }
+   ]
+  },
+  "A220": {
+   "isa": [
+    "510",
+    "710"
+   ],
+   "disp": "A220",
+   "en": "Initial audit engagement - Opening balances",
+   "ar": "ارتباط المراجعة الأول — الأرصدة الافتتاحية",
+   "sec": "PL",
+   "grp": "PL-accept",
+   "ty": [
+    {
+     "t": "L",
+     "p": "V-12"
+    },
+    {
+     "t": "F",
+     "p": "opening"
+    }
+   ]
+  },
+  "A225": {
+   "isa": [
+    "510"
+   ],
+   "disp": "A225",
+   "en": "Letter to a successor accounting firm - Signed",
+   "ar": "خطاب إلى مكتب المراجعة اللاحق — موقّع",
+   "sec": "PL",
+   "grp": "PL-accept",
+   "ty": [
+    {
+     "t": "F",
+     "p": "letter_succ"
+    },
+    {
+     "t": "ATT",
+     "p": ""
+    }
+   ]
+  },
+  "A230": {
+   "isa": [
+    "220",
+    "300"
+   ],
+   "disp": "A230",
+   "en": "Worksheet - Engagement risk factors",
+   "ar": "ورقة عمل — عوامل خطر الارتباط",
+   "sec": "PL",
+   "grp": "PL-accept",
+   "ty": [
+    {
+     "t": "X",
+     "p": "eng_risk"
+    }
+   ]
+  },
+  "A300": {
+   "isa": [
+    "300",
+    "330"
+   ],
+   "disp": "A300",
+   "en": "Overall audit strategy",
+   "ar": "استراتيجية المراجعة العامة",
+   "sec": "PL",
+   "grp": "PL-strategy",
+   "ty": [
+    {
+     "t": "L",
+     "p": "A-10,A-11,A-12"
+    }
+   ]
+  },
+  "A305": {
+   "isa": [
+    "620",
+    "500",
+    "610"
+   ],
+   "disp": "A305",
+   "en": "Worksheet - Selecting an auditor's expert",
+   "ar": "ورقة عمل — اختيار خبير المراجع",
+   "sec": "PL",
+   "grp": "PL-strategy",
+   "ty": [
+    {
+     "t": "L",
+     "p": "A-15"
+    },
+    {
+     "t": "TPL",
+     "p": "expert"
+    }
+   ]
+  },
+  "A315": {
+   "isa": [
+    "402"
+   ],
+   "disp": "A315",
+   "en": "Worksheet - Understanding and evaluation of a service organisation",
+   "ar": "ورقة عمل — فهم وتقييم المنظمة الخدمية",
+   "sec": "PL",
+   "grp": "PL-strategy",
+   "ty": [
+    {
+     "t": "L",
+     "p": "A-17"
+    }
+   ]
+  },
+  "A315-1": {
+   "isa": [
+    "402"
+   ],
+   "disp": "A315-1",
+   "en": "Worksheet - Understanding and evaluation of a service organisation (1)",
+   "ar": "فهم المنظمة الخدمية (١) — الخدمات المقدمة وأهميتها",
+   "sec": "PL",
+   "grp": "PL-strategy",
+   "ty": [
+    {
+     "t": "F",
+     "p": "svc_1"
+    }
+   ]
+  },
+  "A315-2": {
+   "isa": [
+    "402"
+   ],
+   "disp": "A315-2",
+   "en": "Worksheet - Understanding and evaluation of a service organisation (2)",
+   "ar": "فهم المنظمة الخدمية (٢) — تقرير النوع 1 / النوع 2 (ISAE 3402)",
+   "sec": "PL",
+   "grp": "PL-strategy",
+   "ty": [
+    {
+     "t": "F",
+     "p": "svc_2"
+    }
+   ]
+  },
+  "A315-3": {
+   "isa": [
+    "402"
+   ],
+   "disp": "A315-3",
+   "en": "Worksheet - Understanding and evaluation of a service organisation (3)",
+   "ar": "فهم المنظمة الخدمية (٣) — الضوابط المكمّلة لدى المستخدم",
+   "sec": "PL",
+   "grp": "PL-strategy",
+   "ty": [
+    {
+     "t": "F",
+     "p": "svc_3"
+    }
+   ]
+  },
+  "A315-4": {
+   "isa": [
+    "402"
+   ],
+   "disp": "A315-4",
+   "en": "Worksheet - Understanding and evaluation of a service organisation (4)",
+   "ar": "فهم المنظمة الخدمية (٤) — المنظمات الفرعية والاستنتاج",
+   "sec": "PL",
+   "grp": "PL-strategy",
+   "ty": [
+    {
+     "t": "F",
+     "p": "svc_4"
+    }
+   ]
+  },
+  "A320": {
+   "isa": [
+    "610",
+    "315"
+   ],
+   "disp": "A320",
+   "en": "Worksheet - Understanding and evaluation of the internal audit function",
+   "ar": "ورقة عمل — فهم وتقييم وظيفة المراجعة الداخلية",
+   "sec": "PL",
+   "grp": "PL-strategy",
+   "ty": [
+    {
+     "t": "F",
+     "p": "ia_func"
+    },
+    {
+     "t": "TPL",
+     "p": "iaeval"
+    }
+   ]
+  },
+  "A330": {
+   "disp": "A330",
+   "en": "Worksheet - Provisions, estimates, allowances and accruals bias tracking",
+   "ar": "ورقة عمل — تتبع تحيّز المخصصات والتقديرات والاستحقاقات",
+   "sec": "PL",
+   "grp": "PL-strategy",
+   "ty": [
+    {
+     "t": "X",
+     "p": "bias"
+    }
+   ]
+  },
+  "A335": {
+   "isa": [
+    "300",
+    "220"
+   ],
+   "disp": "A335",
+   "en": "Preliminary time budget",
+   "ar": "الميزانية الزمنية المبدئية",
+   "sec": "PL",
+   "grp": "PL-strategy",
+   "ty": [
+    {
+     "t": "L",
+     "p": "A-13,A-14"
+    },
+    {
+     "t": "X",
+     "p": "timebudget"
+    }
+   ]
+  },
+  "A340": {
+   "disp": "A340",
+   "en": "Audit planning letter (Those charged with governance)",
+   "ar": "خطاب تخطيط المراجعة (المكلفون بالحوكمة) — موقّع",
+   "sec": "PL",
+   "grp": "PL-strategy",
+   "ty": [
+    {
+     "t": "ATT",
+     "p": ""
+    },
+    {
+     "t": "TPL",
+     "p": "tcwg"
+    }
+   ]
+  },
+  "A360": {
+   "isa": [
+    "600"
+   ],
+   "disp": "A360",
+   "en": "Worksheet - Selecting a component auditor",
+   "ar": "ورقة عمل — اختيار مراجع المكون",
+   "sec": "PL",
+   "grp": "PL-strategy",
+   "ty": [
+    {
+     "t": "L",
+     "p": "A-16"
+    }
+   ]
+  },
+  "A600": {
+   "isa": [
+    "250",
+    "550",
+    "700"
+   ],
+   "disp": "A600",
+   "en": "Companies Law compliance checklist",
+   "ar": "قائمة الالتزام بقانون الشركات",
+   "sec": "PL",
+   "grp": "PL-eg",
+   "ty": [
+    {
+     "t": "L",
+     "p": "EG-01"
+    }
+   ]
+  },
+  "A610": {
+   "isa": [
+    "250",
+    "315",
+    "330"
+   ],
+   "disp": "A610",
+   "en": "ETA e-invoicing and e-receipt compliance",
+   "ar": "الالتزام بالفاتورة والإيصال الإلكتروني (مصلحة الضرائب)",
+   "sec": "PL",
+   "grp": "PL-eg",
+   "ty": [
+    {
+     "t": "L",
+     "p": "EG-02"
+    }
+   ]
+  },
+  "A620": {
+   "isa": [
+    "250",
+    "240",
+    "315"
+   ],
+   "disp": "A620",
+   "en": "AML / CFT awareness and red flags",
+   "ar": "الوعي بمخاطر غسل الأموال وتمويل الإرهاب",
+   "sec": "PL",
+   "grp": "PL-eg",
+   "ty": [
+    {
+     "t": "L",
+     "p": "EG-03"
+    }
+   ]
+  },
+  "A630": {
+   "isa": [
+    "250",
+    "315"
+   ],
+   "disp": "A630",
+   "en": "Personal data protection and cybersecurity compliance",
+   "ar": "الالتزام بحماية البيانات الشخصية والأمن السيبراني",
+   "sec": "PL",
+   "grp": "PL-eg",
+   "ty": [
+    {
+     "t": "L",
+     "p": "EG-04"
+    }
+   ]
+  },
+  "A640": {
+   "isa": [
+    "200",
+    "700"
+   ],
+   "disp": "A640",
+   "en": "Egyptian standards application memo (EAS / ESA)",
+   "ar": "مذكرة تطبيق المعايير المصرية",
+   "sec": "PL",
+   "grp": "PL-eg",
+   "ty": [
+    {
+     "t": "L",
+     "p": "EG-05"
+    }
+   ]
+  },
+  "A350": {
+   "isa": [
+    "210",
+    "260"
+   ],
+   "disp": "A350",
+   "en": "Firm deliverables and client information letter",
+   "ar": "مخرجات المكتب وخطاب معلومات العميل",
+   "sec": "PL",
+   "grp": "PL-meetings",
+   "ty": [
+    {
+     "t": "F",
+     "p": "deliverables"
+    }
+   ]
+  },
+  "A355Q": {
+   "isa": [
+    "210",
+    "300"
+   ],
+   "disp": "A355Q",
+   "en": "Overall client information request",
+   "ar": "طلب معلومات العميل الشامل (قائمة PBC)",
+   "sec": "PL",
+   "grp": "PL-meetings",
+   "ty": [
+    {
+     "t": "X",
+     "p": "pbc"
+    }
+   ]
+  },
+  "A400": {
+   "isa": [
+    "220",
+    "315",
+    "240"
+   ],
+   "disp": "A400",
+   "en": "Team planning discussions",
+   "ar": "مناقشات تخطيط الفريق",
+   "sec": "PL",
+   "grp": "PL-team",
+   "ty": [
+    {
+     "t": "L",
+     "p": "A-14"
+    },
+    {
+     "t": "F",
+     "p": "team_discuss"
+    }
+   ]
+  },
+  "A405": {
+   "isa": [
+    "315"
+   ],
+   "disp": "A405",
+   "en": "Preparing the risk assessment procedures",
+   "ar": "إعداد إجراءات تقييم المخاطر",
+   "sec": "PL",
+   "grp": "PL-team",
+   "ty": [
+    {
+     "t": "F",
+     "p": "ra_procedures"
+    }
+   ]
+  },
+  "A410": {
+   "isa": [
+    "240"
+   ],
+   "disp": "A410",
+   "en": "Fraud scenarios",
+   "ar": "سيناريوهات الغش",
+   "sec": "PL",
+   "grp": "PL-team",
+   "ty": [
+    {
+     "t": "F",
+     "p": "fraud_scen"
+    },
+    {
+     "t": "L",
+     "p": "B-10,B-11"
+    }
+   ]
+  },
+  "A415": {
+   "isa": [
+    "315"
+   ],
+   "disp": "A415",
+   "en": "Worksheet - Inherent risk factors",
+   "ar": "ورقة عمل — عوامل الخطر المتأصل",
+   "sec": "PL",
+   "grp": "PL-team",
+   "ty": [
+    {
+     "t": "X",
+     "p": "inherent"
+    }
+   ]
+  },
+  "A500": {
+   "isa": [
+    "320",
+    "450"
+   ],
+   "disp": "A500",
+   "en": "Materiality",
+   "ar": "الأهمية النسبية",
+   "sec": "PL",
+   "grp": "PL-mat",
+   "ty": [
+    {
+     "t": "X",
+     "p": "mat"
+    }
+   ]
+  },
+  "B020": {
+   "disp": "B020",
+   "en": "CSV Transactions Import",
+   "ar": "استيراد القيود والمعاملات (CSV)",
+   "sec": "RA",
+   "grp": "RA-analytics",
+   "ty": [
+    {
+     "t": "X",
+     "p": "csvimport"
+    }
+   ]
+  },
+  "B030": {
+   "disp": "B030",
+   "en": "Data Completeness check",
+   "ar": "فحص اكتمال البيانات",
+   "sec": "RA",
+   "grp": "RA-analytics",
+   "ty": [
+    {
+     "t": "X",
+     "p": "completeness"
+    }
+   ]
+  },
+  "B031": {
+   "disp": "B031",
+   "en": "Data Completeness Results",
+   "ar": "نتائج فحص اكتمال البيانات",
+   "sec": "RA",
+   "grp": "RA-analytics",
+   "ty": [
+    {
+     "t": "X",
+     "p": "completeness_res"
+    }
+   ]
+  },
+  "B100": {
+   "isa": [
+    "520",
+    "315"
+   ],
+   "disp": "B100",
+   "en": "Analytical review",
+   "ar": "المراجعة التحليلية (الإجراءات التحليلية المبدئية)",
+   "sec": "RA",
+   "grp": "RA-review",
+   "ty": [
+    {
+     "t": "X",
+     "p": "analytics_prelim"
+    },
+    {
+     "t": "L",
+     "p": "B-19"
+    }
+   ]
+  },
+  "B200": {
+   "isa": [
+    "315"
+   ],
+   "disp": "B200",
+   "en": "Understanding the entity and its environment",
+   "ar": "فهم المنشأة وبيئتها",
+   "sec": "RA",
+   "grp": "RA-entity",
+   "ty": [
+    {
+     "t": "L",
+     "p": "A-22,A-07"
+    }
+   ]
+  },
+  "B205": {
+   "isa": [
+    "315",
+    "250"
+   ],
+   "disp": "B205",
+   "en": "Understanding the entity - Industry, regulatory, and other external factors",
+   "ar": "فهم المنشأة — الصناعة والبيئة التنظيمية والعوامل الخارجية",
+   "sec": "RA",
+   "grp": "RA-entity",
+   "ty": [
+    {
+     "t": "F",
+     "p": "entity_ext"
+    },
+    {
+     "t": "L",
+     "p": "A-19"
+    }
+   ]
+  },
+  "B210": {
+   "isa": [
+    "315"
+   ],
+   "disp": "B210",
+   "en": "Understanding the entity - Nature of the entity",
+   "ar": "فهم المنشأة — طبيعة المنشأة",
+   "sec": "RA",
+   "grp": "RA-entity",
+   "ty": [
+    {
+     "t": "F",
+     "p": "entity_nature"
+    }
+   ]
+  },
+  "B215": {
+   "isa": [
+    "315",
+    "540",
+    "700"
+   ],
+   "disp": "B215",
+   "en": "Understanding the entity - Financial reporting framework, accounting policies, estimates",
+   "ar": "فهم المنشأة — الإطار المحاسبي والسياسات المحاسبية والتقديرات",
+   "sec": "RA",
+   "grp": "RA-entity",
+   "ty": [
+    {
+     "t": "F",
+     "p": "entity_framework"
+    },
+    {
+     "t": "L",
+     "p": "V-05"
+    }
+   ]
+  },
+  "B220": {
+   "isa": [
+    "315"
+   ],
+   "disp": "B220",
+   "en": "Understanding the entity - Measurement and review of financial performance",
+   "ar": "فهم المنشأة — قياس ومراجعة الأداء المالي",
+   "sec": "RA",
+   "grp": "RA-entity",
+   "ty": [
+    {
+     "t": "F",
+     "p": "entity_perf"
+    }
+   ]
+  },
+  "B225": {
+   "isa": [
+    "315",
+    "540"
+   ],
+   "disp": "B225",
+   "en": "Worksheet - Understanding climate related issues on the entity",
+   "ar": "ورقة عمل — فهم القضايا المناخية وأثرها على المنشأة",
+   "sec": "RA",
+   "grp": "RA-entity",
+   "ty": [
+    {
+     "t": "F",
+     "p": "climate"
+    }
+   ]
+  },
+  "B230": {
+   "isa": [
+    "315",
+    "240"
+   ],
+   "disp": "B230",
+   "en": "Worksheet - Understanding the revenue streams of the entity",
+   "ar": "ورقة عمل — فهم مصادر إيرادات المنشأة",
+   "sec": "RA",
+   "grp": "RA-entity",
+   "ty": [
+    {
+     "t": "F",
+     "p": "rev_streams"
+    }
+   ]
+  },
+  "B240": {
+   "isa": [
+    "540"
+   ],
+   "disp": "B240",
+   "en": "Overview of Approaches to Accounting Estimates",
+   "ar": "نظرة عامة على مناهج التقديرات المحاسبية (ISA 540)",
+   "sec": "RA",
+   "grp": "RA-est",
+   "ty": [
+    {
+     "t": "F",
+     "p": "est_overview"
+    }
+   ]
+  },
+  "B250": {
+   "isa": [
+    "540"
+   ],
+   "disp": "B250",
+   "en": "Worksheet - Understanding accounting estimates",
+   "ar": "ورقة عمل — فهم التقديرات المحاسبية",
+   "sec": "RA",
+   "grp": "RA-est",
+   "ty": [
+    {
+     "t": "F",
+     "p": "est_understand"
+    }
+   ]
+  },
+  "B255": {
+   "isa": [
+    "540",
+    "620"
+   ],
+   "disp": "B255",
+   "en": "Worksheet - Understanding complex accounting estimates",
+   "ar": "ورقة عمل — فهم التقديرات المحاسبية المعقدة",
+   "sec": "RA",
+   "grp": "RA-est",
+   "ty": [
+    {
+     "t": "F",
+     "p": "est_complex"
+    }
+   ]
+  },
+  "B260": {
+   "disp": "B260",
+   "en": "Worksheet - Outcome of prior period accounting estimates",
+   "ar": "ورقة عمل — نتائج تقديرات الفترة السابقة",
+   "sec": "RA",
+   "grp": "RA-est",
+   "ty": [
+    {
+     "t": "X",
+     "p": "est_outcome"
+    }
+   ]
+  },
+  "B265": {
+   "disp": "B265",
+   "en": "Worksheet - Outcome of prior period accounting estimates (complex)",
+   "ar": "ورقة عمل — نتائج تقديرات الفترة السابقة (المعقدة)",
+   "sec": "RA",
+   "grp": "RA-est",
+   "ty": [
+    {
+     "t": "X",
+     "p": "est_outcome2"
+    }
+   ]
+  },
+  "B300": {
+   "isa": [
+    "315"
+   ],
+   "disp": "B300",
+   "en": "Understanding of the components of the entity's system of internal control",
+   "ar": "فهم مكونات نظام الرقابة الداخلية للمنشأة",
+   "sec": "RA",
+   "grp": "RA-ic",
+   "ty": [
+    {
+     "t": "L",
+     "p": "C-02,C-21,C-01"
+    }
+   ]
+  },
+  "B305": {
+   "isa": [
+    "315"
+   ],
+   "disp": "B305",
+   "en": "Understanding the IT Environment",
+   "ar": "فهم بيئة تقنية المعلومات",
+   "sec": "RA",
+   "grp": "RA-ic",
+   "ty": [
+    {
+     "t": "F",
+     "p": "it_env"
+    }
+   ]
+  },
+  "B310": {
+   "isa": [
+    "315"
+   ],
+   "disp": "B310",
+   "en": "Understanding the IT environment - Listing",
+   "ar": "فهم بيئة تقنية المعلومات — قائمة الأنظمة",
+   "sec": "RA",
+   "grp": "RA-ic",
+   "ty": [
+    {
+     "t": "F",
+     "p": "it_listing"
+    }
+   ]
+  },
+  "B315": {
+   "isa": [
+    "315",
+    "330"
+   ],
+   "disp": "B315",
+   "en": "Identifying risks through understanding the components of internal control",
+   "ar": "تحديد المخاطر من خلال فهم مكونات الرقابة الداخلية",
+   "sec": "RA",
+   "grp": "RA-ic",
+   "ty": [
+    {
+     "t": "L",
+     "p": "C-05"
+    }
+   ]
+  },
+  "B320": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "B320",
+   "en": "General IT Controls",
+   "ar": "ضوابط تقنية المعلومات العامة",
+   "sec": "RA",
+   "grp": "RA-ic",
+   "ty": [
+    {
+     "t": "L",
+     "p": "C-16,C-13,C-14,C-15,C-17,C-18,C-20"
+    }
+   ]
+  },
+  "B325": {
+   "isa": [
+    "315"
+   ],
+   "disp": "B325",
+   "en": "Worksheet - Control implementation - Business process controls",
+   "ar": "ورقة عمل — تطبيق الضوابط — ضوابط العمليات",
+   "sec": "RA",
+   "grp": "RA-ic",
+   "ty": [
+    {
+     "t": "L",
+     "p": "C-07,C-08"
+    }
+   ]
+  },
+  "B330": {
+   "isa": [
+    "315"
+   ],
+   "disp": "B330",
+   "en": "Information flow - Business process",
+   "ar": "تدفق المعلومات — العمليات",
+   "sec": "RA",
+   "grp": "RA-ic",
+   "ty": [
+    {
+     "t": "L",
+     "p": "C-03,C-04,C-06"
+    }
+   ]
+  },
+  "B335": {
+   "isa": [
+    "315"
+   ],
+   "disp": "B335",
+   "en": "Understanding the financial reporting process",
+   "ar": "فهم عملية إعداد التقارير المالية",
+   "sec": "RA",
+   "grp": "RA-ic",
+   "ty": [
+    {
+     "t": "F",
+     "p": "fin_reporting"
+    }
+   ]
+  },
+  "B340": {
+   "disp": "B340",
+   "en": "COSO internal control evaluation (5 components, 17 principles)",
+   "ar": "تقييم نظام الرقابة الداخلية وفق COSO (المكونات الخمسة والمبادئ السبعة عشر)",
+   "sec": "RA",
+   "grp": "RA-ic",
+   "ty": [
+    {
+     "t": "X",
+     "p": "coso"
+    }
+   ]
+  },
+  "B350": {
+   "disp": "B350",
+   "en": "Control report",
+   "ar": "تقرير الرقابة",
+   "sec": "RA",
+   "grp": "RA-ic",
+   "ty": [
+    {
+     "t": "X",
+     "p": "control_report"
+    }
+   ]
+  },
+  "B400": {
+   "isa": [
+    "315",
+    "330",
+    "240"
+   ],
+   "disp": "B400",
+   "en": "Assessment of RMM (including Fraud Risks)",
+   "ar": "تقييم مخاطر التحريف الجوهري (بما فيها مخاطر الغش)",
+   "sec": "RA",
+   "grp": "RA-rmm",
+   "ty": [
+    {
+     "t": "X",
+     "p": "rmm"
+    },
+    {
+     "t": "L",
+     "p": "B-05,B-06,B-07,B-08,B-09,B-12,B-13,B-14,B-15,B-16"
+    }
+   ]
+  },
+  "B405": {
+   "isa": [
+    "240"
+   ],
+   "disp": "B405",
+   "en": "Identifying fraud risks",
+   "ar": "تحديد مخاطر الغش",
+   "sec": "RA",
+   "grp": "RA-rmm",
+   "ty": [
+    {
+     "t": "F",
+     "p": "fraud_risks"
+    }
+   ]
+  },
+  "B450": {
+   "isa": [
+    "315"
+   ],
+   "disp": "B450",
+   "en": "Risk report",
+   "ar": "تقرير المخاطر",
+   "sec": "RA",
+   "grp": "RA-rmm",
+   "ty": [
+    {
+     "t": "X",
+     "p": "risk_report"
+    }
+   ]
+  },
+  "B500": {
+   "isa": [
+    "315"
+   ],
+   "disp": "B500",
+   "en": "Risk Assessment Report",
+   "ar": "تقرير تقييم المخاطر",
+   "sec": "RA",
+   "grp": "RA-summary",
+   "ty": [
+    {
+     "t": "X",
+     "p": "risk_summary"
+    },
+    {
+     "t": "TPL",
+     "p": "riskassess"
+    }
+   ]
+  },
+  "B510": {
+   "isa": [
+    "600",
+    "320",
+    "315"
+   ],
+   "disp": "B510",
+   "en": "Group audit program - Engagement scoping components",
+   "ar": "برنامج مراجعة المجموعة — نطاق المكونات",
+   "sec": "RA",
+   "grp": "RA-summary",
+   "ty": [
+    {
+     "t": "L",
+     "p": "U-01,U-02,U-03,U-04"
+    }
+   ]
+  },
+  "B600": {
+   "isa": [
+    "570"
+   ],
+   "disp": "B600",
+   "en": "Going concern identification",
+   "ar": "تحديد مؤشرات الاستمرارية",
+   "sec": "RA",
+   "grp": "RA-proc",
+   "ty": [
+    {
+     "t": "L",
+     "p": "A-21,R-01"
+    }
+   ]
+  },
+  "B610": {
+   "isa": [
+    "570"
+   ],
+   "disp": "B610",
+   "en": "Going concern considerations",
+   "ar": "اعتبارات الاستمرارية",
+   "sec": "RA",
+   "grp": "RA-proc",
+   "ty": [
+    {
+     "t": "L",
+     "p": "R-02,R-03,R-04,R-05,R-06,R-07,R-08,R-09,R-10"
+    }
+   ]
+  },
+  "C050": {
+   "isa": [
+    "330",
+    "530"
+   ],
+   "disp": "C050",
+   "en": "Worksheet - Sampling - Tests of controls - Revenues, receivables, receipts",
+   "ar": "ورقة عمل — العينات — اختبارات الرقابة — الإيرادات والمدينون والمقبوضات",
+   "sec": "RR",
+   "grp": "RR-toc",
+   "ty": [
+    {
+     "t": "X",
+     "p": "toc:rev"
+    }
+   ]
+  },
+  "C055": {
+   "isa": [
+    "330",
+    "530"
+   ],
+   "disp": "C055",
+   "en": "Worksheet - Sampling - Tests of controls - Purchases, payables, payments",
+   "ar": "ورقة عمل — العينات — اختبارات الرقابة — المشتريات والدائنون والمدفوعات",
+   "sec": "RR",
+   "grp": "RR-toc",
+   "ty": [
+    {
+     "t": "X",
+     "p": "toc:pur"
+    }
+   ]
+  },
+  "C060": {
+   "isa": [
+    "330",
+    "530"
+   ],
+   "disp": "C060",
+   "en": "Worksheet - Sampling - Tests of controls - Payroll",
+   "ar": "ورقة عمل — العينات — اختبارات الرقابة — الرواتب",
+   "sec": "RR",
+   "grp": "RR-toc",
+   "ty": [
+    {
+     "t": "X",
+     "p": "toc:pay"
+    }
+   ]
+  },
+  "C065": {
+   "isa": [
+    "330",
+    "530"
+   ],
+   "disp": "C065",
+   "en": "Worksheet - Sampling - Tests of controls - Financial reporting",
+   "ar": "ورقة عمل — العينات — اختبارات الرقابة — إعداد التقارير المالية",
+   "sec": "RR",
+   "grp": "RR-toc",
+   "ty": [
+    {
+     "t": "X",
+     "p": "toc:fr"
+    }
+   ]
+  },
+  "C070": {
+   "isa": [
+    "330",
+    "530"
+   ],
+   "disp": "C070",
+   "en": "Worksheet - Sampling - Tests of controls - Investments",
+   "ar": "ورقة عمل — العينات — اختبارات الرقابة — الاستثمارات",
+   "sec": "RR",
+   "grp": "RR-toc",
+   "ty": [
+    {
+     "t": "X",
+     "p": "toc:invst"
+    }
+   ]
+  },
+  "C075": {
+   "isa": [
+    "330",
+    "530"
+   ],
+   "disp": "C075",
+   "en": "Worksheet - Sampling - Tests of controls - Inventory",
+   "ar": "ورقة عمل — العينات — اختبارات الرقابة — المخزون",
+   "sec": "RR",
+   "grp": "RR-toc",
+   "ty": [
+    {
+     "t": "X",
+     "p": "toc:inv"
+    }
+   ]
+  },
+  "C080": {
+   "isa": [
+    "330",
+    "530"
+   ],
+   "disp": "C080",
+   "en": "Worksheet - Sampling - Tests of controls - Treasury",
+   "ar": "ورقة عمل — العينات — اختبارات الرقابة — الخزينة",
+   "sec": "RR",
+   "grp": "RR-toc",
+   "ty": [
+    {
+     "t": "X",
+     "p": "toc:tre"
+    }
+   ]
+  },
+  "C085": {
+   "isa": [
+    "330",
+    "530"
+   ],
+   "disp": "C085",
+   "en": "Worksheet - Fixed assets - Sampling - Tests of controls",
+   "ar": "ورقة عمل — الأصول الثابتة — العينات — اختبارات الرقابة",
+   "sec": "RR",
+   "grp": "RR-toc",
+   "ty": [
+    {
+     "t": "X",
+     "p": "toc:fa"
+    }
+   ]
+  },
+  "C090": {
+   "isa": [
+    "330",
+    "530"
+   ],
+   "disp": "C090",
+   "en": "Worksheet - Tests of controls - Financial statement level controls",
+   "ar": "ورقة عمل — اختبارات الرقابة — الضوابط على مستوى القوائم المالية",
+   "sec": "RR",
+   "grp": "RR-toc",
+   "ty": [
+    {
+     "t": "X",
+     "p": "toc:entity"
+    }
+   ]
+  },
+  "C100": {
+   "isa": [
+    "330",
+    "300"
+   ],
+   "disp": "C100",
+   "en": "Audit response to assessed risks",
+   "ar": "استجابة المراجعة للمخاطر المقيّمة",
+   "sec": "RR",
+   "grp": "RR-general",
+   "ty": [
+    {
+     "t": "X",
+     "p": "response"
+    },
+    {
+     "t": "L",
+     "p": "B-17,B-18"
+    }
+   ]
+  },
+  "C110": {
+   "isa": [
+    "330"
+   ],
+   "disp": "C110",
+   "en": "Responding to risk at the financial statement level",
+   "ar": "الاستجابة للمخاطر على مستوى القوائم المالية",
+   "sec": "RR",
+   "grp": "RR-general",
+   "ty": [
+    {
+     "t": "F",
+     "p": "fs_level_resp"
+    }
+   ]
+  },
+  "C115": {
+   "isa": [
+    "570"
+   ],
+   "disp": "C115",
+   "en": "Worksheet - Going-concern evaluation",
+   "ar": "ورقة عمل — تقييم الاستمرارية",
+   "sec": "RR",
+   "grp": "RR-general",
+   "ty": [
+    {
+     "t": "F",
+     "p": "gc_eval"
+    },
+    {
+     "t": "L",
+     "p": "R-09,R-10"
+    },
+    {
+     "t": "TPL",
+     "p": "gcmemo"
+    }
+   ]
+  },
+  "C120": {
+   "isa": [
+    "505"
+   ],
+   "disp": "C120",
+   "en": "Worksheet - Summary of external confirmations",
+   "ar": "ورقة عمل — ملخص المصادقات الخارجية",
+   "sec": "RR",
+   "grp": "RR-general",
+   "ty": [
+    {
+     "t": "X",
+     "p": "confirmations"
+    }
+   ]
+  },
+  "C130": {
+   "isa": [
+    "501",
+    "505"
+   ],
+   "disp": "C130",
+   "en": "Litigation, claims and non-compliance",
+   "ar": "القضايا والمطالبات وعدم الالتزام",
+   "sec": "RR",
+   "grp": "RR-general",
+   "ty": [
+    {
+     "t": "L",
+     "p": "A-20,Q-01,Q-02,Q-03,Q-04,Q-05"
+    },
+    {
+     "t": "TPL",
+     "p": "legalconf"
+    }
+   ]
+  },
+  "C135": {
+   "isa": [
+    "560"
+   ],
+   "disp": "C135",
+   "en": "Subsequent events",
+   "ar": "الأحداث اللاحقة",
+   "sec": "RR",
+   "grp": "RR-general",
+   "ty": [
+    {
+     "t": "L",
+     "p": "S-01,S-02,S-03,S-04,S-05,S-06,S-07,S-08,S-09"
+    },
+    {
+     "t": "TPL",
+     "p": "subsev"
+    }
+   ]
+  },
+  "C140": {
+   "isa": [
+    "550",
+    "505"
+   ],
+   "disp": "C140",
+   "en": "Worksheet - Related party transactions",
+   "ar": "ورقة عمل — معاملات الأطراف ذات العلاقة",
+   "sec": "RR",
+   "grp": "RR-general",
+   "ty": [
+    {
+     "t": "L",
+     "p": "A-18,O-01,O-02,O-03,O-04,O-05,O-06,O-07"
+    },
+    {
+     "t": "TPL",
+     "p": "rpmemo"
+    }
+   ]
+  },
+  "C145": {
+   "isa": [
+    "240",
+    "330"
+   ],
+   "disp": "C145",
+   "en": "Use of journal entries",
+   "ar": "استخدام القيود اليومية",
+   "sec": "RR",
+   "grp": "RR-general",
+   "ty": [
+    {
+     "t": "L",
+     "p": "T-01,T-02,T-03,T-04,T-05,T-06,T-07,T-08,T-09"
+    },
+    {
+     "t": "X",
+     "p": "jetlink"
+    }
+   ]
+  },
+  "C150": {
+   "isa": [
+    "500"
+   ],
+   "disp": "C150",
+   "en": "Statement of cash flows - Audit procedures",
+   "ar": "إجراءات مراجعة قائمة التدفقات النقدية",
+   "sec": "RR",
+   "grp": "RR-general",
+   "ty": [
+    {
+     "t": "X",
+     "p": "cfproc"
+    }
+   ]
+  },
+  "C155": {
+   "isa": [
+    "ISQM1",
+    "220"
+   ],
+   "disp": "C155",
+   "en": "Documenting consultation",
+   "ar": "توثيق الاستشارات",
+   "sec": "RR",
+   "grp": "RR-general",
+   "ty": [
+    {
+     "t": "F",
+     "p": "consultation"
+    }
+   ]
+  },
+  "C160": {
+   "isa": [
+    "700",
+    "710"
+   ],
+   "disp": "C160",
+   "en": "Financial reporting - Audit procedures",
+   "ar": "إجراءات مراجعة إعداد التقارير المالية",
+   "sec": "RR",
+   "grp": "RR-general",
+   "ty": [
+    {
+     "t": "L",
+     "p": "V-01,V-02,V-03,V-04,V-06,V-07,V-08,V-09,V-10,V-11"
+    }
+   ]
+  },
+  "C165": {
+   "isa": [
+    "600"
+   ],
+   "disp": "C165",
+   "en": "Worksheet - Evaluating the work of a component auditor",
+   "ar": "ورقة عمل — تقييم عمل مراجع المكون",
+   "sec": "RR",
+   "grp": "RR-general",
+   "ty": [
+    {
+     "t": "L",
+     "p": "U-05,U-07"
+    }
+   ]
+  },
+  "C205": {
+   "disp": "C205",
+   "en": "Letter to a component auditor",
+   "ar": "خطاب إلى مراجع المكون",
+   "sec": "RR",
+   "grp": "RR-comp",
+   "ty": [
+    {
+     "t": "TPL",
+     "p": "groupinst"
+    }
+   ]
+  },
+  "C210": {
+   "isa": [
+    "600"
+   ],
+   "disp": "C210",
+   "en": "Instructions for a component auditor",
+   "ar": "تعليمات لمراجع المكون",
+   "sec": "RR",
+   "grp": "RR-comp",
+   "ty": [
+    {
+     "t": "L",
+     "p": "U-06"
+    }
+   ]
+  },
+  "D100": {
+   "isa": [
+    "450",
+    "530"
+   ],
+   "disp": "D100",
+   "en": "Evaluation of misstatements identified",
+   "ar": "تقييم التحريفات المحددة",
+   "sec": "CO",
+   "grp": "CO-mis",
+   "ty": [
+    {
+     "t": "L",
+     "p": "W-01,W-02,W-03,W-04,W-05,W-07,W-08,W-09,W-10"
+    }
+   ]
+  },
+  "D200": {
+   "isa": [
+    "450"
+   ],
+   "disp": "D200",
+   "en": "Summary of misstatements",
+   "ar": "ملخص التحريفات",
+   "sec": "CO",
+   "grp": "CO-mis",
+   "ty": [
+    {
+     "t": "X",
+     "p": "mis_summary"
+    },
+    {
+     "t": "L",
+     "p": "W-06"
+    },
+    {
+     "t": "TPL",
+     "p": "sum450"
+    }
+   ]
+  },
+  "D300": {
+   "isa": [
+    "600",
+    "620",
+    "610"
+   ],
+   "disp": "D300",
+   "en": "Evaluation of work performed by others involved in the audit",
+   "ar": "تقييم عمل الآخرين المشاركين في المراجعة",
+   "sec": "CO",
+   "grp": "CO-evidence",
+   "ty": [
+    {
+     "t": "F",
+     "p": "others_work"
+    }
+   ]
+  },
+  "D305": {
+   "isa": [
+    "220"
+   ],
+   "disp": "D305",
+   "en": "Worksheet - Engagement quality review checklist",
+   "ar": "ورقة عمل — قائمة فحص مراجعة جودة الارتباط",
+   "sec": "CO",
+   "grp": "CO-evidence",
+   "ty": [
+    {
+     "t": "L",
+     "p": "A-23,X-03"
+    },
+    {
+     "t": "TPL",
+     "p": "eqr"
+    }
+   ]
+  },
+  "D350": {
+   "isa": [
+    "220"
+   ],
+   "disp": "D350",
+   "en": "Partner and manager summary",
+   "ar": "ملخص الشريك والمدير",
+   "sec": "CO",
+   "grp": "CO-evidence",
+   "ty": [
+    {
+     "t": "X",
+     "p": "partner_summary"
+    },
+    {
+     "t": "TPL",
+     "p": "compmemo"
+    }
+   ]
+  },
+  "D360": {
+   "isa": [
+    "701"
+   ],
+   "disp": "D360",
+   "en": "Key audit matters",
+   "ar": "أمور المراجعة الرئيسية",
+   "sec": "CO",
+   "grp": "CO-findings",
+   "ty": [
+    {
+     "t": "L",
+     "p": "X-21"
+    }
+   ]
+  },
+  "D400": {
+   "isa": [
+    "700"
+   ],
+   "disp": "D400",
+   "en": "Simple Statements",
+   "ar": "القوائم المبسطة (من الميزان بعد التسويات)",
+   "sec": "CO",
+   "grp": "CO-fs",
+   "ty": [
+    {
+     "t": "X",
+     "p": "fs_simple"
+    }
+   ]
+  },
+  "D401": {
+   "disp": "D401",
+   "en": "Statement of financial position",
+   "ar": "قائمة المركز المالي",
+   "sec": "CO",
+   "grp": "CO-fs",
+   "ty": [
+    {
+     "t": "X",
+     "p": "fs_sfp"
+    }
+   ]
+  },
+  "D402": {
+   "disp": "D402",
+   "en": "Income statement",
+   "ar": "قائمة الدخل (الأرباح أو الخسائر)",
+   "sec": "CO",
+   "grp": "CO-fs",
+   "ty": [
+    {
+     "t": "X",
+     "p": "fs_pl"
+    }
+   ]
+  },
+  "D403": {
+   "disp": "D403",
+   "en": "Statement of comprehensive income",
+   "ar": "قائمة الدخل الشامل",
+   "sec": "CO",
+   "grp": "CO-fs",
+   "ty": [
+    {
+     "t": "X",
+     "p": "fs_oci"
+    }
+   ]
+  },
+  "D404": {
+   "disp": "D404",
+   "en": "Statement of changes in equity",
+   "ar": "قائمة التغير في حقوق الملكية",
+   "sec": "CO",
+   "grp": "CO-fs",
+   "ty": [
+    {
+     "t": "X",
+     "p": "fs_soce"
+    }
+   ]
+  },
+  "D406": {
+   "disp": "D406",
+   "en": "Statement of cash flows (indirect)",
+   "ar": "قائمة التدفقات النقدية (الطريقة غير المباشرة)",
+   "sec": "CO",
+   "grp": "CO-fs",
+   "ty": [
+    {
+     "t": "X",
+     "p": "fs_cf"
+    }
+   ]
+  },
+  "D407": {
+   "disp": "D407",
+   "en": "Notes to the financial statements",
+   "ar": "الإيضاحات المتممة للقوائم المالية",
+   "sec": "CO",
+   "grp": "CO-fs",
+   "ty": [
+    {
+     "t": "X",
+     "p": "fs_notes"
+    }
+   ]
+  },
+  "D405": {
+   "isa": [
+    "700"
+   ],
+   "disp": "D405",
+   "en": "Draft financial statements",
+   "ar": "مسودة القوائم المالية",
+   "sec": "CO",
+   "grp": "CO-fs",
+   "ty": [
+    {
+     "t": "X",
+     "p": "fs_draft"
+    }
+   ]
+  },
+  "D410": {
+   "isa": [
+    "700"
+   ],
+   "disp": "D410",
+   "en": "Final financial statements",
+   "ar": "القوائم المالية النهائية",
+   "sec": "CO",
+   "grp": "CO-fs",
+   "ty": [
+    {
+     "t": "X",
+     "p": "fs_final"
+    }
+   ]
+  },
+  "D415": {
+   "isa": [
+    "700"
+   ],
+   "disp": "D415",
+   "en": "Financial statements for regulatory filing",
+   "ar": "القوائم المالية للإيداع لدى الجهات الرقابية",
+   "sec": "CO",
+   "grp": "CO-fs",
+   "ty": [
+    {
+     "t": "F",
+     "p": "fs_regulatory"
+    }
+   ]
+  },
+  "D420": {
+   "isa": [
+    "720"
+   ],
+   "disp": "D420",
+   "en": "Annual report review",
+   "ar": "مراجعة التقرير السنوي (المعلومات الأخرى)",
+   "sec": "CO",
+   "grp": "CO-fs",
+   "ty": [
+    {
+     "t": "L",
+     "p": "V-13"
+    }
+   ]
+  },
+  "D425": {
+   "isa": [
+    "250",
+    "540"
+   ],
+   "disp": "D425",
+   "en": "Tax filings",
+   "ar": "الإقرارات الضريبية",
+   "sec": "CO",
+   "grp": "CO-fs",
+   "ty": [
+    {
+     "t": "F",
+     "p": "tax_filings"
+    }
+   ]
+  },
+  "D430": {
+   "isa": [
+    "700",
+    "720",
+    "250"
+   ],
+   "disp": "D430",
+   "en": "Auditor's statutory reporting matters (Egypt)",
+   "ar": "متطلبات التقرير القانونية على مراقب الحسابات",
+   "sec": "CO",
+   "grp": "CO-fs",
+   "ty": [
+    {
+     "t": "L",
+     "p": "EG-06"
+    }
+   ]
+  },
+  "D500": {
+   "isa": [
+    "260"
+   ],
+   "disp": "D500",
+   "en": "Communications with Management/TCWG",
+   "ar": "الاتصال بالإدارة والمكلفين بالحوكمة",
+   "sec": "CO",
+   "grp": "CO-tcwg",
+   "ty": [
+    {
+     "t": "L",
+     "p": "X-09"
+    },
+    {
+     "t": "TPL",
+     "p": "tcwg"
+    }
+   ]
+  },
+  "D505": {
+   "isa": [
+    "260",
+    "265"
+   ],
+   "disp": "D505",
+   "en": "Worksheet - Matters to be communicated to management and TCWG",
+   "ar": "ورقة عمل — الأمور الواجب إبلاغها للإدارة والمكلفين بالحوكمة",
+   "sec": "CO",
+   "grp": "CO-tcwg",
+   "ty": [
+    {
+     "t": "F",
+     "p": "matters_comm"
+    }
+   ]
+  },
+  "D510": {
+   "isa": [
+    "260"
+   ],
+   "disp": "D510",
+   "en": "Communications to be made by the auditor with TCWG and management",
+   "ar": "الاتصالات المطلوبة من المراجع مع المكلفين بالحوكمة والإدارة",
+   "sec": "CO",
+   "grp": "CO-tcwg",
+   "ty": [
+    {
+     "t": "F",
+     "p": "comm_requirements"
+    }
+   ]
+  },
+  "D515": {
+   "disp": "D515",
+   "en": "Management letter",
+   "ar": "خطاب الإدارة",
+   "sec": "CO",
+   "grp": "CO-tcwg",
+   "ty": [
+    {
+     "t": "TPL",
+     "p": "mgmtletter"
+    }
+   ]
+  },
+  "D520": {
+   "isa": [
+    "260"
+   ],
+   "disp": "D520",
+   "en": "Report for those charged with governance",
+   "ar": "تقرير للمكلفين بالحوكمة",
+   "sec": "CO",
+   "grp": "CO-tcwg",
+   "ty": [
+    {
+     "t": "F",
+     "p": "tcwg_report"
+    }
+   ]
+  },
+  "D525": {
+   "isa": [
+    "260"
+   ],
+   "disp": "D525",
+   "en": "Audit findings - Sample letter",
+   "ar": "نتائج المراجعة — خطاب نموذجي",
+   "sec": "CO",
+   "grp": "CO-tcwg",
+   "ty": [
+    {
+     "t": "F",
+     "p": "findings_letter"
+    }
+   ]
+  },
+  "D530": {
+   "isa": [
+    "330",
+    "265"
+   ],
+   "disp": "D530",
+   "en": "Significant deficiencies in internal control (TCWG)",
+   "ar": "أوجه القصور الجوهرية في الرقابة الداخلية (المكلفون بالحوكمة)",
+   "sec": "CO",
+   "grp": "CO-tcwg",
+   "ty": [
+    {
+     "t": "L",
+     "p": "C-10,C-11,C-12,X-10"
+    },
+    {
+     "t": "TPL",
+     "p": "deflet"
+    }
+   ]
+  },
+  "D535": {
+   "isa": [
+    "260"
+   ],
+   "disp": "D535",
+   "en": "Governance meeting notes",
+   "ar": "ملاحظات اجتماعات الحوكمة",
+   "sec": "CO",
+   "grp": "CO-gov",
+   "ty": [
+    {
+     "t": "F",
+     "p": "gov_notes"
+    }
+   ]
+  },
+  "D545": {
+   "isa": [
+    "580"
+   ],
+   "disp": "D545",
+   "en": "Written representations (management representation letter)",
+   "ar": "الإقرارات المكتوبة (خطاب إقرارات الإدارة)",
+   "sec": "CO",
+   "grp": "CO-reps",
+   "ty": [
+    {
+     "t": "L",
+     "p": "X-08"
+    },
+    {
+     "t": "ATT",
+     "p": ""
+    }
+   ]
+  },
+  "D600": {
+   "isa": [
+    "220",
+    "230",
+    "700",
+    "330"
+   ],
+   "disp": "D600",
+   "en": "Audit completion",
+   "ar": "إقفال المراجعة",
+   "sec": "CO",
+   "grp": "CO-wrap",
+   "ty": [
+    {
+     "t": "L",
+     "p": "X-01,X-22,X-23"
+    }
+   ]
+  },
+  "D610": {
+   "isa": [
+    "700",
+    "701",
+    "705",
+    "706",
+    "720"
+   ],
+   "disp": "D610",
+   "en": "Reporting checklist",
+   "ar": "قائمة فحص إعداد التقرير",
+   "sec": "CO",
+   "grp": "CO-wrap",
+   "ty": [
+    {
+     "t": "L",
+     "p": "X-13,X-12"
+    }
+   ]
+  },
+  "D615": {
+   "isa": [
+    "230",
+    "220"
+   ],
+   "disp": "D615",
+   "en": "Documentation checklist",
+   "ar": "قائمة فحص التوثيق",
+   "sec": "CO",
+   "grp": "CO-wrap",
+   "ty": [
+    {
+     "t": "L",
+     "p": "X-11,X-04"
+    }
+   ]
+  },
+  "D620": {
+   "isa": [
+    "705",
+    "706"
+   ],
+   "disp": "D620",
+   "en": "Audit report",
+   "ar": "تقرير المراجعة",
+   "sec": "CO",
+   "grp": "CO-wrap",
+   "ty": [
+    {
+     "t": "L",
+     "p": "X-14,X-15,X-16,X-17,X-18,X-19,X-20"
+    },
+    {
+     "t": "TPL",
+     "p": "audrep"
+    }
+   ]
+  },
+  "D625": {
+   "isa": [
+    "520",
+    "560",
+    "570",
+    "550",
+    "220",
+    "230"
+   ],
+   "disp": "D625",
+   "en": "Checklist - Audit completion",
+   "ar": "قائمة فحص — إقفال المراجعة",
+   "sec": "CO",
+   "grp": "CO-wrap",
+   "ty": [
+    {
+     "t": "L",
+     "p": "X-02,X-05,X-06,X-07"
+    },
+    {
+     "t": "F",
+     "p": "completion_check"
+    }
+   ]
+  },
+  "D630": {
+   "isa": [
+    "220",
+    "210"
+   ],
+   "disp": "D630",
+   "en": "Worksheet - Withdrawal",
+   "ar": "ورقة عمل — الانسحاب من الارتباط",
+   "sec": "CO",
+   "grp": "CO-wrap",
+   "ty": [
+    {
+     "t": "F",
+     "p": "withdrawal"
+    }
+   ]
+  },
+  "D710": {
+   "isa": [
+    "230"
+   ],
+   "disp": "D710",
+   "en": "Business plan",
+   "ar": "خطة العمل",
+   "sec": "PF",
+   "grp": "PF-file",
+   "ty": [
+    {
+     "t": "F",
+     "p": "pf_doc"
+    }
+   ]
+  },
+  "D720": {
+   "isa": [
+    "230"
+   ],
+   "disp": "D720",
+   "en": "Organisation chart",
+   "ar": "الهيكل التنظيمي",
+   "sec": "PF",
+   "grp": "PF-file",
+   "ty": [
+    {
+     "t": "F",
+     "p": "pf_doc"
+    }
+   ]
+  },
+  "D730": {
+   "isa": [
+    "230"
+   ],
+   "disp": "D730",
+   "en": "Articles of incorporation",
+   "ar": "عقد التأسيس",
+   "sec": "PF",
+   "grp": "PF-file",
+   "ty": [
+    {
+     "t": "F",
+     "p": "pf_doc"
+    }
+   ]
+  },
+  "D740": {
+   "isa": [
+    "230"
+   ],
+   "disp": "D740",
+   "en": "Corporate bylaws",
+   "ar": "النظام الأساسي واللوائح الداخلية",
+   "sec": "PF",
+   "grp": "PF-file",
+   "ty": [
+    {
+     "t": "F",
+     "p": "pf_doc"
+    }
+   ]
+  },
+  "D750": {
+   "isa": [
+    "315"
+   ],
+   "disp": "D750",
+   "en": "Details of corporate reorganisation",
+   "ar": "تفاصيل إعادة الهيكلة المؤسسية",
+   "sec": "PF",
+   "grp": "PF-file",
+   "ty": [
+    {
+     "t": "F",
+     "p": "pf_reorg"
+    }
+   ]
+  },
+  "D760": {
+   "isa": [
+    "230"
+   ],
+   "disp": "D760",
+   "en": "Shareholders buy/sell agreement",
+   "ar": "اتفاقية الشراء والبيع بين المساهمين",
+   "sec": "PF",
+   "grp": "PF-file",
+   "ty": [
+    {
+     "t": "F",
+     "p": "pf_doc"
+    }
+   ]
+  },
+  "D770": {
+   "isa": [
+    "230"
+   ],
+   "disp": "D770",
+   "en": "Partnership agreement",
+   "ar": "عقد الشراكة",
+   "sec": "PF",
+   "grp": "PF-file",
+   "ty": [
+    {
+     "t": "F",
+     "p": "pf_doc"
+    }
+   ]
+  },
+  "D780": {
+   "isa": [
+    "230"
+   ],
+   "disp": "D780",
+   "en": "Commercial register and tax card",
+   "ar": "السجل التجاري والبطاقة الضريبية وشهادات التسجيل",
+   "sec": "PF",
+   "grp": "PF-file",
+   "ty": [
+    {
+     "t": "F",
+     "p": "pf_doc"
+    }
+   ]
+  },
+  "D790": {
+   "isa": [
+    "230"
+   ],
+   "disp": "D790",
+   "en": "General assembly and board minutes (key)",
+   "ar": "محاضر الجمعية العامة ومجلس الإدارة (الجوهرية)",
+   "sec": "PF",
+   "grp": "PF-file",
+   "ty": [
+    {
+     "t": "F",
+     "p": "pf_doc"
+    }
+   ]
+  },
+  "D795": {
+   "isa": [
+    "230"
+   ],
+   "disp": "D795",
+   "en": "Significant contracts, licences and permits",
+   "ar": "العقود الجوهرية والتراخيص والتصاريح",
+   "sec": "PF",
+   "grp": "PF-file",
+   "ty": [
+    {
+     "t": "F",
+     "p": "pf_doc"
+    }
+   ]
+  },
+  "SD-1": {
+   "disp": "SD-1",
+   "en": "Audit Response Table Settings",
+   "ar": "إعدادات جدول الاستجابة للمخاطر",
+   "sec": "SD",
+   "grp": "SD-art",
+   "ty": [
+    {
+     "t": "X",
+     "p": "art_settings"
+    }
+   ]
+  },
+  "SD-3": {
+   "disp": "SD-3",
+   "en": "GC - Author mode visibility form",
+   "ar": "نموذج التحكم في ظهور واستبعاد الأوراق (وضع المؤلف)",
+   "sec": "SD",
+   "grp": "SD-art",
+   "ty": [
+    {
+     "t": "X",
+     "p": "visibility"
+    }
+   ]
+  },
+  "SD-4": {
+   "disp": "SD-4",
+   "en": "PMSD",
+   "ar": "إعدادات الأهمية النسبية والعينات الافتراضية (PMSD)",
+   "sec": "SD",
+   "grp": "SD-art",
+   "ty": [
+    {
+     "t": "X",
+     "p": "pmsd"
+    }
+   ]
+  },
+  "SD-5": {
+   "disp": "SD-5",
+   "en": "Tests of Details settings form",
+   "ar": "نموذج إعدادات اختبارات التفاصيل",
+   "sec": "SD",
+   "grp": "SD-art",
+   "ty": [
+    {
+     "t": "X",
+     "p": "tod_settings"
+    }
+   ]
+  },
+  "1-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "1.101",
+   "en": "Property, Plant and Equipment — Audit procedures and risk response",
+   "ar": "الممتلكات والآلات والمعدات — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "PPE",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "1-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "1.101E",
+   "en": "Property, Plant and Equipment — Accounting estimate — Risk assessment and response",
+   "ar": "الممتلكات والآلات والمعدات — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "PPE",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "1-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "1.120",
+   "en": "Worksheet - Property, Plant and Equipment - Substantive analytical procedures",
+   "ar": "ورقة عمل — الممتلكات والآلات والمعدات — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "PPE",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "1-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "1.125",
+   "en": "Worksheet - Property, Plant and Equipment - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الممتلكات والآلات والمعدات — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "PPE",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "H-01",
+    "H-02",
+    "H-03",
+    "H-04",
+    "H-05",
+    "H-06",
+    "H-07",
+    "H-08",
+    "H-09",
+    "H-10",
+    "H-11",
+    "H-18",
+    "H-20"
+   ]
+  },
+  "3-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "3.101",
+   "en": "Construction in Progress and Capital Advances — Audit procedures and risk response",
+   "ar": "المشروعات تحت التنفيذ والدفعات الرأسمالية المقدمة — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "CIP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "3-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "3.101E",
+   "en": "Construction in Progress and Capital Advances — Accounting estimate — Risk assessment and response",
+   "ar": "المشروعات تحت التنفيذ والدفعات الرأسمالية المقدمة — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "CIP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "3-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "3.120",
+   "en": "Worksheet - Construction in Progress and Capital Advances - Substantive analytical procedures",
+   "ar": "ورقة عمل — المشروعات تحت التنفيذ والدفعات الرأسمالية المقدمة — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "CIP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "3-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "3.125",
+   "en": "Worksheet - Construction in Progress and Capital Advances - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — المشروعات تحت التنفيذ والدفعات الرأسمالية المقدمة — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "CIP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "H-12",
+    "H-13"
+   ]
+  },
+  "5-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "5.101",
+   "en": "Investment Property — Audit procedures and risk response",
+   "ar": "الاستثمارات العقارية — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "IP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "5-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "5.101E",
+   "en": "Investment Property — Accounting estimate — Risk assessment and response",
+   "ar": "الاستثمارات العقارية — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "IP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "5-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "5.120",
+   "en": "Worksheet - Investment Property - Substantive analytical procedures",
+   "ar": "ورقة عمل — الاستثمارات العقارية — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "IP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "5-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "5.125",
+   "en": "Worksheet - Investment Property - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الاستثمارات العقارية — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "IP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "H-21",
+    "L-06"
+   ]
+  },
+  "10-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "10.101",
+   "en": "Intangible Assets — Audit procedures and risk response",
+   "ar": "الأصول غير الملموسة والشهرة — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "INT",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "10-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "10.101E",
+   "en": "Intangible Assets — Accounting estimate — Risk assessment and response",
+   "ar": "الأصول غير الملموسة والشهرة — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "INT",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "10-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "10.120",
+   "en": "Worksheet - Intangible Assets - Substantive analytical procedures",
+   "ar": "ورقة عمل — الأصول غير الملموسة والشهرة — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "INT",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "10-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "10.125",
+   "en": "Worksheet - Intangible Assets - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الأصول غير الملموسة والشهرة — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "INT",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "H-15",
+    "H-16",
+    "H-17",
+    "H-19",
+    "U-14"
+   ]
+  },
+  "20-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "20.101",
+   "en": "Investments — Audit procedures and risk response",
+   "ar": "الاستثمارات المالية طويلة الأجل — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "INV",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "20-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "20.101E",
+   "en": "Investments — Accounting estimate — Risk assessment and response",
+   "ar": "الاستثمارات المالية طويلة الأجل — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "INV",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "20-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "20.120",
+   "en": "Worksheet - Investments - Substantive analytical procedures",
+   "ar": "ورقة عمل — الاستثمارات المالية طويلة الأجل — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "INV",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "20-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "20.125",
+   "en": "Worksheet - Investments - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الاستثمارات المالية طويلة الأجل — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "INV",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "L-01",
+    "L-02",
+    "L-03",
+    "L-04",
+    "L-05",
+    "L-07",
+    "L-10",
+    "L-11"
+   ]
+  },
+  "21-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "21.101",
+   "en": "Investments in Subsidiaries, Associates and Joint Ventures — Audit procedures and risk response",
+   "ar": "الاستثمارات في الشركات التابعة والزميلة والمشروعات المشتركة — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "ASC",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "21-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "21.101E",
+   "en": "Investments in Subsidiaries, Associates and Joint Ventures — Accounting estimate — Risk assessment and response",
+   "ar": "الاستثمارات في الشركات التابعة والزميلة والمشروعات المشتركة — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "ASC",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "21-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "21.120",
+   "en": "Worksheet - Investments in Subsidiaries, Associates and Joint Ventures - Substantive analytical procedures",
+   "ar": "ورقة عمل — الاستثمارات في الشركات التابعة والزميلة والمشروعات المشتركة — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "ASC",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "21-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "21.125",
+   "en": "Worksheet - Investments in Subsidiaries, Associates and Joint Ventures - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الاستثمارات في الشركات التابعة والزميلة والمشروعات المشتركة — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "ASC",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "L-12",
+    "L-13"
+   ]
+  },
+  "35-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "35.101",
+   "en": "Receivables, Non-Current — Audit procedures and risk response",
+   "ar": "الأرصدة المدينة طويلة الأجل — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "NCR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "35-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "35.101E",
+   "en": "Receivables, Non-Current — Accounting estimate — Risk assessment and response",
+   "ar": "الأرصدة المدينة طويلة الأجل — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "NCR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "35-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "35.120",
+   "en": "Worksheet - Receivables, Non-Current - Substantive analytical procedures",
+   "ar": "ورقة عمل — الأرصدة المدينة طويلة الأجل — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "NCR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "35-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "35.125",
+   "en": "Worksheet - Receivables, Non-Current - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الأرصدة المدينة طويلة الأجل — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "NCR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "E-05"
+   ]
+  },
+  "40-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "40.101",
+   "en": "Agricultural Assets — Audit procedures and risk response",
+   "ar": "الأصول البيولوجية (الزراعية) — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "AGR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "40-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "40.101E",
+   "en": "Agricultural Assets — Accounting estimate — Risk assessment and response",
+   "ar": "الأصول البيولوجية (الزراعية) — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "AGR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "40-110": {
+   "isa": [
+    "540"
+   ],
+   "disp": "40.110",
+   "en": "Agricultural asset count checklist",
+   "ar": "قائمة فحص جرد الأصول البيولوجية",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "AGR",
+   "ty": [
+    {
+     "t": "L",
+     "p": "H-22"
+    }
+   ],
+   "kind": "special"
+  },
+  "40-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "40.120",
+   "en": "Worksheet - Agricultural Assets - Substantive analytical procedures",
+   "ar": "ورقة عمل — الأصول البيولوجية (الزراعية) — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "AGR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "40-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "40.125",
+   "en": "Worksheet - Agricultural Assets - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الأصول البيولوجية (الزراعية) — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCA",
+   "area": "AGR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "P-07"
+   ]
+  },
+  "110-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "110.101",
+   "en": "Inventories — Audit procedures and risk response",
+   "ar": "المخزون — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "INVT",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "110-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "110.101E",
+   "en": "Inventories — Accounting estimate — Risk assessment and response",
+   "ar": "المخزون — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "INVT",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "110-110": {
+   "isa": [
+    "501"
+   ],
+   "disp": "110.110",
+   "en": "Inventory count checklist",
+   "ar": "قائمة فحص جرد المخزون",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "INVT",
+   "ty": [
+    {
+     "t": "L",
+     "p": "G-03,G-04,G-05,G-06,G-07"
+    }
+   ],
+   "kind": "special"
+  },
+  "110-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "110.120",
+   "en": "Worksheet - Inventories - Substantive analytical procedures",
+   "ar": "ورقة عمل — المخزون — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "INVT",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "110-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "110.125",
+   "en": "Worksheet - Inventories - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — المخزون — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "INVT",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "G-01",
+    "G-02",
+    "G-08",
+    "G-09",
+    "G-10",
+    "G-11",
+    "G-12",
+    "G-13",
+    "G-14",
+    "G-15",
+    "G-16",
+    "G-17",
+    "G-18",
+    "G-19"
+   ]
+  },
+  "A5-2-1": {
+   "disp": "A5.2-1",
+   "en": "Inventory consigned to others confirmation",
+   "ar": "مصادقة المخزون لدى الغير (أمانات)",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "INVT",
+   "ty": [
+    {
+     "t": "TPL",
+     "p": "arconf"
+    }
+   ],
+   "kind": "special"
+  },
+  "A5-2-2": {
+   "isa": [
+    "501"
+   ],
+   "disp": "A5.2-2",
+   "en": "Inventory consigned to others confirmation - Sample response letter",
+   "ar": "مصادقة المخزون لدى الغير — خطاب رد نموذجي",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "INVT",
+   "ty": [
+    {
+     "t": "F",
+     "p": "letter_consign"
+    }
+   ],
+   "kind": "special"
+  },
+  "A6-1": {
+   "isa": [
+    "501"
+   ],
+   "disp": "A6.1",
+   "en": "Inventory held at outside locations inquiry",
+   "ar": "استفسار المخزون المحتفظ به في مواقع خارجية",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "INVT",
+   "ty": [
+    {
+     "t": "F",
+     "p": "inv_outside"
+    }
+   ],
+   "kind": "special"
+  },
+  "120-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "120.101",
+   "en": "Other Financial Assets, Current — Audit procedures and risk response",
+   "ar": "الأصول المالية الأخرى المتداولة — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "OFA",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "120-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "120.101E",
+   "en": "Other Financial Assets, Current — Accounting estimate — Risk assessment and response",
+   "ar": "الأصول المالية الأخرى المتداولة — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "OFA",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "120-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "120.120",
+   "en": "Worksheet - Other Financial Assets, Current - Substantive analytical procedures",
+   "ar": "ورقة عمل — الأصول المالية الأخرى المتداولة — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "OFA",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "120-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "120.125",
+   "en": "Worksheet - Other Financial Assets, Current - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الأصول المالية الأخرى المتداولة — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "OFA",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod"
+  },
+  "122-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "122.101",
+   "en": "Derivatives and Hedging — Audit procedures and risk response",
+   "ar": "المشتقات المالية ومحاسبة التحوط — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "DER",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "122-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "122.101E",
+   "en": "Derivatives and Hedging — Accounting estimate — Risk assessment and response",
+   "ar": "المشتقات المالية ومحاسبة التحوط — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "DER",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "122-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "122.120",
+   "en": "Worksheet - Derivatives and Hedging - Substantive analytical procedures",
+   "ar": "ورقة عمل — المشتقات المالية ومحاسبة التحوط — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "DER",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "122-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "122.125",
+   "en": "Worksheet - Derivatives and Hedging - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — المشتقات المالية ومحاسبة التحوط — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "DER",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "L-08",
+    "L-09"
+   ]
+  },
+  "130-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "130.101",
+   "en": "Receivables, Current (Trade and Other) — Audit procedures and risk response",
+   "ar": "الذمم المدينة المتداولة (التجارية والأخرى) — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "REC",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "130-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "130.101E",
+   "en": "Receivables, Current (Trade and Other) — Accounting estimate — Risk assessment and response",
+   "ar": "الذمم المدينة المتداولة (التجارية والأخرى) — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "REC",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "130-110": {
+   "isa": [
+    "505",
+    "500"
+   ],
+   "disp": "130.110",
+   "en": "Accounts receivable confirmation - Supplementary procedures",
+   "ar": "مصادقات المدينين — الإجراءات البديلة والمكملة",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "REC",
+   "ty": [
+    {
+     "t": "L",
+     "p": "F-06,F-07"
+    }
+   ],
+   "kind": "special"
+  },
+  "130-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "130.120",
+   "en": "Worksheet - Receivables, Current (Trade and Other) - Substantive analytical procedures",
+   "ar": "ورقة عمل — الذمم المدينة المتداولة (التجارية والأخرى) — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "REC",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "130-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "130.125",
+   "en": "Worksheet - Receivables, Current (Trade and Other) - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الذمم المدينة المتداولة (التجارية والأخرى) — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "REC",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "F-01",
+    "F-02",
+    "F-03",
+    "F-04",
+    "F-05",
+    "F-08",
+    "F-09",
+    "F-15",
+    "F-16",
+    "I-11",
+    "I-13",
+    "J-12",
+    "Q-06"
+   ]
+  },
+  "A5-1": {
+   "disp": "A5.1",
+   "en": "Accounts receivable confirmation",
+   "ar": "مصادقة أرصدة المدينين",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "REC",
+   "ty": [
+    {
+     "t": "TPL",
+     "p": "arconf"
+    }
+   ],
+   "kind": "special"
+  },
+  "133-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "133.101",
+   "en": "Contract Assets and Contract Liabilities (IFRS 15) — Audit procedures and risk response",
+   "ar": "أصول والتزامات العقود (IFRS 15) — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "CON",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "133-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "133.101E",
+   "en": "Contract Assets and Contract Liabilities (IFRS 15) — Accounting estimate — Risk assessment and response",
+   "ar": "أصول والتزامات العقود (IFRS 15) — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "CON",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "133-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "133.120",
+   "en": "Worksheet - Contract Assets and Contract Liabilities (IFRS 15) - Substantive analytical procedures",
+   "ar": "ورقة عمل — أصول والتزامات العقود (IFRS 15) — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "CON",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "133-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "133.125",
+   "en": "Worksheet - Contract Assets and Contract Liabilities (IFRS 15) - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — أصول والتزامات العقود (IFRS 15) — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "CON",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "F-17",
+    "F-18",
+    "F-20",
+    "F-19",
+    "F-21"
+   ]
+  },
+  "135-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "135.101",
+   "en": "Prepayments — Audit procedures and risk response",
+   "ar": "المصروفات المدفوعة مقدمًا — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "PRE",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "135-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "135.120",
+   "en": "Worksheet - Prepayments - Substantive analytical procedures",
+   "ar": "ورقة عمل — المصروفات المدفوعة مقدمًا — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "PRE",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "135-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "135.125",
+   "en": "Worksheet - Prepayments - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — المصروفات المدفوعة مقدمًا — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "PRE",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "I-10"
+   ]
+  },
+  "140-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "140.101",
+   "en": "Cash and Cash Equivalents — Audit procedures and risk response",
+   "ar": "النقدية وما في حكمها — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "CASH",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "140-110": {
+   "isa": [
+    "500",
+    "240"
+   ],
+   "disp": "140.110",
+   "en": "Bank reconciliation procedures",
+   "ar": "إجراءات التسويات البنكية",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "CASH",
+   "ty": [
+    {
+     "t": "L",
+     "p": "E-04,E-07,E-08,E-09"
+    }
+   ],
+   "kind": "special"
+  },
+  "140-115": {
+   "isa": [
+    "500"
+   ],
+   "disp": "140.115",
+   "en": "Cash count procedures",
+   "ar": "إجراءات جرد النقدية",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "CASH",
+   "ty": [
+    {
+     "t": "L",
+     "p": "E-02,E-03"
+    }
+   ],
+   "kind": "special"
+  },
+  "140-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "140.120",
+   "en": "Worksheet - Cash and Cash Equivalents - Substantive analytical procedures",
+   "ar": "ورقة عمل — النقدية وما في حكمها — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "CASH",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "140-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "140.125",
+   "en": "Worksheet - Cash and Cash Equivalents - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — النقدية وما في حكمها — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CA",
+   "area": "CASH",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "E-01",
+    "E-06",
+    "E-10",
+    "E-11",
+    "E-12",
+    "E-13",
+    "E-14"
+   ]
+  },
+  "200-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "200.101",
+   "en": "Equity — Audit procedures and risk response",
+   "ar": "حقوق الملكية — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-EQ",
+   "area": "EQY",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "200-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "200.120",
+   "en": "Worksheet - Equity - Substantive analytical procedures",
+   "ar": "ورقة عمل — حقوق الملكية — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-EQ",
+   "area": "EQY",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "200-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "200.125",
+   "en": "Worksheet - Equity - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — حقوق الملكية — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-EQ",
+   "area": "EQY",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "N-01",
+    "N-02",
+    "N-03",
+    "N-04",
+    "N-05",
+    "N-06",
+    "N-07",
+    "N-08",
+    "N-13",
+    "N-09",
+    "N-10",
+    "N-11",
+    "U-15"
+   ]
+  },
+  "205-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "205.101",
+   "en": "Non-controlling Interests and Consolidation — Audit procedures and risk response",
+   "ar": "الحقوق غير المسيطرة والتجميع — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-EQ",
+   "area": "NCI",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "205-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "205.120",
+   "en": "Worksheet - Non-controlling Interests and Consolidation - Substantive analytical procedures",
+   "ar": "ورقة عمل — الحقوق غير المسيطرة والتجميع — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-EQ",
+   "area": "NCI",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "205-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "205.125",
+   "en": "Worksheet - Non-controlling Interests and Consolidation - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الحقوق غير المسيطرة والتجميع — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-EQ",
+   "area": "NCI",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "N-12",
+    "U-13"
+   ]
+  },
+  "300-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "300.101",
+   "en": "Borrowings, Non-Current — Audit procedures and risk response",
+   "ar": "القروض طويلة الأجل والسندات — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "BOR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "300-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "300.120",
+   "en": "Worksheet - Borrowings, Non-Current - Substantive analytical procedures",
+   "ar": "ورقة عمل — القروض طويلة الأجل والسندات — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "BOR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "300-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "300.125",
+   "en": "Worksheet - Borrowings, Non-Current - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — القروض طويلة الأجل والسندات — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "BOR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "K-01",
+    "K-02",
+    "K-03",
+    "K-04",
+    "K-05",
+    "K-06",
+    "K-07",
+    "K-08",
+    "K-09",
+    "K-12",
+    "K-11"
+   ]
+  },
+  "A5-3": {
+   "disp": "A5.3",
+   "en": "Non-Current Borrowings Confirmation",
+   "ar": "مصادقة القروض طويلة الأجل",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "BOR",
+   "ty": [
+    {
+     "t": "TPL",
+     "p": "bankconf"
+    }
+   ],
+   "kind": "special"
+  },
+  "330-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "330.101",
+   "en": "Other Liabilities, Non-Current — Audit procedures and risk response",
+   "ar": "الالتزامات غير المتداولة الأخرى — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "ONL",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "330-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "330.120",
+   "en": "Worksheet - Other Liabilities, Non-Current - Substantive analytical procedures",
+   "ar": "ورقة عمل — الالتزامات غير المتداولة الأخرى — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "ONL",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "330-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "330.125",
+   "en": "Worksheet - Other Liabilities, Non-Current - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الالتزامات غير المتداولة الأخرى — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "ONL",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod"
+  },
+  "335-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "335.101",
+   "en": "Government Grants — Audit procedures and risk response",
+   "ar": "المنح الحكومية — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "GG",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "335-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "335.120",
+   "en": "Worksheet - Government Grants - Substantive analytical procedures",
+   "ar": "ورقة عمل — المنح الحكومية — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "GG",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "335-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "335.125",
+   "en": "Worksheet - Government Grants - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — المنح الحكومية — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "GG",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod"
+  },
+  "340-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "340.101",
+   "en": "Leases for Lessees (IFRS 16 — Right-of-use assets and lease liabilities) — Audit procedures and risk response",
+   "ar": "عقود الإيجار — المستأجر (IFRS 16: أصول حق الاستخدام والتزامات الإيجار) — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "LES",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "340-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "340.101E",
+   "en": "Leases for Lessees (IFRS 16 — Right-of-use assets and lease liabilities) — Accounting estimate — Risk assessment and response",
+   "ar": "عقود الإيجار — المستأجر (IFRS 16: أصول حق الاستخدام والتزامات الإيجار) — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "LES",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "340-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "340.120",
+   "en": "Worksheet - Leases for Lessees (IFRS 16 — Right-of-use assets and lease liabilities) - Substantive analytical procedures",
+   "ar": "ورقة عمل — عقود الإيجار — المستأجر (IFRS 16: أصول حق الاستخدام والتزامات الإيجار) — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "LES",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "340-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "340.125",
+   "en": "Worksheet - Leases for Lessees (IFRS 16 — Right-of-use assets and lease liabilities) - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — عقود الإيجار — المستأجر (IFRS 16: أصول حق الاستخدام والتزامات الإيجار) — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "LES",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "H-14",
+    "K-10"
+   ]
+  },
+  "341-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "341.101",
+   "en": "Leases for Lessors (Finance lease receivables and operating leases) — Audit procedures and risk response",
+   "ar": "عقود الإيجار — المؤجر (التأجير التمويلي والتشغيلي) — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "LSR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "341-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "341.101E",
+   "en": "Leases for Lessors (Finance lease receivables and operating leases) — Accounting estimate — Risk assessment and response",
+   "ar": "عقود الإيجار — المؤجر (التأجير التمويلي والتشغيلي) — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "LSR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "341-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "341.120",
+   "en": "Worksheet - Leases for Lessors (Finance lease receivables and operating leases) - Substantive analytical procedures",
+   "ar": "ورقة عمل — عقود الإيجار — المؤجر (التأجير التمويلي والتشغيلي) — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "LSR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "341-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "341.125",
+   "en": "Worksheet - Leases for Lessors (Finance lease receivables and operating leases) - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — عقود الإيجار — المؤجر (التأجير التمويلي والتشغيلي) — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "LSR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod"
+  },
+  "345-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "345.101",
+   "en": "Long-term Employee Liabilities — Audit procedures and risk response",
+   "ar": "التزامات العاملين طويلة الأجل — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "LTE",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "345-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "345.101E",
+   "en": "Long-term Employee Liabilities — Accounting estimate — Risk assessment and response",
+   "ar": "التزامات العاملين طويلة الأجل — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "LTE",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "345-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "345.120",
+   "en": "Worksheet - Long-term Employee Liabilities - Substantive analytical procedures",
+   "ar": "ورقة عمل — التزامات العاملين طويلة الأجل — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "LTE",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "345-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "345.125",
+   "en": "Worksheet - Long-term Employee Liabilities - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — التزامات العاملين طويلة الأجل — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "LTE",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "J-13",
+    "P-01"
+   ]
+  },
+  "346-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "346.101",
+   "en": "Share-based Payments — Audit procedures and risk response",
+   "ar": "المدفوعات المبنية على الأسهم — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "SBP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "346-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "346.101E",
+   "en": "Share-based Payments — Accounting estimate — Risk assessment and response",
+   "ar": "المدفوعات المبنية على الأسهم — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "SBP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "346-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "346.120",
+   "en": "Worksheet - Share-based Payments - Substantive analytical procedures",
+   "ar": "ورقة عمل — المدفوعات المبنية على الأسهم — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "SBP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "346-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "346.125",
+   "en": "Worksheet - Share-based Payments - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — المدفوعات المبنية على الأسهم — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "SBP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod"
+  },
+  "350-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "350.101",
+   "en": "Provisions and Contingencies — Audit procedures and risk response",
+   "ar": "المخصصات والالتزامات المحتملة — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "PRV",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "350-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "350.101E",
+   "en": "Provisions and Contingencies — Accounting estimate — Risk assessment and response",
+   "ar": "المخصصات والالتزامات المحتملة — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "PRV",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "350-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "350.120",
+   "en": "Worksheet - Provisions and Contingencies - Substantive analytical procedures",
+   "ar": "ورقة عمل — المخصصات والالتزامات المحتملة — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "PRV",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "350-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "350.125",
+   "en": "Worksheet - Provisions and Contingencies - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — المخصصات والالتزامات المحتملة — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "PRV",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "P-08"
+   ]
+  },
+  "355-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "355.101",
+   "en": "Deferred Income — Audit procedures and risk response",
+   "ar": "الإيرادات المؤجلة — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "DEF",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "355-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "355.120",
+   "en": "Worksheet - Deferred Income - Substantive analytical procedures",
+   "ar": "ورقة عمل — الإيرادات المؤجلة — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "DEF",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "355-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "355.125",
+   "en": "Worksheet - Deferred Income - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الإيرادات المؤجلة — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-NCL",
+   "area": "DEF",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod"
+  },
+  "400-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "400.101",
+   "en": "Current borrowings — Audit procedures and risk response",
+   "ar": "القروض والتسهيلات قصيرة الأجل — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "CBR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "400-110": {
+   "disp": "400.110",
+   "en": "Bank confirmation - borrowings",
+   "ar": "مصادقة التسهيلات والقروض",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "CBR",
+   "ty": [
+    {
+     "t": "TPL",
+     "p": "bankconf"
+    }
+   ],
+   "kind": "special"
+  },
+  "400-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "400.120",
+   "en": "Worksheet - Current borrowings - Substantive analytical procedures",
+   "ar": "ورقة عمل — القروض والتسهيلات قصيرة الأجل — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "CBR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "400-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "400.125",
+   "en": "Worksheet - Current borrowings - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — القروض والتسهيلات قصيرة الأجل — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "CBR",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "I-01"
+   ]
+  },
+  "425-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "425.101",
+   "en": "Payables — Audit procedures and risk response",
+   "ar": "الدائنون التجاريون والمستحقات — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "PAY",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "425-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "425.101E",
+   "en": "Payables — Accounting estimate — Risk assessment and response",
+   "ar": "الدائنون التجاريون والمستحقات — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "PAY",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "425-110": {
+   "disp": "425.110",
+   "en": "Accounts payable confirmation - Supplementary procedures",
+   "ar": "مصادقات الدائنين — الإجراءات البديلة",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "PAY",
+   "ty": [
+    {
+     "t": "TPL",
+     "p": "apconf"
+    }
+   ],
+   "kind": "special"
+  },
+  "425-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "425.120",
+   "en": "Worksheet - Payables - Substantive analytical procedures",
+   "ar": "ورقة عمل — الدائنون التجاريون والمستحقات — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "PAY",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "425-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "425.125",
+   "en": "Worksheet - Payables - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الدائنون التجاريون والمستحقات — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "PAY",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "I-02",
+    "I-03",
+    "I-04",
+    "I-05",
+    "I-06",
+    "I-08",
+    "I-07"
+   ]
+  },
+  "430-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "430.101",
+   "en": "Other Current Liabilities — Audit procedures and risk response",
+   "ar": "الالتزامات المتداولة الأخرى — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "OCL",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "430-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "430.120",
+   "en": "Worksheet - Other Current Liabilities - Substantive analytical procedures",
+   "ar": "ورقة عمل — الالتزامات المتداولة الأخرى — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "OCL",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "430-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "430.125",
+   "en": "Worksheet - Other Current Liabilities - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الالتزامات المتداولة الأخرى — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "OCL",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "J-01",
+    "J-07",
+    "J-08",
+    "J-09",
+    "J-10"
+   ]
+  },
+  "435-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "435.101",
+   "en": "Related Parties — Audit procedures and risk response",
+   "ar": "الأطراف ذات العلاقة — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "RPT",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "435-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "435.120",
+   "en": "Worksheet - Related Parties - Substantive analytical procedures",
+   "ar": "ورقة عمل — الأطراف ذات العلاقة — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "RPT",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "435-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "435.125",
+   "en": "Worksheet - Related Parties - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الأطراف ذات العلاقة — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "RPT",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "I-12"
+   ]
+  },
+  "440-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "440.101",
+   "en": "Income Tax Balance (Current) — Audit procedures and risk response",
+   "ar": "رصيد ضريبة الدخل (الجارية) — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "ITB",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "440-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "440.101E",
+   "en": "Income Tax Balance (Current) — Accounting estimate — Risk assessment and response",
+   "ar": "رصيد ضريبة الدخل (الجارية) — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "ITB",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "440-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "440.120",
+   "en": "Worksheet - Income Tax Balance (Current) - Substantive analytical procedures",
+   "ar": "ورقة عمل — رصيد ضريبة الدخل (الجارية) — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "ITB",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "440-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "440.125",
+   "en": "Worksheet - Income Tax Balance (Current) - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — رصيد ضريبة الدخل (الجارية) — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "ITB",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "M-01",
+    "M-02",
+    "M-06",
+    "M-07",
+    "M-08",
+    "M-10",
+    "M-11",
+    "M-13",
+    "M-03",
+    "M-04",
+    "M-09"
+   ]
+  },
+  "441-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "441.101",
+   "en": "Other Taxes (VAT, Payroll Tax, Withholding, Stamp Duty) — Audit procedures and risk response",
+   "ar": "الضرائب الأخرى (القيمة المضافة، كسب العمل، الخصم والإضافة، الدمغة) — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "OTX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "441-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "441.120",
+   "en": "Worksheet - Other Taxes (VAT, Payroll Tax, Withholding, Stamp Duty) - Substantive analytical procedures",
+   "ar": "ورقة عمل — الضرائب الأخرى (القيمة المضافة، كسب العمل، الخصم والإضافة، الدمغة) — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "OTX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "441-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "441.125",
+   "en": "Worksheet - Other Taxes (VAT, Payroll Tax, Withholding, Stamp Duty) - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الضرائب الأخرى (القيمة المضافة، كسب العمل، الخصم والإضافة، الدمغة) — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "OTX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod"
+  },
+  "445-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "445.101",
+   "en": "Deferred Tax — Audit procedures and risk response",
+   "ar": "الضرائب المؤجلة — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "DTX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "445-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "445.101E",
+   "en": "Deferred Tax — Accounting estimate — Risk assessment and response",
+   "ar": "الضرائب المؤجلة — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "DTX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "445-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "445.120",
+   "en": "Worksheet - Deferred Tax - Substantive analytical procedures",
+   "ar": "ورقة عمل — الضرائب المؤجلة — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "DTX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "445-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "445.125",
+   "en": "Worksheet - Deferred Tax - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الضرائب المؤجلة — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "DTX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "M-05"
+   ]
+  },
+  "446-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "446.101",
+   "en": "Zakat — Audit procedures and risk response",
+   "ar": "الزكاة — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "ZKT",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "446-110": {
+   "isa": [
+    "250",
+    "540"
+   ],
+   "disp": "446.110",
+   "en": "Zakat base computation and reconciliation",
+   "ar": "احتساب الوعاء الزكوي ومطابقته",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "ZKT",
+   "ty": [
+    {
+     "t": "L",
+     "p": "Z-01"
+    }
+   ],
+   "kind": "special"
+  },
+  "446-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "446.120",
+   "en": "Worksheet - Zakat - Substantive analytical procedures",
+   "ar": "ورقة عمل — الزكاة — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "ZKT",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "446-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "446.125",
+   "en": "Worksheet - Zakat - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الزكاة — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-CL",
+   "area": "ZKT",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod"
+  },
+  "1500-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "1500.101",
+   "en": "Revenues — Audit procedures and risk response",
+   "ar": "الإيرادات — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "REV",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "1500-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "1500.101E",
+   "en": "Revenues — Accounting estimate — Risk assessment and response",
+   "ar": "الإيرادات — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "REV",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "1500-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "1500.120",
+   "en": "Worksheet - Revenues - Substantive analytical procedures",
+   "ar": "ورقة عمل — الإيرادات — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "REV",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "1500-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "1500.125",
+   "en": "Worksheet - Revenues - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الإيرادات — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "REV",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "F-10",
+    "F-11",
+    "F-12",
+    "F-13",
+    "F-14"
+   ]
+  },
+  "1600-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "1600.101",
+   "en": "Cost of Sales — Audit procedures and risk response",
+   "ar": "تكلفة المبيعات — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "COS",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "1600-102": {
+   "isa": [
+    "520"
+   ],
+   "disp": "1600.102",
+   "en": "Worksheet - Cost of Sales - Substantive analytical procedures",
+   "ar": "ورقة عمل — تكلفة المبيعات — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "COS",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "1600-103": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "1600.103",
+   "en": "Worksheet - Cost of Sales - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — تكلفة المبيعات — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "COS",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "I-09"
+   ]
+  },
+  "1600-105": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "1600.105",
+   "en": "Employee Benefits — Audit procedures and risk response",
+   "ar": "مزايا العاملين (الرواتب) — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "EMP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "1600-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "1600.120",
+   "en": "Worksheet - Employee Benefits - Substantive analytical procedures",
+   "ar": "ورقة عمل — مزايا العاملين (الرواتب) — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "EMP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "1600-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "1600.125",
+   "en": "Worksheet - Employee Benefits - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — مزايا العاملين (الرواتب) — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "EMP",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "J-02",
+    "J-03",
+    "J-04",
+    "J-05",
+    "J-06",
+    "J-11",
+    "J-14",
+    "J-15"
+   ]
+  },
+  "1650-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "1650.101",
+   "en": "Other operating expenses — Audit procedures and risk response",
+   "ar": "المصروفات التشغيلية الأخرى — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "OOE",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "1650-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "1650.120",
+   "en": "Worksheet - Other operating expenses - Substantive analytical procedures",
+   "ar": "ورقة عمل — المصروفات التشغيلية الأخرى — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "OOE",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "1650-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "1650.125",
+   "en": "Worksheet - Other operating expenses - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — المصروفات التشغيلية الأخرى — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "OOE",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod",
+   "legacyExtra": [
+    "Q-07"
+   ]
+  },
+  "1700-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "1700.101",
+   "en": "Other Income — Audit procedures and risk response",
+   "ar": "الإيرادات الأخرى — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "OIN",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "1700-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "1700.120",
+   "en": "Worksheet - Other Income - Substantive analytical procedures",
+   "ar": "ورقة عمل — الإيرادات الأخرى — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "OIN",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "1700-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "1700.125",
+   "en": "Worksheet - Other Income - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الإيرادات الأخرى — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "OIN",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod"
+  },
+  "1750-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "1750.101",
+   "en": "Finance Income and Finance Costs — Audit procedures and risk response",
+   "ar": "إيرادات وتكاليف التمويل — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "FIN",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "1750-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "1750.120",
+   "en": "Worksheet - Finance Income and Finance Costs - Substantive analytical procedures",
+   "ar": "ورقة عمل — إيرادات وتكاليف التمويل — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "FIN",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "1750-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "1750.125",
+   "en": "Worksheet - Finance Income and Finance Costs - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — إيرادات وتكاليف التمويل — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "FIN",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod"
+  },
+  "1800-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "1800.101",
+   "en": "Other Expenses — Audit procedures and risk response",
+   "ar": "المصروفات الأخرى — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "OEX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "1800-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "1800.120",
+   "en": "Worksheet - Other Expenses - Substantive analytical procedures",
+   "ar": "ورقة عمل — المصروفات الأخرى — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "OEX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "1800-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "1800.125",
+   "en": "Worksheet - Other Expenses - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — المصروفات الأخرى — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "OEX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod"
+  },
+  "1850-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "1850.101",
+   "en": "Foreign Currency and Fair Value Changes — Audit procedures and risk response",
+   "ar": "فروق العملة وتغيرات القيمة العادلة — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "FXA",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "1850-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "1850.101E",
+   "en": "Foreign Currency and Fair Value Changes — Accounting estimate — Risk assessment and response",
+   "ar": "فروق العملة وتغيرات القيمة العادلة — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "FXA",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "1850-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "1850.120",
+   "en": "Worksheet - Foreign Currency and Fair Value Changes - Substantive analytical procedures",
+   "ar": "ورقة عمل — فروق العملة وتغيرات القيمة العادلة — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "FXA",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "1850-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "1850.125",
+   "en": "Worksheet - Foreign Currency and Fair Value Changes - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — فروق العملة وتغيرات القيمة العادلة — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "FXA",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod"
+  },
+  "1900-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "1900.101",
+   "en": "Zakat and Income Tax Expense — Audit procedures and risk response",
+   "ar": "مصروف الزكاة وضريبة الدخل — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "ITX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "1900-101E": {
+   "isa": [
+    "540"
+   ],
+   "disp": "1900.101E",
+   "en": "Zakat and Income Tax Expense — Accounting estimate — Risk assessment and response",
+   "ar": "مصروف الزكاة وضريبة الدخل — التقديرات المحاسبية: تقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "ITX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101e"
+    }
+   ],
+   "kind": "est"
+  },
+  "1900-110": {
+   "disp": "1900.110",
+   "en": "Zakat and income tax expense computation and reconciliation",
+   "ar": "احتساب ومطابقة مصروف الزكاة وضريبة الدخل",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "ITX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "taxzk"
+    }
+   ],
+   "kind": "special"
+  },
+  "1900-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "1900.120",
+   "en": "Worksheet - Zakat and Income Tax Expense - Substantive analytical procedures",
+   "ar": "ورقة عمل — مصروف الزكاة وضريبة الدخل — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "ITX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "1900-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "1900.125",
+   "en": "Worksheet - Zakat and Income Tax Expense - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — مصروف الزكاة وضريبة الدخل — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "ITX",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod"
+  },
+  "1950-101": {
+   "isa": [
+    "315",
+    "330",
+    "500"
+   ],
+   "disp": "1950.101",
+   "en": "Other Comprehensive Income and Equity Movements — Audit procedures and risk response",
+   "ar": "الدخل الشامل الآخر وحركة حقوق الملكية — إجراءات المراجعة وتقييم المخاطر والاستجابة",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "OCI",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a101"
+    }
+   ],
+   "kind": "main"
+  },
+  "1950-120": {
+   "isa": [
+    "520"
+   ],
+   "disp": "1950.120",
+   "en": "Worksheet - Other Comprehensive Income and Equity Movements - Substantive analytical procedures",
+   "ar": "ورقة عمل — الدخل الشامل الآخر وحركة حقوق الملكية — الإجراءات التحليلية الجوهرية",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "OCI",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a120"
+    }
+   ],
+   "kind": "an"
+  },
+  "1950-125": {
+   "isa": [
+    "530",
+    "500",
+    "330"
+   ],
+   "disp": "1950.125",
+   "en": "Worksheet - Other Comprehensive Income and Equity Movements - Substantive sampling - Tests of details",
+   "ar": "ورقة عمل — الدخل الشامل الآخر وحركة حقوق الملكية — العينات الجوهرية — اختبارات التفاصيل",
+   "sec": "PP",
+   "grp": "PP-PL",
+   "area": "OCI",
+   "ty": [
+    {
+     "t": "X",
+     "p": "a125"
+    }
+   ],
+   "kind": "tod"
+  },
+  "SUP-U": {
+   "isa": [
+    "600",
+    "505"
+   ],
+   "disp": "SUP-U",
+   "en": "Group Audit & Consolidation",
+   "ar": "مكتبة — المجموعة والتجميع",
+   "sec": "PP",
+   "grp": "PP-sup",
+   "ty": [
+    {
+     "t": "L",
+     "p": "U-08,U-09,U-10,U-11,U-12,U-16"
+    }
+   ],
+   "kind": "sup"
+  },
+  "SUP-Z": {
+   "isa": [
+    "250",
+    "330",
+    "315",
+    "200",
+    "220",
+    "700",
+    "720",
+    "500",
+    "540",
+    "240"
+   ],
+   "disp": "SUP-Z",
+   "en": "Zakat, KSA Tax & Emerging Standards",
+   "ar": "مكتبة — الزكاة والضرائب السعودية والمعايير المستجدة",
+   "sec": "PP",
+   "grp": "PP-sup",
+   "ty": [
+    {
+     "t": "L",
+     "p": "Z-02,Z-03,Z-04,Z-05,Z-06,Z-07,Z-08,Z-09,Z-10,Z-11"
+    }
+   ],
+   "kind": "sup"
+  }
+ },
+ "order": [
+  "A100",
+  "A105",
+  "A110",
+  "A200",
+  "A205",
+  "A215",
+  "A220",
+  "A225",
+  "A230",
+  "A300",
+  "A305",
+  "A315",
+  "A315-1",
+  "A315-2",
+  "A315-3",
+  "A315-4",
+  "A320",
+  "A330",
+  "A335",
+  "A340",
+  "A360",
+  "A600",
+  "A610",
+  "A620",
+  "A630",
+  "A640",
+  "A350",
+  "A355Q",
+  "A400",
+  "A405",
+  "A410",
+  "A415",
+  "A500",
+  "B020",
+  "B030",
+  "B031",
+  "B100",
+  "B200",
+  "B205",
+  "B210",
+  "B215",
+  "B220",
+  "B225",
+  "B230",
+  "B240",
+  "B250",
+  "B255",
+  "B260",
+  "B265",
+  "B300",
+  "B305",
+  "B310",
+  "B315",
+  "B320",
+  "B325",
+  "B330",
+  "B335",
+  "B340",
+  "B350",
+  "B400",
+  "B405",
+  "B450",
+  "B500",
+  "B510",
+  "B600",
+  "B610",
+  "C050",
+  "C055",
+  "C060",
+  "C065",
+  "C070",
+  "C075",
+  "C080",
+  "C085",
+  "C090",
+  "C100",
+  "C110",
+  "C115",
+  "C120",
+  "C130",
+  "C135",
+  "C140",
+  "C145",
+  "C150",
+  "C155",
+  "C160",
+  "C165",
+  "C205",
+  "C210",
+  "D100",
+  "D200",
+  "D300",
+  "D305",
+  "D350",
+  "D360",
+  "D400",
+  "D401",
+  "D402",
+  "D403",
+  "D404",
+  "D406",
+  "D407",
+  "D405",
+  "D410",
+  "D415",
+  "D420",
+  "D425",
+  "D430",
+  "D500",
+  "D505",
+  "D510",
+  "D515",
+  "D520",
+  "D525",
+  "D530",
+  "D535",
+  "D545",
+  "D600",
+  "D610",
+  "D615",
+  "D620",
+  "D625",
+  "D630",
+  "D710",
+  "D720",
+  "D730",
+  "D740",
+  "D750",
+  "D760",
+  "D770",
+  "D780",
+  "D790",
+  "D795",
+  "SD-1",
+  "SD-3",
+  "SD-4",
+  "SD-5",
+  "1-101",
+  "1-101E",
+  "1-120",
+  "1-125",
+  "3-101",
+  "3-101E",
+  "3-120",
+  "3-125",
+  "5-101",
+  "5-101E",
+  "5-120",
+  "5-125",
+  "10-101",
+  "10-101E",
+  "10-120",
+  "10-125",
+  "20-101",
+  "20-101E",
+  "20-120",
+  "20-125",
+  "21-101",
+  "21-101E",
+  "21-120",
+  "21-125",
+  "35-101",
+  "35-101E",
+  "35-120",
+  "35-125",
+  "40-101",
+  "40-101E",
+  "40-110",
+  "40-120",
+  "40-125",
+  "110-101",
+  "110-101E",
+  "110-110",
+  "110-120",
+  "110-125",
+  "A5-2-1",
+  "A5-2-2",
+  "A6-1",
+  "120-101",
+  "120-101E",
+  "120-120",
+  "120-125",
+  "122-101",
+  "122-101E",
+  "122-120",
+  "122-125",
+  "130-101",
+  "130-101E",
+  "130-110",
+  "130-120",
+  "130-125",
+  "A5-1",
+  "133-101",
+  "133-101E",
+  "133-120",
+  "133-125",
+  "135-101",
+  "135-120",
+  "135-125",
+  "140-101",
+  "140-110",
+  "140-115",
+  "140-120",
+  "140-125",
+  "200-101",
+  "200-120",
+  "200-125",
+  "205-101",
+  "205-120",
+  "205-125",
+  "300-101",
+  "300-120",
+  "300-125",
+  "A5-3",
+  "330-101",
+  "330-120",
+  "330-125",
+  "335-101",
+  "335-120",
+  "335-125",
+  "340-101",
+  "340-101E",
+  "340-120",
+  "340-125",
+  "341-101",
+  "341-101E",
+  "341-120",
+  "341-125",
+  "345-101",
+  "345-101E",
+  "345-120",
+  "345-125",
+  "346-101",
+  "346-101E",
+  "346-120",
+  "346-125",
+  "350-101",
+  "350-101E",
+  "350-120",
+  "350-125",
+  "355-101",
+  "355-120",
+  "355-125",
+  "400-101",
+  "400-110",
+  "400-120",
+  "400-125",
+  "425-101",
+  "425-101E",
+  "425-110",
+  "425-120",
+  "425-125",
+  "430-101",
+  "430-120",
+  "430-125",
+  "435-101",
+  "435-120",
+  "435-125",
+  "440-101",
+  "440-101E",
+  "440-120",
+  "440-125",
+  "441-101",
+  "441-120",
+  "441-125",
+  "445-101",
+  "445-101E",
+  "445-120",
+  "445-125",
+  "446-101",
+  "446-110",
+  "446-120",
+  "446-125",
+  "1500-101",
+  "1500-101E",
+  "1500-120",
+  "1500-125",
+  "1600-101",
+  "1600-102",
+  "1600-103",
+  "1600-105",
+  "1600-120",
+  "1600-125",
+  "1650-101",
+  "1650-120",
+  "1650-125",
+  "1700-101",
+  "1700-120",
+  "1700-125",
+  "1750-101",
+  "1750-120",
+  "1750-125",
+  "1800-101",
+  "1800-120",
+  "1800-125",
+  "1850-101",
+  "1850-101E",
+  "1850-120",
+  "1850-125",
+  "1900-101",
+  "1900-101E",
+  "1900-110",
+  "1900-120",
+  "1900-125",
+  "1950-101",
+  "1950-120",
+  "1950-125",
+  "SUP-U",
+  "SUP-Z"
+ ],
+ "areas": [
+  {
+   "id": "PPE",
+   "code": "1",
+   "sup": "NCA",
+   "en": "Property, Plant and Equipment",
+   "ar": "الممتلكات والآلات والمعدات",
+   "lines": [
+    "ppe",
+    "depx"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "1-101",
+    "1-101E",
+    "1-120",
+    "1-125"
+   ],
+   "main": "1-101",
+   "legacy": [
+    "H-01",
+    "H-02",
+    "H-03",
+    "H-04",
+    "H-05",
+    "H-06",
+    "H-07",
+    "H-08",
+    "H-09",
+    "H-10",
+    "H-11",
+    "H-18",
+    "H-20"
+   ]
+  },
+  {
+   "id": "CIP",
+   "code": "3",
+   "sup": "NCA",
+   "en": "Construction in Progress and Capital Advances",
+   "ar": "المشروعات تحت التنفيذ والدفعات الرأسمالية المقدمة",
+   "lines": [
+    "cip"
+   ],
+   "gf": "",
+   "isNew": true,
+   "items": [
+    "3-101",
+    "3-101E",
+    "3-120",
+    "3-125"
+   ],
+   "main": "3-101",
+   "legacy": [
+    "H-12",
+    "H-13"
+   ]
+  },
+  {
+   "id": "IP",
+   "code": "5",
+   "sup": "NCA",
+   "en": "Investment Property",
+   "ar": "الاستثمارات العقارية",
+   "lines": [
+    "ip"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "5-101",
+    "5-101E",
+    "5-120",
+    "5-125"
+   ],
+   "main": "5-101",
+   "legacy": [
+    "H-21",
+    "L-06"
+   ]
+  },
+  {
+   "id": "INT",
+   "code": "10",
+   "sup": "NCA",
+   "en": "Intangible Assets",
+   "ar": "الأصول غير الملموسة والشهرة",
+   "lines": [
+    "int",
+    "gw"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "10-101",
+    "10-101E",
+    "10-120",
+    "10-125"
+   ],
+   "main": "10-101",
+   "legacy": [
+    "H-15",
+    "H-16",
+    "H-17",
+    "H-19",
+    "U-14"
+   ]
+  },
+  {
+   "id": "INV",
+   "code": "20",
+   "sup": "NCA",
+   "en": "Investments",
+   "ar": "الاستثمارات المالية طويلة الأجل",
+   "lines": [
+    "finv"
+   ],
+   "gf": "موجودات غير متداولة",
+   "isNew": false,
+   "items": [
+    "20-101",
+    "20-101E",
+    "20-120",
+    "20-125"
+   ],
+   "main": "20-101",
+   "legacy": [
+    "L-01",
+    "L-02",
+    "L-03",
+    "L-04",
+    "L-05",
+    "L-07",
+    "L-10",
+    "L-11"
+   ]
+  },
+  {
+   "id": "ASC",
+   "code": "21",
+   "sup": "NCA",
+   "en": "Investments in Subsidiaries, Associates and Joint Ventures",
+   "ar": "الاستثمارات في الشركات التابعة والزميلة والمشروعات المشتركة",
+   "lines": [
+    "isub",
+    "assoc"
+   ],
+   "gf": "",
+   "isNew": true,
+   "items": [
+    "21-101",
+    "21-101E",
+    "21-120",
+    "21-125"
+   ],
+   "main": "21-101",
+   "legacy": [
+    "L-12",
+    "L-13"
+   ]
+  },
+  {
+   "id": "NCR",
+   "code": "35",
+   "sup": "NCA",
+   "en": "Receivables, Non-Current",
+   "ar": "الأرصدة المدينة طويلة الأجل",
+   "lines": [
+    "ncao"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "35-101",
+    "35-101E",
+    "35-120",
+    "35-125"
+   ],
+   "main": "35-101",
+   "legacy": [
+    "E-05"
+   ]
+  },
+  {
+   "id": "AGR",
+   "code": "40",
+   "sup": "NCA",
+   "en": "Agricultural Assets",
+   "ar": "الأصول البيولوجية (الزراعية)",
+   "lines": [
+    "bio"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "40-101",
+    "40-101E",
+    "40-110",
+    "40-120",
+    "40-125"
+   ],
+   "main": "40-101",
+   "legacy": [
+    "P-07"
+   ]
+  },
+  {
+   "id": "INVT",
+   "code": "110",
+   "sup": "CA",
+   "en": "Inventories",
+   "ar": "المخزون",
+   "lines": [
+    "inv"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "110-101",
+    "110-101E",
+    "110-110",
+    "110-120",
+    "110-125",
+    "A5-2-1",
+    "A5-2-2",
+    "A6-1"
+   ],
+   "main": "110-101",
+   "legacy": [
+    "G-01",
+    "G-02",
+    "G-08",
+    "G-09",
+    "G-10",
+    "G-11",
+    "G-12",
+    "G-13",
+    "G-14",
+    "G-15",
+    "G-16",
+    "G-17",
+    "G-18",
+    "G-19"
+   ]
+  },
+  {
+   "id": "OFA",
+   "code": "120",
+   "sup": "CA",
+   "en": "Other Financial Assets, Current",
+   "ar": "الأصول المالية الأخرى المتداولة",
+   "lines": [
+    "finv"
+   ],
+   "gf": "موجودات متداولة",
+   "isNew": false,
+   "items": [
+    "120-101",
+    "120-101E",
+    "120-120",
+    "120-125"
+   ],
+   "main": "120-101",
+   "legacy": []
+  },
+  {
+   "id": "DER",
+   "code": "122",
+   "sup": "CA",
+   "en": "Derivatives and Hedging",
+   "ar": "المشتقات المالية ومحاسبة التحوط",
+   "lines": [
+    "der"
+   ],
+   "gf": "",
+   "isNew": true,
+   "items": [
+    "122-101",
+    "122-101E",
+    "122-120",
+    "122-125"
+   ],
+   "main": "122-101",
+   "legacy": [
+    "L-08",
+    "L-09"
+   ]
+  },
+  {
+   "id": "REC",
+   "code": "130",
+   "sup": "CA",
+   "en": "Receivables, Current (Trade and Other)",
+   "ar": "الذمم المدينة المتداولة (التجارية والأخرى)",
+   "lines": [
+    "tr",
+    "nr",
+    "orc",
+    "eclx"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "130-101",
+    "130-101E",
+    "130-110",
+    "130-120",
+    "130-125",
+    "A5-1"
+   ],
+   "main": "130-101",
+   "legacy": [
+    "F-01",
+    "F-02",
+    "F-03",
+    "F-04",
+    "F-05",
+    "F-08",
+    "F-09",
+    "F-15",
+    "F-16",
+    "I-11",
+    "I-13",
+    "J-12",
+    "Q-06"
+   ]
+  },
+  {
+   "id": "CON",
+   "code": "133",
+   "sup": "CA",
+   "en": "Contract Assets and Contract Liabilities (IFRS 15)",
+   "ar": "أصول والتزامات العقود (IFRS 15)",
+   "lines": [
+    "ca",
+    "cl"
+   ],
+   "gf": "",
+   "isNew": true,
+   "items": [
+    "133-101",
+    "133-101E",
+    "133-120",
+    "133-125"
+   ],
+   "main": "133-101",
+   "legacy": [
+    "F-17",
+    "F-18",
+    "F-20",
+    "F-19",
+    "F-21"
+   ]
+  },
+  {
+   "id": "PRE",
+   "code": "135",
+   "sup": "CA",
+   "en": "Prepayments",
+   "ar": "المصروفات المدفوعة مقدمًا",
+   "lines": [
+    "pre"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "135-101",
+    "135-120",
+    "135-125"
+   ],
+   "main": "135-101",
+   "legacy": [
+    "I-10"
+   ]
+  },
+  {
+   "id": "CASH",
+   "code": "140",
+   "sup": "CA",
+   "en": "Cash and Cash Equivalents",
+   "ar": "النقدية وما في حكمها",
+   "lines": [
+    "cash"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "140-101",
+    "140-110",
+    "140-115",
+    "140-120",
+    "140-125"
+   ],
+   "main": "140-101",
+   "legacy": [
+    "E-01",
+    "E-06",
+    "E-10",
+    "E-11",
+    "E-12",
+    "E-13",
+    "E-14"
+   ]
+  },
+  {
+   "id": "EQY",
+   "code": "200",
+   "sup": "EQ",
+   "en": "Equity",
+   "ar": "حقوق الملكية",
+   "lines": [
+    "cap",
+    "shp",
+    "trs",
+    "re",
+    "res",
+    "ocires"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "200-101",
+    "200-120",
+    "200-125"
+   ],
+   "main": "200-101",
+   "legacy": [
+    "N-01",
+    "N-02",
+    "N-03",
+    "N-04",
+    "N-05",
+    "N-06",
+    "N-07",
+    "N-08",
+    "N-13",
+    "N-09",
+    "N-10",
+    "N-11",
+    "U-15"
+   ]
+  },
+  {
+   "id": "NCI",
+   "code": "205",
+   "sup": "EQ",
+   "en": "Non-controlling Interests and Consolidation",
+   "ar": "الحقوق غير المسيطرة والتجميع",
+   "lines": [
+    "nci"
+   ],
+   "gf": "",
+   "isNew": true,
+   "items": [
+    "205-101",
+    "205-120",
+    "205-125"
+   ],
+   "main": "205-101",
+   "legacy": [
+    "N-12",
+    "U-13"
+   ]
+  },
+  {
+   "id": "BOR",
+   "code": "300",
+   "sup": "NCL",
+   "en": "Borrowings, Non-Current",
+   "ar": "القروض طويلة الأجل والسندات",
+   "lines": [
+    "bor",
+    "bond"
+   ],
+   "gf": "مطلوبات غير متداولة",
+   "isNew": false,
+   "items": [
+    "300-101",
+    "300-120",
+    "300-125",
+    "A5-3"
+   ],
+   "main": "300-101",
+   "legacy": [
+    "K-01",
+    "K-02",
+    "K-03",
+    "K-04",
+    "K-05",
+    "K-06",
+    "K-07",
+    "K-08",
+    "K-09",
+    "K-12",
+    "K-11"
+   ]
+  },
+  {
+   "id": "ONL",
+   "code": "330",
+   "sup": "NCL",
+   "en": "Other Liabilities, Non-Current",
+   "ar": "الالتزامات غير المتداولة الأخرى",
+   "lines": [
+    "oliab"
+   ],
+   "gf": "مطلوبات غير متداولة",
+   "isNew": false,
+   "items": [
+    "330-101",
+    "330-120",
+    "330-125"
+   ],
+   "main": "330-101",
+   "legacy": []
+  },
+  {
+   "id": "GG",
+   "code": "335",
+   "sup": "NCL",
+   "en": "Government Grants",
+   "ar": "المنح الحكومية",
+   "lines": [
+    "oliab"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "335-101",
+    "335-120",
+    "335-125"
+   ],
+   "main": "335-101",
+   "legacy": []
+  },
+  {
+   "id": "LES",
+   "code": "340",
+   "sup": "NCL",
+   "en": "Leases for Lessees (IFRS 16 — Right-of-use assets and lease liabilities)",
+   "ar": "عقود الإيجار — المستأجر (IFRS 16: أصول حق الاستخدام والتزامات الإيجار)",
+   "lines": [
+    "rou",
+    "ll"
+   ],
+   "gf": "",
+   "isNew": true,
+   "items": [
+    "340-101",
+    "340-101E",
+    "340-120",
+    "340-125"
+   ],
+   "main": "340-101",
+   "legacy": [
+    "H-14",
+    "K-10"
+   ]
+  },
+  {
+   "id": "LSR",
+   "code": "341",
+   "sup": "NCL",
+   "en": "Leases for Lessors (Finance lease receivables and operating leases)",
+   "ar": "عقود الإيجار — المؤجر (التأجير التمويلي والتشغيلي)",
+   "lines": [
+    "ncao"
+   ],
+   "gf": "",
+   "isNew": true,
+   "items": [
+    "341-101",
+    "341-101E",
+    "341-120",
+    "341-125"
+   ],
+   "main": "341-101",
+   "legacy": []
+  },
+  {
+   "id": "LTE",
+   "code": "345",
+   "sup": "NCL",
+   "en": "Long-term Employee Liabilities",
+   "ar": "التزامات العاملين طويلة الأجل",
+   "lines": [
+    "ebo"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "345-101",
+    "345-101E",
+    "345-120",
+    "345-125"
+   ],
+   "main": "345-101",
+   "legacy": [
+    "J-13",
+    "P-01"
+   ]
+  },
+  {
+   "id": "SBP",
+   "code": "346",
+   "sup": "NCL",
+   "en": "Share-based Payments",
+   "ar": "المدفوعات المبنية على الأسهم",
+   "lines": [
+    "res"
+   ],
+   "gf": "",
+   "isNew": true,
+   "items": [
+    "346-101",
+    "346-101E",
+    "346-120",
+    "346-125"
+   ],
+   "main": "346-101",
+   "legacy": []
+  },
+  {
+   "id": "PRV",
+   "code": "350",
+   "sup": "NCL",
+   "en": "Provisions and Contingencies",
+   "ar": "المخصصات والالتزامات المحتملة",
+   "lines": [
+    "prov",
+    "cont"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "350-101",
+    "350-101E",
+    "350-120",
+    "350-125"
+   ],
+   "main": "350-101",
+   "legacy": [
+    "P-08"
+   ]
+  },
+  {
+   "id": "DEF",
+   "code": "355",
+   "sup": "NCL",
+   "en": "Deferred Income",
+   "ar": "الإيرادات المؤجلة",
+   "lines": [
+    "oliab",
+    "cl"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "355-101",
+    "355-120",
+    "355-125"
+   ],
+   "main": "355-101",
+   "legacy": []
+  },
+  {
+   "id": "CBR",
+   "code": "400",
+   "sup": "CL",
+   "en": "Current borrowings",
+   "ar": "القروض والتسهيلات قصيرة الأجل",
+   "lines": [
+    "bor",
+    "np"
+   ],
+   "gf": "مطلوبات متداولة",
+   "isNew": false,
+   "items": [
+    "400-101",
+    "400-110",
+    "400-120",
+    "400-125"
+   ],
+   "main": "400-101",
+   "legacy": [
+    "I-01"
+   ]
+  },
+  {
+   "id": "PAY",
+   "code": "425",
+   "sup": "CL",
+   "en": "Payables",
+   "ar": "الدائنون التجاريون والمستحقات",
+   "lines": [
+    "tp",
+    "np",
+    "accr"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "425-101",
+    "425-101E",
+    "425-110",
+    "425-120",
+    "425-125"
+   ],
+   "main": "425-101",
+   "legacy": [
+    "I-02",
+    "I-03",
+    "I-04",
+    "I-05",
+    "I-06",
+    "I-08",
+    "I-07"
+   ]
+  },
+  {
+   "id": "OCL",
+   "code": "430",
+   "sup": "CL",
+   "en": "Other Current Liabilities",
+   "ar": "الالتزامات المتداولة الأخرى",
+   "lines": [
+    "opay",
+    "emp",
+    "finl"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "430-101",
+    "430-120",
+    "430-125"
+   ],
+   "main": "430-101",
+   "legacy": [
+    "J-01",
+    "J-07",
+    "J-08",
+    "J-09",
+    "J-10"
+   ]
+  },
+  {
+   "id": "RPT",
+   "code": "435",
+   "sup": "CL",
+   "en": "Related Parties",
+   "ar": "الأطراف ذات العلاقة",
+   "lines": [
+    "rpr",
+    "rpp"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "435-101",
+    "435-120",
+    "435-125"
+   ],
+   "main": "435-101",
+   "legacy": [
+    "I-12"
+   ]
+  },
+  {
+   "id": "ITB",
+   "code": "440",
+   "sup": "CL",
+   "en": "Income Tax Balance (Current)",
+   "ar": "رصيد ضريبة الدخل (الجارية)",
+   "lines": [
+    "taxp",
+    "taxa"
+   ],
+   "gf": "مطلوبات متداولة",
+   "isNew": false,
+   "items": [
+    "440-101",
+    "440-101E",
+    "440-120",
+    "440-125"
+   ],
+   "main": "440-101",
+   "legacy": [
+    "M-01",
+    "M-02",
+    "M-06",
+    "M-07",
+    "M-08",
+    "M-10",
+    "M-11",
+    "M-13",
+    "M-03",
+    "M-04",
+    "M-09"
+   ]
+  },
+  {
+   "id": "OTX",
+   "code": "441",
+   "sup": "CL",
+   "en": "Other Taxes (VAT, Payroll Tax, Withholding, Stamp Duty)",
+   "ar": "الضرائب الأخرى (القيمة المضافة، كسب العمل، الخصم والإضافة، الدمغة)",
+   "lines": [
+    "taxp"
+   ],
+   "gf": "",
+   "isNew": true,
+   "items": [
+    "441-101",
+    "441-120",
+    "441-125"
+   ],
+   "main": "441-101",
+   "legacy": []
+  },
+  {
+   "id": "DTX",
+   "code": "445",
+   "sup": "CL",
+   "en": "Deferred Tax",
+   "ar": "الضرائب المؤجلة",
+   "lines": [
+    "dtl",
+    "taxa"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "445-101",
+    "445-101E",
+    "445-120",
+    "445-125"
+   ],
+   "main": "445-101",
+   "legacy": [
+    "M-05"
+   ]
+  },
+  {
+   "id": "ZKT",
+   "code": "446",
+   "sup": "CL",
+   "en": "Zakat",
+   "ar": "الزكاة",
+   "lines": [
+    "taxp"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "446-101",
+    "446-110",
+    "446-120",
+    "446-125"
+   ],
+   "main": "446-101",
+   "legacy": []
+  },
+  {
+   "id": "REV",
+   "code": "1500",
+   "sup": "PL",
+   "en": "Revenues",
+   "ar": "الإيرادات",
+   "lines": [
+    "rev"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "1500-101",
+    "1500-101E",
+    "1500-120",
+    "1500-125"
+   ],
+   "main": "1500-101",
+   "legacy": [
+    "F-10",
+    "F-11",
+    "F-12",
+    "F-13",
+    "F-14"
+   ]
+  },
+  {
+   "id": "COS",
+   "code": "1600",
+   "sup": "PL",
+   "en": "Cost of Sales",
+   "ar": "تكلفة المبيعات",
+   "lines": [
+    "cos"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "1600-101",
+    "1600-102",
+    "1600-103"
+   ],
+   "main": "1600-101",
+   "legacy": [
+    "I-09"
+   ]
+  },
+  {
+   "id": "EMP",
+   "code": "1600.105",
+   "sup": "PL",
+   "en": "Employee Benefits",
+   "ar": "مزايا العاملين (الرواتب)",
+   "lines": [
+    "payx"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "1600-105",
+    "1600-120",
+    "1600-125"
+   ],
+   "main": "1600-105",
+   "legacy": [
+    "J-02",
+    "J-03",
+    "J-04",
+    "J-05",
+    "J-06",
+    "J-11",
+    "J-14",
+    "J-15"
+   ]
+  },
+  {
+   "id": "OOE",
+   "code": "1650",
+   "sup": "PL",
+   "en": "Other operating expenses",
+   "ar": "المصروفات التشغيلية الأخرى",
+   "lines": [
+    "admx",
+    "profx",
+    "sellx"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "1650-101",
+    "1650-120",
+    "1650-125"
+   ],
+   "main": "1650-101",
+   "legacy": [
+    "Q-07"
+   ]
+  },
+  {
+   "id": "OIN",
+   "code": "1700",
+   "sup": "PL",
+   "en": "Other Income",
+   "ar": "الإيرادات الأخرى",
+   "lines": [
+    "nonop"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "1700-101",
+    "1700-120",
+    "1700-125"
+   ],
+   "main": "1700-101",
+   "legacy": []
+  },
+  {
+   "id": "FIN",
+   "code": "1750",
+   "sup": "PL",
+   "en": "Finance Income and Finance Costs",
+   "ar": "إيرادات وتكاليف التمويل",
+   "lines": [
+    "fininc",
+    "fincost"
+   ],
+   "gf": "",
+   "isNew": true,
+   "items": [
+    "1750-101",
+    "1750-120",
+    "1750-125"
+   ],
+   "main": "1750-101",
+   "legacy": []
+  },
+  {
+   "id": "OEX",
+   "code": "1800",
+   "sup": "PL",
+   "en": "Other Expenses",
+   "ar": "المصروفات الأخرى",
+   "lines": [
+    "nonop"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "1800-101",
+    "1800-120",
+    "1800-125"
+   ],
+   "main": "1800-101",
+   "legacy": []
+  },
+  {
+   "id": "FXA",
+   "code": "1850",
+   "sup": "PL",
+   "en": "Foreign Currency and Fair Value Changes",
+   "ar": "فروق العملة وتغيرات القيمة العادلة",
+   "lines": [
+    "fxfv"
+   ],
+   "gf": "",
+   "isNew": true,
+   "items": [
+    "1850-101",
+    "1850-101E",
+    "1850-120",
+    "1850-125"
+   ],
+   "main": "1850-101",
+   "legacy": []
+  },
+  {
+   "id": "ITX",
+   "code": "1900",
+   "sup": "PL",
+   "en": "Zakat and Income Tax Expense",
+   "ar": "مصروف الزكاة وضريبة الدخل",
+   "lines": [
+    "taxx"
+   ],
+   "gf": "",
+   "isNew": false,
+   "items": [
+    "1900-101",
+    "1900-101E",
+    "1900-110",
+    "1900-120",
+    "1900-125"
+   ],
+   "main": "1900-101",
+   "legacy": []
+  },
+  {
+   "id": "OCI",
+   "code": "1950",
+   "sup": "PL",
+   "en": "Other Comprehensive Income and Equity Movements",
+   "ar": "الدخل الشامل الآخر وحركة حقوق الملكية",
+   "lines": [
+    "oci",
+    "eqmov"
+   ],
+   "gf": "",
+   "isNew": true,
+   "items": [
+    "1950-101",
+    "1950-120",
+    "1950-125"
+   ],
+   "main": "1950-101",
+   "legacy": []
+  }
+ ],
+ "legacy": {
+  "A-01": "A200",
+  "A-02": "A200",
+  "A-03": "A200",
+  "A-04": "A205",
+  "A-05": "A205",
+  "A-06": "A215",
+  "V-12": "A220",
+  "A-10": "A300",
+  "A-11": "A300",
+  "A-12": "A300",
+  "A-15": "A305",
+  "A-17": "A315",
+  "A-13": "A335",
+  "A-14": "A335",
+  "A-16": "A360",
+  "EG-01": "A600",
+  "EG-02": "A610",
+  "EG-03": "A620",
+  "EG-04": "A630",
+  "EG-05": "A640",
+  "B-10": "A410",
+  "B-11": "A410",
+  "B-19": "B100",
+  "A-22": "B200",
+  "A-07": "B200",
+  "A-19": "B205",
+  "V-05": "B215",
+  "C-02": "B300",
+  "C-21": "B300",
+  "C-01": "B300",
+  "C-05": "B315",
+  "C-16": "B320",
+  "C-13": "B320",
+  "C-14": "B320",
+  "C-15": "B320",
+  "C-17": "B320",
+  "C-18": "B320",
+  "C-20": "B320",
+  "C-07": "B325",
+  "C-08": "B325",
+  "C-03": "B330",
+  "C-04": "B330",
+  "C-06": "B330",
+  "B-05": "B400",
+  "B-06": "B400",
+  "B-07": "B400",
+  "B-08": "B400",
+  "B-09": "B400",
+  "B-12": "B400",
+  "B-13": "B400",
+  "B-14": "B400",
+  "B-15": "B400",
+  "B-16": "B400",
+  "U-01": "B510",
+  "U-02": "B510",
+  "U-03": "B510",
+  "U-04": "B510",
+  "A-21": "B600",
+  "R-01": "B600",
+  "R-02": "B610",
+  "R-03": "B610",
+  "R-04": "B610",
+  "R-05": "B610",
+  "R-06": "B610",
+  "R-07": "B610",
+  "R-08": "B610",
+  "R-09": "B610",
+  "R-10": "B610",
+  "B-17": "C100",
+  "B-18": "C100",
+  "A-20": "C130",
+  "Q-01": "C130",
+  "Q-02": "C130",
+  "Q-03": "C130",
+  "Q-04": "C130",
+  "Q-05": "C130",
+  "S-01": "C135",
+  "S-02": "C135",
+  "S-03": "C135",
+  "S-04": "C135",
+  "S-05": "C135",
+  "S-06": "C135",
+  "S-07": "C135",
+  "S-08": "C135",
+  "S-09": "C135",
+  "A-18": "C140",
+  "O-01": "C140",
+  "O-02": "C140",
+  "O-03": "C140",
+  "O-04": "C140",
+  "O-05": "C140",
+  "O-06": "C140",
+  "O-07": "C140",
+  "T-01": "C145",
+  "T-02": "C145",
+  "T-03": "C145",
+  "T-04": "C145",
+  "T-05": "C145",
+  "T-06": "C145",
+  "T-07": "C145",
+  "T-08": "C145",
+  "T-09": "C145",
+  "V-01": "C160",
+  "V-02": "C160",
+  "V-03": "C160",
+  "V-04": "C160",
+  "V-06": "C160",
+  "V-07": "C160",
+  "V-08": "C160",
+  "V-09": "C160",
+  "V-10": "C160",
+  "V-11": "C160",
+  "U-05": "C165",
+  "U-07": "C165",
+  "U-06": "C210",
+  "W-01": "D100",
+  "W-02": "D100",
+  "W-03": "D100",
+  "W-04": "D100",
+  "W-05": "D100",
+  "W-07": "D100",
+  "W-08": "D100",
+  "W-09": "D100",
+  "W-10": "D100",
+  "W-06": "D200",
+  "A-23": "D305",
+  "X-03": "D305",
+  "X-21": "D360",
+  "V-13": "D420",
+  "EG-06": "D430",
+  "X-09": "D500",
+  "C-10": "D530",
+  "C-11": "D530",
+  "C-12": "D530",
+  "X-10": "D530",
+  "X-08": "D545",
+  "X-01": "D600",
+  "X-22": "D600",
+  "X-23": "D600",
+  "X-13": "D610",
+  "X-12": "D610",
+  "X-11": "D615",
+  "X-04": "D615",
+  "X-14": "D620",
+  "X-15": "D620",
+  "X-16": "D620",
+  "X-17": "D620",
+  "X-18": "D620",
+  "X-19": "D620",
+  "X-20": "D620",
+  "X-02": "D625",
+  "X-05": "D625",
+  "X-06": "D625",
+  "X-07": "D625",
+  "H-22": "40-110",
+  "G-03": "110-110",
+  "G-04": "110-110",
+  "G-05": "110-110",
+  "G-06": "110-110",
+  "G-07": "110-110",
+  "F-06": "130-110",
+  "F-07": "130-110",
+  "E-04": "140-110",
+  "E-07": "140-110",
+  "E-08": "140-110",
+  "E-09": "140-110",
+  "E-02": "140-115",
+  "E-03": "140-115",
+  "Z-01": "446-110",
+  "B-01": "RETIRED",
+  "B-02": "RETIRED",
+  "B-03": "RETIRED",
+  "B-04": "RETIRED",
+  "A-08": "RETIRED",
+  "A-09": "RETIRED",
+  "C-09": "RETIRED",
+  "C-19": "RETIRED",
+  "D-01": "RETIRED",
+  "D-02": "RETIRED",
+  "D-03": "RETIRED",
+  "D-04": "RETIRED",
+  "D-05": "RETIRED",
+  "D-06": "RETIRED",
+  "D-07": "RETIRED",
+  "D-08": "RETIRED",
+  "D-09": "RETIRED",
+  "D-10": "RETIRED",
+  "D-11": "RETIRED",
+  "D-12": "RETIRED",
+  "D-13": "RETIRED",
+  "D-14": "RETIRED",
+  "D-15": "RETIRED",
+  "D-16": "RETIRED",
+  "M-12": "RETIRED",
+  "P-02": "RETIRED",
+  "P-03": "RETIRED",
+  "P-04": "RETIRED",
+  "P-05": "RETIRED",
+  "P-06": "RETIRED",
+  "P-09": "RETIRED",
+  "P-10": "RETIRED",
+  "Q-08": "RETIRED",
+  "Y-01": "RETIRED",
+  "Y-02": "RETIRED",
+  "Y-03": "RETIRED",
+  "Y-04": "RETIRED",
+  "Y-05": "RETIRED",
+  "Y-06": "RETIRED",
+  "Y-07": "RETIRED",
+  "Y-08": "RETIRED",
+  "Y-09": "RETIRED",
+  "Y-10": "RETIRED",
+  "Y-11": "RETIRED",
+  "Y-12": "RETIRED",
+  "Y-13": "RETIRED",
+  "Y-14": "RETIRED",
+  "Y-15": "RETIRED",
+  "Y-16": "RETIRED",
+  "Y-17": "RETIRED",
+  "Y-18": "RETIRED",
+  "Y-19": "RETIRED",
+  "Y-20": "RETIRED",
+  "H-01": "1-125",
+  "H-02": "1-125",
+  "H-03": "1-125",
+  "H-04": "1-125",
+  "H-05": "1-125",
+  "H-06": "1-125",
+  "H-07": "1-125",
+  "H-08": "1-125",
+  "H-09": "1-125",
+  "H-10": "1-125",
+  "H-11": "1-125",
+  "H-18": "1-125",
+  "H-20": "1-125",
+  "H-12": "3-125",
+  "H-13": "3-125",
+  "H-21": "5-125",
+  "L-06": "5-125",
+  "H-15": "10-125",
+  "H-16": "10-125",
+  "H-17": "10-125",
+  "H-19": "10-125",
+  "U-14": "10-125",
+  "L-01": "20-125",
+  "L-02": "20-125",
+  "L-03": "20-125",
+  "L-04": "20-125",
+  "L-05": "20-125",
+  "L-07": "20-125",
+  "L-10": "20-125",
+  "L-11": "20-125",
+  "L-12": "21-125",
+  "L-13": "21-125",
+  "E-05": "35-125",
+  "P-07": "40-125",
+  "G-01": "110-125",
+  "G-02": "110-125",
+  "G-08": "110-125",
+  "G-09": "110-125",
+  "G-10": "110-125",
+  "G-11": "110-125",
+  "G-12": "110-125",
+  "G-13": "110-125",
+  "G-14": "110-125",
+  "G-15": "110-125",
+  "G-16": "110-125",
+  "G-17": "110-125",
+  "G-18": "110-125",
+  "G-19": "110-125",
+  "L-08": "122-125",
+  "L-09": "122-125",
+  "F-01": "130-125",
+  "F-02": "130-125",
+  "F-03": "130-125",
+  "F-04": "130-125",
+  "F-05": "130-125",
+  "F-08": "130-125",
+  "F-09": "130-125",
+  "F-15": "130-125",
+  "F-16": "130-125",
+  "I-11": "130-125",
+  "I-13": "130-125",
+  "J-12": "130-125",
+  "Q-06": "130-125",
+  "F-17": "133-125",
+  "F-18": "133-125",
+  "F-20": "133-125",
+  "F-19": "133-125",
+  "F-21": "133-125",
+  "I-10": "135-125",
+  "E-01": "140-125",
+  "E-06": "140-125",
+  "E-10": "140-125",
+  "E-11": "140-125",
+  "E-12": "140-125",
+  "E-13": "140-125",
+  "E-14": "140-125",
+  "N-01": "200-125",
+  "N-02": "200-125",
+  "N-03": "200-125",
+  "N-04": "200-125",
+  "N-05": "200-125",
+  "N-06": "200-125",
+  "N-07": "200-125",
+  "N-08": "200-125",
+  "N-13": "200-125",
+  "N-09": "200-125",
+  "N-10": "200-125",
+  "N-11": "200-125",
+  "U-15": "200-125",
+  "N-12": "205-125",
+  "U-13": "205-125",
+  "K-01": "300-125",
+  "K-02": "300-125",
+  "K-03": "300-125",
+  "K-04": "300-125",
+  "K-05": "300-125",
+  "K-06": "300-125",
+  "K-07": "300-125",
+  "K-08": "300-125",
+  "K-09": "300-125",
+  "K-12": "300-125",
+  "K-11": "300-125",
+  "H-14": "340-125",
+  "K-10": "340-125",
+  "J-13": "345-125",
+  "P-01": "345-125",
+  "P-08": "350-125",
+  "I-01": "400-125",
+  "I-02": "425-125",
+  "I-03": "425-125",
+  "I-04": "425-125",
+  "I-05": "425-125",
+  "I-06": "425-125",
+  "I-08": "425-125",
+  "I-07": "425-125",
+  "J-01": "430-125",
+  "J-07": "430-125",
+  "J-08": "430-125",
+  "J-09": "430-125",
+  "J-10": "430-125",
+  "I-12": "435-125",
+  "M-01": "440-125",
+  "M-02": "440-125",
+  "M-06": "440-125",
+  "M-07": "440-125",
+  "M-08": "440-125",
+  "M-10": "440-125",
+  "M-11": "440-125",
+  "M-13": "440-125",
+  "M-03": "440-125",
+  "M-04": "440-125",
+  "M-09": "440-125",
+  "M-05": "445-125",
+  "F-10": "1500-125",
+  "F-11": "1500-125",
+  "F-12": "1500-125",
+  "F-13": "1500-125",
+  "F-14": "1500-125",
+  "I-09": "1600-103",
+  "J-02": "1600-125",
+  "J-03": "1600-125",
+  "J-04": "1600-125",
+  "J-05": "1600-125",
+  "J-06": "1600-125",
+  "J-11": "1600-125",
+  "J-14": "1600-125",
+  "J-15": "1600-125",
+  "Q-07": "1650-125",
+  "U-08": "SUP-U",
+  "U-09": "SUP-U",
+  "U-10": "SUP-U",
+  "U-11": "SUP-U",
+  "U-12": "SUP-U",
+  "U-16": "SUP-U",
+  "Z-02": "SUP-Z",
+  "Z-03": "SUP-Z",
+  "Z-04": "SUP-Z",
+  "Z-05": "SUP-Z",
+  "Z-06": "SUP-Z",
+  "Z-07": "SUP-Z",
+  "Z-08": "SUP-Z",
+  "Z-09": "SUP-Z",
+  "Z-10": "SUP-Z",
+  "Z-11": "SUP-Z"
+ },
+ "areaExtra": {
+  "PPE": {
+   "est": [
+    [
+     "الأعمار الإنتاجية والقيم التخريدية",
+     "مراجعة سنوية وفق EAS 10 / IAS 16",
+     "الاستخدام المتوقع، التقادم التقني، الصيانة"
+    ],
+    [
+     "الانخفاض في القيمة",
+     "مقارنة القيمة الدفترية بالقيمة القابلة للاسترداد (EAS 31 / IAS 36)",
+     "معدل الخصم، التدفقات المتوقعة، معدل النمو"
+    ]
+   ],
+   "pr": [
+    [
+     "مطابقة سجل الأصول الثابتة مع الأستاذ العام والميزان وفحص الإضافات والاستبعادات بالكامل فوق حد PM",
+     "E,C,V",
+     "ISA 500"
+    ],
+    [
+     "فحص رسملة المصروفات الرأسمالية مقابل الإيرادية (فواتير، عقود، تقارير فنية)",
+     "CL,V",
+     "EAS 10"
+    ],
+    [
+     "إعادة احتساب الإهلاك لعينة من الأصول ومراجعة معقولية الأعمار الإنتاجية وطرق الإهلاك وثباتها",
+     "V,AL",
+     "EAS 10"
+    ],
+    [
+     "فحص سندات الملكية والتراخيص والرهون (شهر عقاري، تسجيل مركبات) والتأمين على الأصول",
+     "R,E",
+     "ISA 500"
+    ],
+    [
+     "مراجعة مؤشرات الانخفاض في القيمة وأي أصول خاملة أو مستغنى عنها وأرباح/خسائر الاستبعاد",
+     "V,E",
+     "EAS 31"
+    ]
+   ],
+   "dis": [
+    "مطابقة الحركة (التكلفة، الإهلاك، الإضافات، الاستبعادات، التحويلات) لكل فئة",
+    "طرق الإهلاك والأعمار الإنتاجية المطبقة لكل فئة",
+    "الأصول المرهونة والمقيدة والتزامات الشراء الرأسمالية",
+    "الأصول المهلكة دفتريًا ولا تزال مستخدمة",
+    "أثر إعادة التقييم إن وُجد (نموذج إعادة التقييم)",
+    "أثر الانخفاض في القيمة وعكسه"
+   ]
+  },
+  "CIP": {
+   "pr": [
+    [
+     "مطابقة بنود المشروعات تحت التنفيذ بالدفعات المسددة والمستخلصات واعتمادها من الجهة الفنية",
+     "E,V,A",
+     "ISA 500"
+    ],
+    [
+     "فحص رسملة تكاليف الاقتراض وفق EAS 14 (بدء الرسملة، المعدل، التوقف)",
+     "V,CL",
+     "EAS 14"
+    ],
+    [
+     "زيارة مواقع المشروعات الجوهرية أو الحصول على تقرير هندسي عن نسبة الإنجاز",
+     "E,V",
+     "ISA 500/620"
+    ],
+    [
+     "اختبار التحويل إلى الأصول الثابتة عند الجاهزية للاستخدام وبدء الإهلاك في التوقيت الصحيح",
+     "CL,CO,V",
+     "EAS 10"
+    ],
+    [
+     "فحص الدفعات الرأسمالية المقدمة للموردين (مصادقات، ضمانات، تنفيذ)",
+     "E,R,V",
+     "ISA 505"
+    ],
+    [
+     "تقييم وجود مشروعات متوقفة أو متعثرة تستلزم اضمحلالًا",
+     "V",
+     "EAS 31"
+    ]
+   ],
+   "rk": [
+    [
+     "M",
+     "S",
+     "E,V",
+     "رسملة مصروفات إيرادية أو فوائد دون استيفاء شروط الرسملة."
+    ],
+    [
+     "M",
+     "",
+     "CL,CO",
+     "تأخر تحويل المشروعات الجاهزة إلى الأصول الثابتة وتأخر الإهلاك."
+    ],
+    [
+     "H",
+     "F",
+     "E,A",
+     "مستخلصات مبالغ فيها أو غير مؤيدة بتنفيذ فعلي."
+    ]
+   ],
+   "dis": [
+    "حركة المشروعات تحت التنفيذ وتواريخ الانتهاء المتوقعة",
+    "تكاليف الاقتراض المرسملة والمعدل المستخدم",
+    "الالتزامات الرأسمالية المتعاقد عليها وغير المنفذة"
+   ]
+  },
+  "IP": {
+   "est": [
+    [
+     "القيمة العادلة للاستثمارات العقارية (إن طُبق نموذج القيمة العادلة)",
+     "تقييم مستقل / مقارنة سوقية / دخل",
+     "معدلات الرسملة، أسعار السوق، شغل العقار"
+    ]
+   ],
+   "pr": [
+    [
+     "التحقق من تصنيف العقارات كاستثمارية (غير مستخدمة في التشغيل) وفحص أي تحويلات من/إلى الأصول الثابتة",
+     "CL",
+     "EAS 34"
+    ],
+    [
+     "مراجعة تقرير المقيّم المستقل وكفاءته واستقلاله وتحليل الافتراضات (إن طُبق نموذج القيمة العادلة)",
+     "V",
+     "ISA 620"
+    ],
+    [
+     "اختبار إيرادات الإيجار مقابل العقود والتحصيل",
+     "O,A,C",
+     "ISA 500"
+    ]
+   ],
+   "dis": [
+    "طريقة القياس (التكلفة / القيمة العادلة)",
+    "القيمة العادلة والمستوى في تسلسلها",
+    "إيرادات الإيجار والمصروفات المباشرة",
+    "القيود على التصرف والالتزامات التعاقدية"
+   ]
+  },
+  "INT": {
+   "est": [
+    [
+     "الأعمار الإنتاجية للأصول غير الملموسة",
+     "مراجعة سنوية",
+     "الاستخدام المتوقع، التقادم"
+    ],
+    [
+     "اختبار اضمحلال الشهرة والأصول غير محددة العمر",
+     "القيمة القابلة للاسترداد (EAS 31)",
+     "معدل الخصم، النمو، الموازنات المعتمدة"
+    ]
+   ],
+   "pr": [
+    [
+     "فحص الإضافات (برمجيات، تراخيص، تطوير) وتحقق شروط الرسملة",
+     "E,CL,V",
+     "EAS 23"
+    ],
+    [
+     "اختبار الإطفاء وإعادة احتسابه ومراجعة الأعمار",
+     "V,AL",
+     "EAS 23"
+    ],
+    [
+     "اختبار اضمحلال الشهرة سنويًا بالتعاون مع خبير تقييم عند الحاجة",
+     "V",
+     "EAS 31/ISA 540"
+    ]
+   ],
+   "dis": [
+    "حركة الأصول غير الملموسة والإطفاء",
+    "الأعمار الإنتاجية ومبررات عدم تحديد العمر",
+    "افتراضات اختبار الاضمحلال وتحليل الحساسية"
+   ]
+  },
+  "INV": {
+   "est": [
+    [
+     "القيمة العادلة للاستثمارات المالية",
+     "أسعار سوقية / نماذج تقييم",
+     "مدخلات المستوى 2 و3"
+    ],
+    [
+     "خسائر الائتمان المتوقعة على أدوات الدين",
+     "EAS 47 / IFRS 9",
+     "احتمالات التعثر والخسارة عند التعثر"
+    ]
+   ],
+   "pr": [
+    [
+     "مصادقة الاستثمارات من الأمين/البنك/مصر للمقاصة والإيداع وتسوية الفروق",
+     "E,R,C",
+     "ISA 505"
+    ],
+    [
+     "التحقق من التصنيف والقياس (تكلفة مستنفدة / قيمة عادلة) مقابل نموذج الأعمال والتدفقات",
+     "CL,V",
+     "EAS 47"
+    ],
+    [
+     "مقارنة القيمة العادلة بأسعار البورصة في تاريخ القوائم واختبار مدخلات التقييم غير المسعرة",
+     "V",
+     "ISA 540"
+    ],
+    [
+     "اختبار إيرادات التوزيعات والفوائد وفصلها الزمني",
+     "O,CO,A",
+     "ISA 500"
+    ]
+   ],
+   "dis": [
+    "فئات الأدوات المالية وقيمها العادلة وتسلسلها",
+    "مخاطر الائتمان والسوق والسيولة (EAS 40)",
+    "الاستثمارات المرهونة والمقيدة"
+   ]
+  },
+  "ASC": {
+   "pr": [
+    [
+     "تحديد طبيعة العلاقة (سيطرة/نفوذ/مشروع مشترك) وفق EAS 42/18/15 مقابل حقوق التصويت والاتفاقيات",
+     "CL,P",
+     "EAS 42/18/15"
+    ],
+    [
+     "تطبيق طريقة حقوق الملكية: إعادة احتساب الحصة في الأرباح وتسوية المعاملات المتبادلة",
+     "V,A",
+     "EAS 18"
+    ],
+    [
+     "الحصول على قوائم مالية مراجعة للشركات المستثمر فيها وتقييم مراجعها",
+     "V,E",
+     "ISA 600"
+    ],
+    [
+     "اختبار اضمحلال الاستثمار عند وجود مؤشرات",
+     "V",
+     "EAS 31"
+    ],
+    [
+     "مصادقات الأرصدة والمعاملات المتبادلة وحذفها عند التجميع",
+     "E,C,R",
+     "ISA 505"
+    ]
+   ],
+   "rk": [
+    [
+     "H",
+     "S",
+     "V,CL",
+     "تصنيف خاطئ للاستثمار أو عدم تجميع كيان خاضع للسيطرة."
+    ],
+    [
+     "M",
+     "",
+     "V",
+     "عدم تسجيل اضمحلال في استثمار خاسر."
+    ]
+   ],
+   "dis": [
+    "قائمة الشركات التابعة والزميلة ونسب الملكية والتصويت",
+    "ملخص المعلومات المالية للشركات الزميلة",
+    "الحصص غير المسيطرة والقيود على التوزيعات",
+    "الالتزامات المحتملة تجاه المشروعات المشتركة"
+   ]
+  },
+  "NCR": {
+   "pr": [
+    [
+     "مصادقة الأرصدة طويلة الأجل وفحص جداول السداد والضمانات",
+     "E,R,V",
+     "ISA 505"
+    ],
+    [
+     "تقييم الجزء المتداول وإعادة تبويبه",
+     "CL,P",
+     "IAS 1"
+    ],
+    [
+     "اختبار الخصم للقيمة الحالية وخسائر الائتمان المتوقعة",
+     "V",
+     "EAS 47"
+    ]
+   ],
+   "dis": [
+    "شروط السداد وأسعار الفائدة الفعلية",
+    "الجزء المتداول",
+    "الضمانات المأخوذة ومخاطر الائتمان"
+   ]
+  },
+  "BIO": {
+   "est": [
+    [
+     "القيمة العادلة مطروحًا منها تكاليف البيع للأصول البيولوجية",
+     "أسعار السوق / التدفقات النقدية",
+     "الأعمار، الإنتاجية، أسعار السوق، معدل الخصم"
+    ]
+   ],
+   "pr": [
+    [
+     "حضور الجرد الفعلي للأصول البيولوجية (أعداد، أعمار، أصناف) مع طبيب بيطري/مهندس زراعي عند الحاجة",
+     "E,C",
+     "ISA 501/620"
+    ],
+    [
+     "تقييم الأسعار السوقية المستخدمة ومقارنتها بمصادر مستقلة",
+     "V",
+     "EAS 35"
+    ],
+    [
+     "اختبار الفصل بين الأصول البيولوجية والمنتجات الزراعية عند الحصاد",
+     "CL",
+     "EAS 35"
+    ],
+    [
+     "فحص النفوق والخسائر الطبيعية والتأمين",
+     "E,V",
+     "ISA 500"
+    ]
+   ],
+   "dis": [
+    "مطابقة حركة الأصول البيولوجية",
+    "الطريقة والافتراضات الجوهرية للقيمة العادلة",
+    "المخاطر الزراعية (مناخ، أمراض، أسعار)"
+   ]
+  },
+  "INVT": {
+   "est": [
+    [
+     "مخصص المخزون بطيء الحركة والتالف",
+     "تحليل أعمار وحركة المخزون",
+     "سياسة التقادم، الاسترداد المتوقع"
+    ],
+    [
+     "صافي القيمة البيعية",
+     "أحدث أسعار بيع ناقصًا تكاليف الإتمام",
+     "الأسعار اللاحقة لتاريخ القوائم"
+    ]
+   ],
+   "pr": [
+    [
+     "الحصول على قائمة المخزون النهائية وتسويتها بالميزان وبنتائج الجرد وإعادة احتساب الكمية × التكلفة",
+     "E,C,A,V",
+     "ISA 501"
+    ],
+    [
+     "اختبار الفصل الزمني لآخر مستندات الاستلام والصرف قبل وبعد تاريخ الجرد",
+     "CO,C",
+     "ISA 501"
+    ],
+    [
+     "اختبار طريقة التكلفة (متوسط مرجح / FIFO) وتحميل التكاليف الصناعية غير المباشرة وفق الطاقة العادية",
+     "V,AL",
+     "EAS 2"
+    ],
+    [
+     "اختبار صافي القيمة البيعية بمقارنة التكلفة بالأسعار اللاحقة للتاريخ",
+     "V",
+     "EAS 2"
+    ],
+    [
+     "إجراءات بديلة إن تعذّر حضور الجرد (ISA 501.7) مع الجرد اللاحق والرجوع بالحركة",
+     "E,C",
+     "ISA 501"
+    ]
+   ],
+   "dis": [
+    "تصنيف المخزون (خامات، تحت التشغيل، تام، قطع غيار)",
+    "السياسة المحاسبية وطريقة التكلفة",
+    "المخزون المرهون كضمان والمخزون لدى الغير",
+    "تخفيض المخزون لصافي القيمة البيعية وعكسه"
+   ]
+  },
+  "OFA": {
+   "est": [
+    [
+     "القيمة العادلة للأدوات المالية قصيرة الأجل",
+     "أسعار السوق",
+     "مدخلات المستوى 2"
+    ],
+    [
+     "خسائر الائتمان المتوقعة",
+     "EAS 47",
+     "احتمالات التعثر"
+    ]
+   ],
+   "pr": [
+    [
+     "مصادقة الأرصدة من الأمين/البنوك",
+     "E,R",
+     "ISA 505"
+    ],
+    [
+     "اختبار التقييم بالقيمة العادلة وإعادة احتساب أرباح/خسائر التقييم",
+     "V,A",
+     "ISA 540"
+    ],
+    [
+     "اختبار التبويب بين متداول وغير متداول والاستحقاقات خلال 12 شهرًا",
+     "CL",
+     "IAS 1"
+    ]
+   ],
+   "dis": [
+    "القيم العادلة وتسلسلها",
+    "الأرباح والخسائر غير المحققة"
+   ]
+  },
+  "DER": {
+   "est": [
+    [
+     "القيمة العادلة للمشتقات",
+     "نماذج تسعير / أسعار الوسيط",
+     "منحنى الفائدة، التقلب، أسعار الصرف الآجلة"
+    ]
+   ],
+   "pr": [
+    [
+     "مصادقة العقود المفتوحة من الأطراف المقابلة (بنوك) وتسوية الفروق",
+     "E,C,R",
+     "ISA 505"
+    ],
+    [
+     "إعادة تقييم القيمة العادلة بخبير أو مصدر مستقل والتحقق من المدخلات",
+     "V",
+     "ISA 540/620"
+    ],
+    [
+     "اختبار شروط محاسبة التحوط: التوثيق المسبق، الفعالية، تسلسل التسجيل في الدخل الشامل الآخر",
+     "V,CL,P",
+     "EAS 47"
+    ],
+    [
+     "فحص صلاحيات الاعتماد وسياسة إدارة المخاطر والتزام الحدود",
+     "O,R",
+     "ISA 315"
+    ]
+   ],
+   "rk": [
+    [
+     "H",
+     "S",
+     "V,D",
+     "تعقيد التقييم والاعتماد على نماذج ومدخلات غير ملحوظة."
+    ],
+    [
+     "M",
+     "",
+     "CL,P",
+     "محاسبة تحوط غير مستوفية للشروط."
+    ]
+   ],
+   "dis": [
+    "المبالغ الاسمية والاستحقاقات والقيم العادلة",
+    "علاقات التحوط وأثرها على الدخل الشامل",
+    "مخاطر السوق والائتمان وتحليل الحساسية"
+   ]
+  },
+  "REC": {
+   "est": [
+    [
+     "خسائر الائتمان المتوقعة",
+     "مصفوفة مخصصات / نموذج مبسّط (EAS 47)",
+     "معدلات التعثر التاريخية، العوامل المستقبلية، تقادم الذمم"
+    ],
+    [
+     "مخصص الخصومات والمرتجعات",
+     "تحليل تاريخي",
+     "معدلات المرتجعات"
+    ]
+   ],
+   "pr": [
+    [
+     "مصادقات خارجية للأرصدة الجوهرية مع الإجراءات البديلة (مقبوضات لاحقة، فواتير، أذون تسليم) للمتأخر والمعترض",
+     "E,R,V",
+     "ISA 505"
+    ],
+    [
+     "اختبار الفصل الزمني للمبيعات قبل وبعد التاريخ مقابل أذون الشحن",
+     "CO,C,O",
+     "ISA 500"
+    ],
+    [
+     "اختبار تقادم الذمم وإعادة احتساب مخصص الخسائر الائتمانية المتوقعة",
+     "V",
+     "EAS 47"
+    ],
+    [
+     "فحص الأرصدة الدائنة في حسابات العملاء وإعادة تبويبها",
+     "CL,P",
+     "IAS 1"
+    ],
+    [
+     "مراجعة الأطراف ذات العلاقة والأرصدة غير الاعتيادية والمقاصة",
+     "D,R",
+     "ISA 550"
+    ]
+   ],
+   "dis": [
+    "تحليل الأعمار ومخصص الخسائر الائتمانية",
+    "مخاطر الائتمان والتركز",
+    "الأرصدة المرهونة أو المحولة (خصم أوراق، تحصيل)"
+   ]
+  },
+  "CON": {
+   "est": [
+    [
+     "مرحلة الإنجاز / طريقة التكلفة إلى التكلفة",
+     "قياس الإنجاز",
+     "التكاليف المقدرة للإتمام"
+    ]
+   ],
+   "pr": [
+    [
+     "فهم العقود الجوهرية وتحديد التزامات الأداء وسعر المعاملة وفق الخطوات الخمس لـ EAS 48",
+     "O,A,CL",
+     "EAS 48"
+    ],
+    [
+     "اختبار قياس مرحلة الإنجاز: مطابقة التكاليف الفعلية والمقدرة واعتماد المهندس المستقل",
+     "V,A,CO",
+     "ISA 540"
+    ],
+    [
+     "إعادة احتساب أصل/التزام العقد (الفوترة مقابل الإنجاز) وتبويبه",
+     "A,CL,P",
+     "EAS 48"
+    ],
+    [
+     "فحص العقود الخاسرة وأحكام الغرامات والمطالبات",
+     "V,D",
+     "EAS 28"
+    ],
+    [
+     "اختبار الفصل الزمني للدفعات المقدمة من العملاء",
+     "CO,C",
+     "ISA 500"
+    ]
+   ],
+   "rk": [
+    [
+     "H",
+     "S,F",
+     "O,CO,V",
+     "إثبات إيراد مبكر أو مبالغ فيه عبر تقدير مرحلة الإنجاز."
+    ]
+   ],
+   "dis": [
+    "التزامات الأداء المتبقية وتوقيت الإثبات",
+    "أرصدة أصول والتزامات العقود وحركتها",
+    "الأحكام الجوهرية في توقيت الإثبات"
+   ]
+  },
+  "PRE": {
+   "pr": [
+    [
+     "إعادة احتساب الإطفاء الشهري للمصروفات المقدمة (تأمين، إيجار، اشتراكات) ومطابقة المستندات",
+     "V,AL,E",
+     "ISA 500"
+    ],
+    [
+     "فحص بنود مصروفات مقدمة كبيرة أو راكدة وأي بند ذي طبيعة رأسمالية",
+     "CL,V",
+     "ISA 500"
+    ]
+   ],
+   "dis": [
+    "لا إفصاحات خاصة غالبًا — تأكد من التبويب المتداول"
+   ]
+  },
+  "CASH": {
+   "pr": [
+    [
+     "مصادقة بنكية شاملة لجميع الحسابات بما فيها الصفرية والمغلقة والتسهيلات والضمانات",
+     "E,C,R,D",
+     "ISA 505"
+    ],
+    [
+     "اختبار التسويات البنكية: بنود معلقة، شيكات راكدة، تحويلات بين الحسابات (Cut-off) ومقارنة بكشوف ما بعد التاريخ",
+     "E,C,CO",
+     "ISA 500"
+    ],
+    [
+     "جرد مفاجئ للصناديق ومطابقة العهد والتحقق من مستحقاتها",
+     "E,V",
+     "ISA 501"
+    ],
+    [
+     "فحص النقدية المقيدة أو المرهونة وتبويبها وإفصاحها",
+     "CL,R,D",
+     "EAS 4"
+    ],
+    [
+     "اختبار أسعار الصرف لتقييم الأرصدة بالعملات الأجنبية",
+     "V,A",
+     "EAS 13"
+    ]
+   ],
+   "dis": [
+    "مكونات النقدية وما في حكمها",
+    "النقدية المقيدة والضمانات",
+    "أسعار الصرف المستخدمة للأرصدة بالعملات الأجنبية"
+   ]
+  },
+  "EQY": {
+   "pr": [
+    [
+     "مطابقة رأس المال المصدر والمدفوع بالسجل التجاري ونظام الشركة الأساسي وسجل المساهمين",
+     "E,C,P",
+     "ISA 500"
+    ],
+    [
+     "فحص الاحتياطي القانوني: 5% من صافي الأرباح حتى يبلغ 50% من رأس المال (قانون الشركات 159 لسنة 1981)",
+     "A,P",
+     "قانون 159/1981"
+    ],
+    [
+     "اختبار التوزيعات المعلنة بمحاضر الجمعية العامة وتسويتها مع الأرصدة الدائنة للمساهمين",
+     "O,A,R",
+     "ISA 500"
+    ],
+    [
+     "مطابقة حركة الأرباح المرحلة والاحتياطيات مع قائمة التغير في حقوق الملكية",
+     "A,P",
+     "ISA 500"
+    ],
+    [
+     "فحص تعديلات رأس المال (زيادة/تخفيض) والمستندات القانونية وإجراءات الإيداع",
+     "O,R,D",
+     "ISA 500"
+    ]
+   ],
+   "dis": [
+    "حركة رأس المال والأسهم المصدرة والمرخصة",
+    "طبيعة كل احتياطي والغرض منه والقيود",
+    "التوزيعات المقترحة والمعلنة",
+    "أسهم الخزينة إن وُجدت"
+   ]
+  },
+  "NCI": {
+   "pr": [
+    [
+     "إعادة احتساب نصيب الحقوق غير المسيطرة في الأرباح وحقوق الملكية من واقع القوائم المجمعة",
+     "A,V,P",
+     "EAS 42"
+    ],
+    [
+     "اختبار الأرباح غير المحققة المتبادلة وحذفها وتوزيعها بين المسيطرة وغير المسيطرة",
+     "V,A",
+     "EAS 42"
+    ],
+    [
+     "فحص أي خيارات بيع (Put options) على الحصص غير المسيطرة وتصنيفها",
+     "CL,V",
+     "EAS 26/42"
+    ]
+   ],
+   "dis": [
+    "حركة الحقوق غير المسيطرة",
+    "ملخص المعلومات المالية للشركات التابعة ذات الحصص الجوهرية"
+   ]
+  },
+  "BOR": {
+   "est": [
+    [
+     "معدل الفائدة الفعلية والتكلفة المستنفدة",
+     "EIR",
+     "الرسوم الأولية، الاستحقاقات"
+    ]
+   ],
+   "pr": [
+    [
+     "مصادقة بنكية لجميع القروض وجداول السداد والضمانات وتسوية الفروق",
+     "E,C,R",
+     "ISA 505"
+    ],
+    [
+     "إعادة احتساب الفوائد المستحقة والتكلفة المستنفدة ومطابقة الفائدة المدفوعة",
+     "A,V,CO",
+     "ISA 500"
+    ],
+    [
+     "فحص الالتزام بالتعهدات المالية (Covenants) وأثر عدم الالتزام على التبويب والاستمرارية",
+     "CL,D",
+     "IAS 1/ISA 570"
+    ],
+    [
+     "اختبار تبويب الجزء المتداول من القروض طويلة الأجل وفق أقساط 12 شهرًا",
+     "CL,P",
+     "IAS 1"
+    ],
+    [
+     "فحص تكاليف الاقتراض المرسملة",
+     "V,CL",
+     "EAS 14"
+    ]
+   ],
+   "dis": [
+    "شروط القروض والضمانات وجداول السداد",
+    "الالتزام بالتعهدات",
+    "مطابقة التغيرات في الالتزامات الناتجة عن أنشطة التمويل (IAS 7)"
+   ]
+  },
+  "ONL": {
+   "pr": [
+    [
+     "فهم طبيعة البنود وفحص العقود والمستندات المؤيدة وإمكانية نشوء التزام مقابل",
+     "E,C,V",
+     "ISA 500"
+    ],
+    [
+     "اختبار الخصم للقيمة الحالية للالتزامات طويلة الأجل وتبويب الجزء المتداول",
+     "V,CL",
+     "IAS 1"
+    ],
+    [
+     "مصادقات الأطراف المقابلة للأرصدة الجوهرية",
+     "E,C",
+     "ISA 505"
+    ]
+   ],
+   "dis": [
+    "طبيعة الالتزامات وشروط السداد",
+    "الجزء المتداول"
+   ]
+  },
+  "GG": {
+   "est": [
+    [
+     "استحقاق المنحة والشروط المرتبطة",
+     "تقييم الامتثال",
+     "احتمال الوفاء بالشروط"
+    ]
+   ],
+   "pr": [
+    [
+     "الحصول على اتفاقيات المنح والتحقق من الاستحقاق والشروط والالتزام بها",
+     "E,R,V",
+     "EAS 12"
+    ],
+    [
+     "اختبار طريقة الإثبات (دخل مؤجل أو خصم من تكلفة الأصل) والاستنفاد المنتظم على عمر الأصل",
+     "V,A,CL",
+     "EAS 12"
+    ],
+    [
+     "فحص أي شروط لرد المنحة وتقييم الالتزام المحتمل",
+     "V,D",
+     "EAS 28"
+    ],
+    [
+     "مصادقة الجهة المانحة على المبالغ المستلمة والمتبقية",
+     "E,C",
+     "ISA 505"
+    ]
+   ],
+   "dis": [
+    "طبيعة المنح وقيمتها وطريقة المحاسبة",
+    "الشروط غير المستوفاة والالتزامات المحتملة"
+   ]
+  },
+  "LES": {
+   "est": [
+    [
+     "معدل الاقتراض الإضافي (IBR) / سعر الخصم الضمني",
+     "معدل مبني على الملاءمة والمدة والضمان",
+     "أسعار الفائدة السوقية، علاوة المخاطر"
+    ],
+    [
+     "مدة الإيجار (خيارات التمديد والإنهاء)",
+     "تقييم احتمال ممارسة الخيارات",
+     "خطط الإدارة، حوافز اقتصادية"
+    ],
+    [
+     "دفعات الإيجار المتغيرة والمبالغ المتوقعة للضمان"
+    ]
+   ],
+   "pr": [
+    [
+     "إعداد قائمة كاملة بالعقود: فحص الدفاتر والمصروفات والعقود الموقعة للتأكد من اكتمال عقود الإيجار (بما فيها المحتوى الإيجاري في عقود الخدمات) وفق EAS 49",
+     "C,CL",
+     "EAS 49/IFRS 16"
+    ],
+    [
+     "اختبار تطبيق الإعفاءات: عقود ≤12 شهرًا والأصول منخفضة القيمة وتوثيق التسجيل كمصروف",
+     "CL,A",
+     "EAS 49"
+    ],
+    [
+     "إعادة احتساب الالتزام الافتتاحي: الدفعات المخصومة بمعدل IBR ومدة العقد وخيارات التمديد/الإنهاء ثم قياس أصل حق الاستخدام (الالتزام + دفعات مقدمة + تكاليف مباشرة أولية ± تفكيك)",
+     "V,A",
+     "EAS 49"
+    ],
+    [
+     "تحليل الحركة اللاحقة: إطفاء الفائدة على الالتزام، السداد، الإهلاك على الأقصر من مدة العقد والعمر الإنتاجي، وإعادة القياس عند تعديل العقد",
+     "V,A,AL",
+     "EAS 49"
+    ],
+    [
+     "اختبار الجزء المتداول وغير المتداول من التزام الإيجار وفق استحقاقات الأقساط",
+     "CL,P",
+     "IAS 1"
+    ],
+    [
+     "فحص التعديلات وإنهاء العقود وإعادة القياس ومعالجة عقود البيع وإعادة الاستئجار",
+     "V,CL,O",
+     "EAS 49"
+    ],
+    [
+     "اختبار اضمحلال أصول حق الاستخدام عند وجود مؤشرات",
+     "V",
+     "EAS 31"
+    ],
+    [
+     "مطابقة مصروف الإهلاك والفوائد في قائمة الدخل مع حركة الجدول والاستعانة بالضرائب المؤجلة المرتبطة",
+     "A,P",
+     "EAS 24"
+    ],
+    [
+     "مراجعة الإفصاحات: جدول استحقاق الالتزامات غير المخصومة، مصروفات الإيجار قصير الأجل والمتغير، إجمالي التدفقات النقدية الخارجة للعقود",
+     "D",
+     "EAS 49"
+    ]
+   ],
+   "rk": [
+    [
+     "H",
+     "S",
+     "C,CL",
+     "عدم اكتمال حصر عقود الإيجار (العقود الضمنية) وبالتالي إغفال الأصل والالتزام."
+    ],
+    [
+     "H",
+     "S",
+     "V,A",
+     "أخطاء في معدل الخصم أو المدة أو الدفعات تؤدي إلى تقييم خاطئ للأصل والالتزام."
+    ],
+    [
+     "M",
+     "",
+     "CL,P",
+     "تبويب خاطئ بين الجزء المتداول وغير المتداول للالتزام."
+    ],
+    [
+     "M",
+     "",
+     "V",
+     "عدم معالجة التعديلات والإنهاء المبكر وعدم اختبار الاضمحلال."
+    ]
+   ],
+   "ctl": [
+    "سجل عقود إيجار مركزي يُحدّث عند كل عقد جديد أو تعديل أو إنهاء، ومراجعة دورية بواسطة الإدارة المالية.",
+    "جدول احتساب معتمد لأصل حق الاستخدام والالتزام ومطابقة شهرية مع الأستاذ العام.",
+    "سياسة معتمدة لتحديد معدل IBR وتقدير مدة العقد وخيارات التمديد."
+   ],
+   "dis": [
+    "أصول حق الاستخدام حسب الفئة وحركتها (الإضافات، الإهلاك، الاضمحلال)",
+    "التزامات الإيجار: تحليل الاستحقاق على أساس غير مخصوم",
+    "مصروف الإهلاك على حق الاستخدام والفائدة على الالتزام",
+    "مصروف عقود الإيجار قصيرة الأجل والأصول منخفضة القيمة والدفعات المتغيرة",
+    "إجمالي التدفقات النقدية الخارجة للإيجار خلال السنة",
+    "عقود البيع وإعادة الاستئجار إن وُجدت",
+    "الأحكام الجوهرية: المدة، IBR، تقييم خيارات التمديد"
+   ]
+  },
+  "LSR": {
+   "est": [
+    [
+     "معدل الفائدة الضمني في عقد التأجير",
+     "الدفعات والقيمة التخريدية المضمونة وغير المضمونة",
+     "القيمة العادلة للأصل المؤجر"
+    ],
+    [
+     "القيمة التخريدية غير المضمونة",
+     "تقدير القيمة السوقية المتوقعة عند انتهاء العقد",
+     "أسعار السوق للأصل"
+    ],
+    [
+     "خسائر الائتمان المتوقعة على صافي الاستثمار في الإيجار",
+     "EAS 47",
+     "احتمالات التعثر"
+    ]
+   ],
+   "pr": [
+    [
+     "تصنيف كل عقد كتأجير تمويلي أو تشغيلي حسب انتقال المخاطر والمنافع الجوهرية وفحص مؤشرات التصنيف (مدة العقد، القيمة الحالية للدفعات، خيار الشراء)",
+     "CL,V",
+     "EAS 49"
+    ],
+    [
+     "إعادة احتساب صافي الاستثمار في الإيجار: القيمة الحالية للدفعات والقيمة التخريدية غير المضمونة بمعدل الفائدة الضمني",
+     "V,A",
+     "EAS 49"
+    ],
+    [
+     "اختبار الإيراد التمويلي على فترة الإيجار بمعدل عائد دوري ثابت ومطابقته مع الأستاذ العام والعقود",
+     "A,O,CO",
+     "EAS 49"
+    ],
+    [
+     "اختبار الإيجارات التشغيلية: إثبات الدفعات بانتظام على مدة العقد، إهلاك الأصول المؤجرة والمطالبات",
+     "O,A,V",
+     "EAS 49"
+    ],
+    [
+     "مصادقة المستأجرين على الأرصدة وجداول السداد وفحص المتأخرات",
+     "E,C,V",
+     "ISA 505"
+    ],
+    [
+     "اختبار خسائر الائتمان المتوقعة على صافي الاستثمار والقيمة التخريدية",
+     "V",
+     "EAS 47"
+    ],
+    [
+     "اختبار التبويب المتداول وغير المتداول",
+     "CL,P",
+     "IAS 1"
+    ],
+    [
+     "(للتأجير التمويلي المرخص) اختبار الالتزام بمتطلبات قانون 176/2018 والجهة الرقابية",
+     "D,R",
+     "قانون 176/2018"
+    ]
+   ],
+   "rk": [
+    [
+     "H",
+     "S",
+     "CL,V",
+     "تصنيف خاطئ للعقد (تمويلي/تشغيلي) يؤدي لتحريف جوهري في الإيراد والأصول."
+    ],
+    [
+     "M",
+     "",
+     "V",
+     "قيمة تخريدية غير واقعية أو عدم اختبار الاضمحلال."
+    ],
+    [
+     "M",
+     "",
+     "CO,O",
+     "إثبات إيراد تمويلي بغير المعدل الدوري الثابت."
+    ]
+   ],
+   "dis": [
+    "جدول مطابقة بين إجمالي الاستثمار في الإيجار وصافيه (القيمة الحالية)",
+    "الدخل التمويلي والإيراد من التأجير التشغيلي",
+    "استحقاق الدفعات غير المخصومة المستلمة",
+    "التغيرات الجوهرية في صافي الاستثمار والقيم التخريدية"
+   ]
+  },
+  "LTE": {
+   "est": [
+    [
+     "التزام مكافأة نهاية الخدمة / المعاش",
+     "دراسة اكتوارية (طريقة الوحدة الإضافية المقدرة)",
+     "معدل الخصم، نمو الأجور، معدلات الترك ومعدلات الوفاة"
+    ]
+   ],
+   "pr": [
+    [
+     "الحصول على الدراسة الاكتوارية وتقييم كفاءة الخبير واستقلاله وملاءمة الافتراضات (معدل الخصم، زيادة الأجور، معدل الدوران) مقابل بيانات السوق",
+     "V,A",
+     "ISA 540/620"
+    ],
+    [
+     "اختبار اكتمال ودقة بيانات العاملين المستخدمة في الدراسة (أجور، تواريخ التعيين)",
+     "C,A",
+     "ISA 500"
+    ],
+    [
+     "إعادة احتساب حركة الالتزام: تكلفة الخدمة الجارية، الفائدة، المدفوعات، المكاسب والخسائر الاكتوارية في الدخل الشامل الآخر",
+     "V,A,CL",
+     "EAS 38"
+    ],
+    [
+     "فحص الالتزام بنظام التأمينات الاجتماعية والاشتراكات المسددة",
+     "C,O",
+     "قانون 148/2019"
+    ]
+   ],
+   "dis": [
+    "وصف الخطة والافتراضات الاكتوارية وتحليل الحساسية",
+    "مطابقة الالتزام الافتتاحي والختامي",
+    "مبالغ الدخل الشامل الآخر"
+   ]
+  },
+  "SBP": {
+   "est": [
+    [
+     "القيمة العادلة للأدوات الممنوحة في تاريخ المنح",
+     "نموذج تسعير الخيارات / أسعار السوق",
+     "التقلب، العمر المتوقع، توزيعات الأرباح، سعر الفائدة الخالي من المخاطر"
+    ],
+    [
+     "عدد الأدوات المتوقع استحقاقها",
+     "تقدير معدلات الترك",
+     "معدلات دوران العاملين"
+    ]
+   ],
+   "pr": [
+    [
+     "فهم خطط الحوافز المبنية على الأسهم والحصول على القرارات والاتفاقيات وشروط الاستحقاق",
+     "E,C,CL",
+     "EAS 39/IFRS 2"
+    ],
+    [
+     "اختبار القياس: القيمة العادلة في تاريخ المنح وفترة الاستحقاق والتحميل المنتظم على الفترة",
+     "V,A,AL",
+     "EAS 39"
+    ],
+    [
+     "إعادة احتساب مصروف الفترة والمقابل في حقوق الملكية (أو الالتزام لخطط التسوية النقدية)",
+     "A,CL",
+     "EAS 39"
+    ],
+    [
+     "تقييم النموذج والمدخلات بالاستعانة بخبير عند الحاجة",
+     "V",
+     "ISA 540/620"
+    ],
+    [
+     "فحص التعديلات والإلغاء والترك واختبار تحديث تقدير الأدوات المستحقة",
+     "V,CO",
+     "EAS 39"
+    ]
+   ],
+   "rk": [
+    [
+     "M",
+     "",
+     "V,CL",
+     "قياس القيمة العادلة أو فترة الاستحقاق غير سليم."
+    ],
+    [
+     "M",
+     "",
+     "C,D",
+     "عدم اكتمال حصر الخطط غير الرسمية أو الأسهم الممنوحة للإدارة."
+    ]
+   ],
+   "dis": [
+    "وصف الخطط وشروط الاستحقاق",
+    "عدد الخيارات/الأسهم وحركتها والأسعار",
+    "النموذج المستخدم والمدخلات",
+    "المصروف المثبت في الفترة"
+   ]
+  },
+  "PRV": {
+   "est": [
+    [
+     "مخصصات القضايا والمطالبات",
+     "تقدير الخسارة المحتملة (EAS 28)",
+     "رأي المستشار القانوني، احتمال الخروج للموارد"
+    ],
+    [
+     "مخصص الضمان / التفكيك / العقود الخاسرة",
+     "خبرة تاريخية / عقود",
+     "التكاليف المتوقعة والخصم"
+    ]
+   ],
+   "pr": [
+    [
+     "الحصول على مصادقات المستشارين القانونيين وسجل القضايا ومراجعة محاضر مجلس الإدارة والمراسلات",
+     "C,E,V,D",
+     "ISA 501"
+    ],
+    [
+     "إعادة تقييم تحقق شروط الإثبات (التزام حالي، احتمال الخروج، إمكانية القياس) لكل مخصص",
+     "V,CL",
+     "EAS 28"
+    ],
+    [
+     "اختبار حركة المخصصات: المكوَّن والمستخدم والمحوَّل والمنعكس",
+     "A,V",
+     "EAS 28"
+    ],
+    [
+     "فحص مدفوعات لاحقة ومستندات ما بعد التاريخ كدليل على الاكتمال",
+     "C",
+     "ISA 560"
+    ],
+    [
+     "تقييم الالتزامات المحتملة والإفصاح عنها دون إثبات",
+     "D,P",
+     "EAS 28"
+    ]
+   ],
+   "dis": [
+    "حركة المخصصات وتوقيت التدفقات",
+    "الالتزامات المحتملة والأصول المحتملة",
+    "الأحكام والمصادر الجوهرية لعدم التأكد"
+   ]
+  },
+  "DEF": {
+   "pr": [
+    [
+     "فهم أسباب الإيرادات المؤجلة (اشتراكات، ضمانات ممتدة، دفعات مقدمة) وسياسة الإثبات",
+     "CL,O,CO",
+     "EAS 48"
+    ],
+    [
+     "إعادة احتساب الرصيد المؤجل والمُحرَّر للدخل بناءً على الأداء المتبقي",
+     "A,CO,V",
+     "EAS 48"
+    ],
+    [
+     "اختبار تبويب المتداول وغير المتداول",
+     "CL,P",
+     "IAS 1"
+    ]
+   ],
+   "dis": [
+    "حركة الإيرادات المؤجلة",
+    "التزامات الأداء غير المنفذة"
+   ]
+  },
+  "CBR": {
+   "pr": [
+    [
+     "مصادقات بنكية للتسهيلات وحدود الائتمان والأرصدة المستخدمة وبنود السحب على المكشوف",
+     "E,C,R",
+     "ISA 505"
+    ],
+    [
+     "إعادة احتساب الفوائد المستحقة وفحص الرسوم والعمولات",
+     "A,CO",
+     "ISA 500"
+    ],
+    [
+     "اختبار الالتزام بالتعهدات والضمانات وإفصاحها",
+     "D,CL",
+     "ISA 570"
+    ]
+   ],
+   "dis": [
+    "شروط التسهيلات والضمانات",
+    "التعهدات المالية والالتزام بها"
+   ]
+  },
+  "PAY": {
+   "est": [
+    [
+     "المصروفات المستحقة والمخصصات التشغيلية",
+     "تحليل تاريخي ومستندات لاحقة",
+     "الخدمات المستلمة ولم تُفوتر"
+    ]
+   ],
+   "pr": [
+    [
+     "البحث عن الالتزامات غير المسجلة: فحص المدفوعات اللاحقة وفواتير ما بعد التاريخ وأذون الاستلام غير المفوترة",
+     "C,CO",
+     "ISA 500"
+    ],
+    [
+     "مصادقات الموردين الجوهريين وتسوية كشوف الحساب مع الدفاتر",
+     "E,C,A",
+     "ISA 505"
+    ],
+    [
+     "اختبار المستحقات (كهرباء، مقاولين، أتعاب…) وإعادة احتسابها",
+     "C,V",
+     "ISA 500"
+    ],
+    [
+     "فحص الأرصدة المدينة في حسابات الموردين وإعادة تبويبها",
+     "CL,P",
+     "IAS 1"
+    ],
+    [
+     "فحص المقاصة غير المبررة بين أرصدة الموردين والعملاء",
+     "P",
+     "IAS 1"
+    ]
+   ],
+   "dis": [
+    "تحليل الدائنين التجاريين والمستحقات",
+    "الأرصدة مع الأطراف ذات العلاقة (إن وجدت)",
+    "ترتيبات تمويل الموردين (Supplier finance) إن وُجدت"
+   ]
+  },
+  "OCL": {
+   "pr": [
+    [
+     "فحص مكونات الأرصدة الدائنة الأخرى وتأييدها بمستندات",
+     "E,C,V",
+     "ISA 500"
+    ],
+    [
+     "اختبار مستحقات العاملين (مرتبات، إجازات، مكافآت) والتأمينات الاجتماعية وضريبة كسب العمل المستحقة",
+     "C,A,V",
+     "ISA 500"
+    ],
+    [
+     "اختبار الالتزامات المالية الأخرى وعقود الضمان المالي",
+     "V,D",
+     "EAS 47"
+    ]
+   ],
+   "dis": [
+    "تفصيل الأرصدة الدائنة الأخرى",
+    "مستحقات العاملين والإجازات"
+   ]
+  },
+  "RPT": {
+   "pr": [
+    [
+     "الحصول على قائمة الأطراف ذات العلاقة من الإدارة ومقارنتها بالسجلات والمحاضر والتأمينات الاجتماعية والضرائب",
+     "C,D",
+     "ISA 550"
+    ],
+    [
+     "مصادقة الأرصدة والمعاملات مع الأطراف ذات العلاقة والبحث عن معاملات غير اعتيادية",
+     "E,C,O",
+     "ISA 550/505"
+    ],
+    [
+     "تقييم شروط المعاملات (أسعار السوق) وسلطة الاعتماد (الجمعية العامة)",
+     "V,D",
+     "ISA 550"
+    ],
+    [
+     "اختبار الإفصاح عن طبيعة العلاقة والمعاملات وأرصدتها وتعويضات الإدارة الرئيسية",
+     "D,P",
+     "EAS 15"
+    ]
+   ],
+   "rk": [
+    [
+     "H",
+     "S",
+     "C,D",
+     "عدم اكتمال حصر الأطراف ذات العلاقة والمعاملات غير الاعتيادية."
+    ]
+   ],
+   "dis": [
+    "طبيعة العلاقة وأسماء الأطراف",
+    "حجم المعاملات والأرصدة وشروطها",
+    "تعويضات كبار المسؤولين"
+   ]
+  },
+  "ITB": {
+   "est": [
+    [
+     "مخصص الضرائب المتنازع عليها",
+     "تقدير الالتزام المحتمل",
+     "موقف الفحص الضريبي، آراء المستشارين"
+    ]
+   ],
+   "pr": [
+    [
+     "مطابقة رصيد ضريبة الدخل المستحقة بإقرار الشركة وشهادات الخصم والسداد والمدفوعات تحت الحساب",
+     "C,A,V",
+     "ISA 500"
+    ],
+    [
+     "إعادة احتساب الضريبة الجارية: الربح المحاسبي ± التسويات الضريبية × سعر الضريبة (22.5% للأشخاص الاعتبارية وفق قانون 91/2005 ما لم تختلف)",
+     "A,V",
+     "قانون 91/2005"
+    ],
+    [
+     "مراجعة الفحص الضريبي: السنوات المفحوصة وغير المفحوصة ونماذج الربط والنزاعات والمخصصات",
+     "C,V,D",
+     "ISA 500"
+    ],
+    [
+     "اختبار الإعفاءات والحوافز (مناطق حرة، استثمار) وسريانها",
+     "V,D",
+     "ISA 500"
+    ],
+    [
+     "الاستعانة بمتخصص ضرائب عند تعقيد المراكز الضريبية غير المؤكدة (IFRIC 23)",
+     "V",
+     "ISA 620"
+    ]
+   ],
+   "dis": [
+    "مطابقة المصروف الضريبي بالربح المحاسبي × السعر",
+    "السنوات الخاضعة للفحص والتعرضات الضريبية",
+    "الحوافز والإعفاءات"
+   ]
+  },
+  "OTX": {
+   "pr": [
+    [
+     "مطابقة رصيد ضريبة القيمة المضافة (مدخلات/مخرجات) بالإقرارات الشهرية وقانون 67 لسنة 2016 ولائحته",
+     "C,A,CO",
+     "قانون 67/2016"
+    ],
+    [
+     "اختبار ضريبة كسب العمل (المرتبات) وإقرارات النموذج 1 و2 والسداد",
+     "C,A",
+     "قانون 91/2005"
+    ],
+    [
+     "اختبار الخصم والإضافة والضريبة المخصومة من المنبع وشهادات الخصم (نموذج 41) والتوريد في المواعيد",
+     "C,A,R",
+     "قانون 91/2005"
+    ],
+    [
+     "اختبار ضريبة الدمغة والرسوم والضريبة العقارية",
+     "C,A",
+     "قوانين الدمغة والضريبة العقارية"
+    ],
+    [
+     "فحص الفواتير الإلكترونية والإيصال الإلكتروني وتطابق الإقرارات مع الأستاذ والمنظومة",
+     "O,C,A",
+     "مصلحة الضرائب"
+    ],
+    [
+     "فحص الغرامات والمخالفات ومخصصاتها",
+     "V,D",
+     "EAS 28"
+    ]
+   ],
+   "rk": [
+    [
+     "M",
+     "",
+     "C,V",
+     "التزامات ضريبية غير مسجلة أو غرامات تأخير غير محتسبة."
+    ],
+    [
+     "M",
+     "",
+     "A,CL",
+     "أخطاء في ضريبة المدخلات القابلة للخصم وتسوية الإقرارات مع الدفاتر."
+    ]
+   ],
+   "dis": [
+    "الأرصدة الضريبية المستحقة حسب النوع",
+    "النزاعات والغرامات المحتملة"
+   ]
+  },
+  "ZKT": {
+   "pr": [
+    [
+     "إعادة احتساب الوعاء الزكوي والزكاة المستحقة وفق اللائحة السارية ومطابقته مع الإقرار والمخصص المسجل (ورقة 446-110)",
+     "A,V",
+     "ISA 500"
+    ],
+    [
+     "تحليل الربوط والاعتراضات القائمة للسنوات المفتوحة والاستعانة بخبير الزكاة لتقييم الالتزام المحتمل",
+     "CO,V",
+     "ISA 620"
+    ],
+    [
+     "تتبع مدفوعات الزكاة إلى كشوف البنك وإيصالات السداد",
+     "E,A",
+     "ISA 500"
+    ],
+    [
+     "تقييم كفاية الإفصاح عن الموقف الزكوي ومعالجة الفروق",
+     "D",
+     "IAS 37"
+    ]
+   ],
+   "rk": [
+    [
+     "H",
+     "S",
+     "A,V",
+     "احتساب خاطئ للوعاء الزكوي (إضافات أو حسومات غير مقبولة نظامًا)."
+    ],
+    [
+     "M",
+     "",
+     "CO,P",
+     "عدم الاعتراف بفروق الربوط الزكوية المحتملة للسنوات المفتوحة."
+    ],
+    [
+     "M",
+     "",
+     "D",
+     "إفصاح غير كافٍ عن الموقف الزكوي والربوط والاعتراضات."
+    ]
+   ],
+   "dis": [
+    "مخصص الزكاة وحركته خلال السنة",
+    "الربوط والاعتراضات والسنوات المفتوحة"
+   ]
+  },
+  "DTX": {
+   "est": [
+    [
+     "إمكانية استرداد الأصول الضريبية المؤجلة",
+     "توقعات الأرباح الخاضعة للضريبة",
+     "الموازنات المعتمدة، الفروق المؤقتة القابلة للعكس"
+    ]
+   ],
+   "pr": [
+    [
+     "فحص الفروق المؤقتة بين الأساس المحاسبي والضريبي (إهلاك، مخصصات، عقود إيجار، بدلات) وإعادة احتساب الضريبة المؤجلة",
+     "V,A,CL",
+     "EAS 24"
+    ],
+    [
+     "تقييم إمكانية استرداد الأصل الضريبي المؤجل بدليل أرباح مستقبلية كافية",
+     "V",
+     "EAS 24/ISA 540"
+    ],
+    [
+     "اختبار سعر الضريبة المستخدم والتغيرات التشريعية واختبار المقاصة والعرض",
+     "A,P",
+     "EAS 24"
+    ],
+    [
+     "مطابقة الحركة (قائمة الدخل / الدخل الشامل / حقوق الملكية)",
+     "A,CL",
+     "EAS 24"
+    ]
+   ],
+   "dis": [
+    "الأصول والالتزامات المؤجلة حسب النوع وحركتها",
+    "الفروق غير المعترف بها وأسباب ذلك",
+    "مطابقة سعر الضريبة الفعلي"
+   ]
+  },
+  "REV": {
+   "est": [
+    [
+     "المرتجعات والخصومات والحوافز المتوقعة",
+     "تحليل تاريخي",
+     "معدلات الإرجاع، اتفاقيات الخصم"
+    ],
+    [
+     "التقدير المتغير للمقابل (EAS 48)",
+     "القيمة المتوقعة / الأكثر احتمالًا",
+     "احتمال الانعكاس الجوهري"
+    ]
+   ],
+   "pr": [
+    [
+     "اختبار سياسة الإثبات لكل مصدر إيراد مقابل خطوات EAS 48 الخمس (العقد، التزامات الأداء، السعر، التوزيع، الإثبات) على عينة عقود",
+     "O,A,CO,CL",
+     "EAS 48"
+    ],
+    [
+     "اختبار الفصل الزمني للمبيعات (±أيام) مقابل أذون التسليم وانتقال السيطرة",
+     "CO,O,C",
+     "ISA 500"
+    ],
+    [
+     "اختبار مبيعات نهاية الفترة والمرتجعات وإشعارات الدائن اللاحقة",
+     "CO,O,V",
+     "ISA 240"
+    ],
+    [
+     "اختبار القيود اليدوية غير الاعتيادية على الإيرادات",
+     "O,A",
+     "ISA 240.32"
+    ],
+    [
+     "اعتبار الغش في الإثبات افتراضًا: تقييم مخاطر الاحتيال في الإيراد وتوثيق الاستجابات (ISA 240.26)",
+     "O,CO",
+     "ISA 240"
+    ],
+    [
+     "تحليل تفصيلي لكل مصدر: سعر × كمية ومقارنة بالموازنة والعام السابق (ورقة التحليلات)",
+     "O,A,C",
+     "ISA 520"
+    ],
+    [
+     "فحص الإيرادات من الأطراف ذات العلاقة والصفقات غير الاعتيادية والاتفاقيات الجانبية",
+     "O,D",
+     "ISA 550"
+    ]
+   ],
+   "rk": [
+    [
+     "H",
+     "S,F",
+     "O,CO",
+     "تحريف إثبات الإيراد بالتقديم أو التأخير (افتراض الغش — ISA 240)."
+    ]
+   ],
+   "dis": [
+    "تفصيل الإيراد حسب المصدر/الجغرافيا/توقيت الإثبات",
+    "أرصدة العقود وأداء الالتزامات المتبقية",
+    "الأحكام الجوهرية في توقيت الإثبات"
+   ]
+  },
+  "COS": {
+   "pr": [
+    [
+     "تسوية تكلفة المبيعات مع حركة المخزون (مخزون أول + مشتريات + تكاليف تحويل − مخزون آخر)",
+     "A,C,CL",
+     "ISA 500"
+    ],
+    [
+     "اختبار تحميل التكاليف الصناعية غير المباشرة والتوزيع على المنتجات وتطبيق الطاقة العادية",
+     "A,AL,CL",
+     "EAS 2"
+    ],
+    [
+     "تحليل هوامش الربح حسب المنتج/القطاع ومقارنتها بالتوقعات والعام السابق",
+     "A,V",
+     "ISA 520"
+    ],
+    [
+     "اختبار الفصل الزمني للمشتريات وتكلفة المبيعات قرب نهاية الفترة",
+     "CO,C",
+     "ISA 500"
+    ],
+    [
+     "اختبار الفروق بين التكلفة المعيارية والفعلية وتوزيعها",
+     "A,V",
+     "EAS 2"
+    ]
+   ],
+   "dis": [
+    "تفصيل تكلفة المبيعات حسب الطبيعة",
+    "المخزون المحمل على المصروف وتخفيضات صافي القيمة البيعية"
+   ]
+  },
+  "EMP": {
+   "est": [
+    [
+     "مخصص الإجازات والمكافآت والحوافز",
+     "حساب تعاقدي / سياسة الشركة",
+     "الأرصدة غير المستخدمة والنسب المتفق عليها"
+    ]
+   ],
+   "pr": [
+    [
+     "إعادة احتساب كشف الرواتب لعينة من العاملين ومطابقة العقود والبيانات الأساسية وهيكل الأجور",
+     "A,O,V",
+     "ISA 500"
+    ],
+    [
+     "اختبار وجود العاملين (الموظفين الوهميين) بمطابقة كشوف المرتبات بسجل التأمينات وحضور فعلي",
+     "E,O",
+     "ISA 240"
+    ],
+    [
+     "مطابقة التأمينات الاجتماعية والضرائب المستقطعة مع الإقرارات والمدفوعات",
+     "A,C,CO",
+     "قانون 148/2019"
+    ],
+    [
+     "تحليل المتوسط الشهري للأجور والعدد والمكافآت وتفسير التغيرات",
+     "O,A,C",
+     "ISA 520"
+    ],
+    [
+     "اختبار الحصة المحمّلة على التكلفة والمصروفات الإدارية والفصل الزمني",
+     "CL,CO",
+     "ISA 500"
+    ],
+    [
+     "فحص المكافآت والحوافز لكبار التنفيذيين وتعويضاتهم وإفصاحها (الأطراف ذات العلاقة)",
+     "D,O",
+     "EAS 15"
+    ]
+   ],
+   "dis": [
+    "تفصيل مزايا العاملين",
+    "تعويضات كبار المسؤولين"
+   ]
+  },
+  "OOE": {
+   "pr": [
+    [
+     "اختبار عينة من المصروفات مقابل المستندات المؤيدة والاعتماد والتبويب الصحيح (مصروف/أصل)",
+     "O,A,CL",
+     "ISA 500"
+    ],
+    [
+     "اختبار الفصل الزمني: المصروفات المستحقة غير المسجلة والمسجلة قبل التاريخ",
+     "CO,C",
+     "ISA 500"
+    ],
+    [
+     "التحقق من مصروفات الأطراف ذات العلاقة والمصروفات غير الاعتيادية وغير المخصصة للنشاط",
+     "O,D",
+     "ISA 550"
+    ],
+    [
+     "اختبار المصروفات غير القابلة للخصم ضريبيًا وتأثيرها على الضريبة المؤجلة",
+     "CL,V",
+     "قانون 91/2005"
+    ]
+   ],
+   "dis": [
+    "تفصيل المصروفات التشغيلية حسب الطبيعة"
+   ]
+  },
+  "OIN": {
+   "pr": [
+    [
+     "اختبار طبيعة الإيرادات الأخرى وتأييدها بمستندات وفحص بنود غير متكررة",
+     "O,A,CL",
+     "ISA 500"
+    ],
+    [
+     "اختبار أرباح بيع الأصول (القيمة الدفترية ومقابل البيع) وتبويبها",
+     "O,A,CL",
+     "EAS 10"
+    ],
+    [
+     "فحص الإيرادات من الأطراف ذات العلاقة وإيرادات الإعانات والمنح",
+     "O,D",
+     "ISA 550"
+    ]
+   ],
+   "dis": [
+    "تفصيل الإيرادات الأخرى"
+   ]
+  },
+  "FIN": {
+   "pr": [
+    [
+     "إعادة احتساب الفوائد المدينة على القروض والتسهيلات والتزامات الإيجار والتكلفة المستنفدة وتسوية المصروف مع كشوف البنوك",
+     "A,V,CO",
+     "ISA 500"
+    ],
+    [
+     "إعادة احتساب إيرادات الفوائد على الودائع وأذون الخزانة (معدل × المدة)",
+     "O,A,CO",
+     "ISA 500"
+    ],
+    [
+     "اختبار الفصل بين الفوائد المرسملة (EAS 14) والمحملة على قائمة الدخل",
+     "CL,A",
+     "EAS 14"
+    ],
+    [
+     "تحليل معقولية تكلفة التمويل مقابل متوسط الدين وسعر الفائدة (اختبار إجمالي)",
+     "A,V",
+     "ISA 520"
+    ],
+    [
+     "اختبار تبويب إيرادات التوزيعات والفوائد في قائمة التدفقات النقدية",
+     "CL,P",
+     "EAS 4"
+    ]
+   ],
+   "dis": [
+    "تفصيل تكلفة التمويل (فوائد، رسوم، فوائد الإيجار)",
+    "إيرادات التمويل والاستثمار",
+    "تكاليف الاقتراض المرسملة ومعدلها"
+   ]
+  },
+  "OEX": {
+   "pr": [
+    [
+     "اختبار طبيعة المصروفات الأخرى والمخصصات والغرامات وتأييدها بمستندات",
+     "O,A,CL",
+     "ISA 500"
+    ],
+    [
+     "اختبار خسائر بيع الأصول وإعدام الأرصدة وتبويبها",
+     "O,A,CL",
+     "ISA 500"
+    ]
+   ],
+   "dis": [
+    "تفصيل المصروفات الأخرى"
+   ]
+  },
+  "FXA": {
+   "pr": [
+    [
+     "اختبار أسعار الصرف المستخدمة في تحويل المعاملات والأرصدة النقدية بالعملات الأجنبية (سعر الإقفال للبنود النقدية) مقابل سعر البنك المركزي المصري",
+     "V,A",
+     "EAS 13"
+    ],
+    [
+     "إعادة احتساب فروق العملة المحققة وغير المحققة والتحقق من التبويب",
+     "A,CL",
+     "EAS 13"
+    ],
+    [
+     "اختبار القيمة العادلة لأدوات مالية بالقيمة العادلة من خلال الأرباح والخسائر",
+     "V",
+     "EAS 47"
+    ],
+    [
+     "اختبار ترجمة القوائم المالية للعمليات الأجنبية ومعالجة فروق الترجمة في الدخل الشامل الآخر",
+     "V,CL",
+     "EAS 13"
+    ]
+   ],
+   "rk": [
+    [
+     "M",
+     "",
+     "V,A",
+     "استخدام أسعار صرف غير مناسبة أو عدم إعادة تقييم الأرصدة بالعملات الأجنبية بسعر الإقفال."
+    ]
+   ],
+   "dis": [
+    "فروق العملة المعترف بها في الأرباح والخسائر",
+    "العملة الوظيفية وعملة العرض",
+    "الأرصدة بالعملات الأجنبية الجوهرية"
+   ]
+  },
+  "ITX": {
+   "pr": [
+    [
+     "مطابقة مصروف الضريبة الجارية والمؤجلة مع أوراق عمل ITB و DTX وإقرار الشركة",
+     "A,CL",
+     "ISA 500"
+    ],
+    [
+     "إعادة احتساب السعر الفعلي ومطابقة مصروف الضريبة بالربح × السعر ± البنود الضريبية",
+     "A,V,P",
+     "EAS 24"
+    ],
+    [
+     "اختبار تسويات سنوات سابقة وأثرها",
+     "V,CO",
+     "ISA 500"
+    ]
+   ],
+   "dis": [
+    "مطابقة السعر الضريبي الفعلي",
+    "مكونات مصروف الضريبة الجارية والمؤجلة"
+   ]
+  },
+  "OCI": {
+   "pr": [
+    [
+     "مطابقة بنود الدخل الشامل الآخر بحركة الاحتياطيات (إعادة التقييم، القيمة العادلة، التحوط، ترجمة العملات، المكاسب الاكتوارية)",
+     "A,CL,P",
+     "EAS 1"
+    ],
+    [
+     "اختبار تبويب البنود بين ما يعاد تصنيفه إلى الأرباح والخسائر وما لا يعاد",
+     "CL,P",
+     "EAS 1"
+    ],
+    [
+     "اختبار الأثر الضريبي المؤجل المرتبط ببنود الدخل الشامل الآخر",
+     "A,V",
+     "EAS 24"
+    ],
+    [
+     "مطابقة قائمة التغير في حقوق الملكية مع الدخل الشامل والتوزيعات وحركة رأس المال",
+     "A,P",
+     "ISA 500"
+    ]
+   ],
+   "dis": [
+    "مكونات الدخل الشامل الآخر بعد الضريبة",
+    "حركة كل احتياطي في حقوق الملكية"
+   ]
+  }
+ },
+ "areaDisclosures": {
+  "NCA": [
+   "السياسة المحاسبية والقياس اللاحق",
+   "الحركة خلال السنة",
+   "الأحكام والتقديرات الجوهرية",
+   "القيود والرهون والالتزامات المرتبطة"
+  ],
+  "CA": [
+   "السياسة المحاسبية وأسس القياس",
+   "تحليل الأعمار والاستحقاق",
+   "التقييم والمخصصات",
+   "القيود والضمانات"
+  ],
+  "EQ": [
+   "الحركة خلال السنة",
+   "القيود القانونية والنظامية على التوزيع"
+  ],
+  "NCL": [
+   "شروط السداد والضمانات والاستحقاق",
+   "الجزء المتداول",
+   "الأحكام والتقديرات"
+  ],
+  "CL": [
+   "تحليل الاستحقاق",
+   "الضمانات والأطراف ذات العلاقة"
+  ],
+  "PL": [
+   "تفصيل البند حسب الطبيعة",
+   "المقارنة بالعام السابق وتفسير التغيرات الجوهرية"
+  ]
+ },
+ "flags": [
+  [
+   "inv",
+   "المنشأة تحتفظ بمخزون",
+   [
+    "INVT"
+   ],
+   []
+  ],
+  [
+   "bio",
+   "أصول بيولوجية / نشاط زراعي",
+   [
+    "BIO"
+   ],
+   []
+  ],
+  [
+   "ip",
+   "استثمارات عقارية",
+   [
+    "IP"
+   ],
+   []
+  ],
+  [
+   "cip",
+   "مشروعات تحت التنفيذ أو دفعات رأسمالية",
+   [
+    "CIP"
+   ],
+   []
+  ],
+  [
+   "int",
+   "أصول غير ملموسة / شهرة",
+   [
+    "INT"
+   ],
+   []
+  ],
+  [
+   "inv2",
+   "استثمارات مالية",
+   [
+    "INV",
+    "OFA"
+   ],
+   []
+  ],
+  [
+   "grp",
+   "شركات تابعة/زميلة/مجموعة (تجميع)",
+   [
+    "ASC",
+    "NCI"
+   ],
+   [
+    "B510",
+    "C165",
+    "C205",
+    "C210",
+    "A360"
+   ]
+  ],
+  [
+   "der",
+   "مشتقات مالية / محاسبة تحوط",
+   [
+    "DER"
+   ],
+   []
+  ],
+  [
+   "con",
+   "عقود طويلة الأجل / أصول والتزامات عقود",
+   [
+    "CON"
+   ],
+   []
+  ],
+  [
+   "les",
+   "المنشأة مستأجر (IFRS 16)",
+   [
+    "LES"
+   ],
+   []
+  ],
+  [
+   "lsr",
+   "المنشأة مؤجر (تمويلي/تشغيلي)",
+   [
+    "LSR"
+   ],
+   []
+  ],
+  [
+   "sbp",
+   "مدفوعات مبنية على الأسهم",
+   [
+    "SBP"
+   ],
+   []
+  ],
+  [
+   "gg",
+   "منح حكومية",
+   [
+    "GG"
+   ],
+   []
+  ],
+  [
+   "def",
+   "إيرادات مؤجلة",
+   [
+    "DEF"
+   ],
+   []
+  ],
+  [
+   "lte",
+   "التزامات عاملين طويلة الأجل",
+   [
+    "LTE"
+   ],
+   []
+  ],
+  [
+   "bor",
+   "قروض وتسهيلات",
+   [
+    "BOR",
+    "CBR"
+   ],
+   []
+  ],
+  [
+   "dtx",
+   "ضرائب مؤجلة",
+   [
+    "DTX"
+   ],
+   []
+  ],
+  [
+   "fx",
+   "معاملات بعملات أجنبية",
+   [
+    "FXA"
+   ],
+   []
+  ],
+  [
+   "svc",
+   "الاعتماد على منظمة خدمية",
+   [],
+   [
+    "A315",
+    "A315-1",
+    "A315-2",
+    "A315-3",
+    "A315-4"
+   ]
+  ],
+  [
+   "exp",
+   "استخدام خبير/متخصص",
+   [],
+   [
+    "A305",
+    "A310"
+   ]
+  ],
+  [
+   "ia",
+   "وجود وظيفة مراجعة داخلية",
+   [],
+   [
+    "A320"
+   ]
+  ],
+  [
+   "first",
+   "ارتباط مراجعة لأول مرة",
+   [],
+   [
+    "A210Q",
+    "A215",
+    "A220",
+    "A225"
+   ]
+  ],
+  [
+   "pub",
+   "منشأة ذات مصلحة عامة / مقيدة",
+   [],
+   [
+    "D415",
+    "D305"
+   ]
+  ]
+ ],
+ "tocMap": {
+  "rev": [
+   "rev",
+   "sales",
+   "cadv"
+  ],
+  "pur": [
+   "pur",
+   "proc",
+   "exp",
+   "sadv"
+  ],
+  "pay": [
+   "pay"
+  ],
+  "fr": [
+   "fr"
+  ],
+  "invst": [
+   "invst"
+  ],
+  "inv": [
+   "inv",
+   "prod"
+  ],
+  "tre": [
+   "tre",
+   "cash"
+  ],
+  "fa": [
+   "fa",
+   "capex"
+  ],
+  "entity": [
+   "bud",
+   "rp",
+   "trm",
+   "lease",
+   "fx",
+   "eq",
+   "tax"
+  ]
+ }
+}
