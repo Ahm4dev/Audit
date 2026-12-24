@@ -11,7 +11,7 @@ import { page } from './shell.js';
 import { docCtx, href, mis, paperLink, points } from './model.js';
 import { head } from './records.js';
 
-const stat = id => { const s = DOC_STATUS.find(x => x[0] === G(`doc.${id}.st`, 'NS')) || DOC_STATUS[0]; return badge(L(s[1], s[2]), { NS: '', DR: 'info', RV: 'warn', FN: 'ok' }[s[0]]); };
+const stat = id => { const s = DOC_STATUS.find(x => x[0] === G(`doc.${id}.st`, 'NS')) || DOC_STATUS[0]; return badge(L(s[1], s[2]), { NS: 'quiet', DR: 'info', RV: 'warn', FN: 'ok' }[s[0]]); };
 page('documents', {
   needs: 'eng', title: () => L('الخطابات والتقارير', 'Letters and reports'),
   html(arg) {

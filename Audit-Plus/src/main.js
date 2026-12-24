@@ -66,6 +66,7 @@ async function start() {
 /* ---------- الأحداث العامة ---------- */
 document.addEventListener('click', ev => { const el = ev.target.closest('[data-act]'); if (el && !el.disabled) { if (el.tagName !== 'INPUT') ev.preventDefault(); run(el.dataset.act, el, ev); } });
 document.addEventListener('input', ev => { const a = ev.target.dataset?.actIn; if (a) run(a, ev.target, ev); });
+let typing; document.addEventListener('input', ev => { const el = ev.target, a = el.dataset?.actCh; if (!a || el.type !== 'search') return; clearTimeout(typing); typing = setTimeout(() => { if (el.isConnected && el.value !== el.defaultValue) run(a, el, ev); }, 300); });
 document.addEventListener('change', ev => { const a = ev.target.dataset?.actCh; if (a) run(a, ev.target, ev); });
 const zone = ev => ev.target.closest?.('[data-drop]');
 document.addEventListener('dragover', ev => { ev.preventDefault(); const z = zone(ev); for (const x of document.querySelectorAll('.dragging')) if (x !== z) x.classList.remove('dragging'); z?.classList.add('dragging'); ev.dataTransfer.dropEffect = z ? 'copy' : 'none'; });

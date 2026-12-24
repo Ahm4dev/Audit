@@ -5,7 +5,7 @@ import { readJSON, writeJSON } from '../core/data.js';
 import { L, SEP } from '../core/i18n.js';
 import { codeKey, fmt0, fmtDT, uid } from '../core/util.js';
 import { detectJetColumns, JET_FIELDS, JET_TESTS } from '../engine/jet.js';
-import { act, badge, btn, card, empty, esc, fold, note, pickFile, toast } from './dom.js';
+import { act, badge, btn, card, empty, esc, fold, icon, note, pickFile, toast } from './dom.js';
 import { field, select } from './fields.js';
 import { page } from './shell.js';
 import { href, ledger, mat, paperLink, tbReady } from './model.js';
@@ -47,7 +47,7 @@ page('jet', {
   html(arg) {
     const h = head(L('اختبار قيود اليومية', 'Journal entry testing'), L('فحص كل القيود آليًا بحثًا عن مؤشرات تجاوز الإدارة للضوابط (ISA 240.33).', 'Tests every entry for indicators of management override (ISA 240.33).'), arg ? `<a class="btn" href="${href('jet')}">${L('كل التشغيلات', 'All runs')}</a>` : paperLink('C145'));
     if (arg) return h + (res ? card(`${esc(res.file || '')} · ${fmtDT(Date.parse(res.createdAt) || res.createdAt)}`, results(res)) : empty(L('ملف النتائج غير موجود', 'Results file not found'), L('قد يكون حُذف من مجلد الارتباط.', 'It may have been removed from the engagement folder.')));
-    const l = runs(); return h + (W ? setup() : readOnly() ? '' : card('', `<div class="drop" data-drop="jet">${L('اسحب ملف دفتر اليومية هنا أو', 'Drag the journal file here or')} ${btn(L('اختر الملف', 'Choose file'), 'jt.pick', { ic: 'up', kind: 'pri' })}</div><p class="hint">${L('Excel أو CSV، سطر لكل طرف من القيد. تُعالج الملفات الكبيرة دون تجميد الصفحة، ولا يُرفع شيء إلى الإنترنت.', 'Excel or CSV with one row per journal line. Large files run in the background and nothing leaves your computer.')}</p>`)) + (l.length ? card(L('التشغيلات السابقة', 'Previous runs'), `<ul class="list">${l.map(r => `<li><span class="g"><a href="${href('jet', r.id)}">${esc(r.file)}</a><br><small>${fmtDT(r.at)} · ${esc(users.nameOf(r.by))} · ${(r.entries || 0).toLocaleString('en-US')} ${L('قيد', 'entries')}</small></span>${r.complete == null ? '' : badge(r.complete ? L('مكتمل', 'Complete') : L('فروق مع الميزان', 'Differs from TB'), r.complete ? 'ok' : 'bad')}${badge(`${r.flagged} ${L('للفحص', 'flagged')}`, 'warn')}</li>`).join('')}</ul>`) : '');
+    const l = runs(); return h + (W ? setup() : readOnly() ? '' : card('', `<div class="drop" data-drop="jet">${L('اسحب ملف دفتر اليومية هنا أو', 'Drag the journal file here or')} ${btn(L('اختر الملف', 'Choose file'), 'jt.pick', { ic: 'up', kind: 'pri' })}</div><p class="hint">${L('Excel أو CSV، سطر لكل طرف من القيد. تُعالج الملفات الكبيرة دون تجميد الصفحة، ولا يُرفع شيء إلى الإنترنت.', 'Excel or CSV with one row per journal line. Large files run in the background and nothing leaves your computer.')}</p>`) + card(L('ما الذي يُفحص؟', 'What is tested?'), `<ul class="tests">${JET_TESTS.map(t => `<li>${icon('check')}${L(t[1], t[2])}</li>`).join('')}</ul>`)) + (l.length ? card(L('التشغيلات السابقة', 'Previous runs'), `<ul class="list">${l.map(r => `<li><span class="g"><a href="${href('jet', r.id)}">${esc(r.file)}</a><br><small>${fmtDT(r.at)} · ${esc(users.nameOf(r.by))} · ${(r.entries || 0).toLocaleString('en-US')} ${L('قيد', 'entries')}</small></span>${r.complete == null ? '' : badge(r.complete ? L('مكتمل', 'Complete') : L('فروق مع الميزان', 'Differs from TB'), r.complete ? 'ok' : 'bad')}${badge(`${r.flagged} ${L('للفحص', 'flagged')}`, 'warn')}</li>`).join('')}</ul>`) : '');
   },
 });
 export const jetResult = () => res;

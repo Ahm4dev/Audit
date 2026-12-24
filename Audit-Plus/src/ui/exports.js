@@ -9,7 +9,7 @@ import { writeZip } from '../io/zip.js';
 import { FIELDS } from '../engine/tbimport.js';
 import { JET_TESTS } from '../engine/jet.js';
 import { equityChanges, EQUITY_COLS } from '../engine/statements.js';
-import { act, btn, card, download, esc, printHtml, toast } from './dom.js';
+import { act, btn, card, download, esc, icon, printHtml, toast } from './dom.js';
 import { refreshGrids } from './fields.js';
 import { page } from './shell.js';
 import { firm, dispOf, fs, ledger, liveRefs, paperState, STATE, tbReady, titleOf, customPapers, nameL } from './model.js';
@@ -74,10 +74,10 @@ const picked = () => { const s = document.getElementById('xsec')?.value || '', o
 page('exports', {
   needs: 'eng', title: () => L('التصدير والطباعة', 'Export and print'),
   html: () => head(L('التصدير والطباعة', 'Export and print'), L('كل الملفات تُنشأ على جهازك.', 'All files are created on your computer.'))
-    + card(L('أوراق العمل', 'Working papers'), `<div class="filters"><select id="xsec" aria-label="${L('القسم', 'Section')}"><option value="">${L('كل الأقسام', 'All sections')}</option>${sections.map(s => `<option value="${s.id}">${esc(L(s.ar, s.en))}</option>`).join('')}</select><label class="ck"><input type="checkbox" id="xdone" checked><span>${L('الأوراق التي بها عمل فقط', 'Only papers with work')}</span></label></div><div class="row">${btn(L('Excel: ملف واحد بفهرس', 'Excel: one workbook with index'), 'x.papers', { ic: 'down', kind: 'pri' })}${btn(L('طباعة أو حفظ PDF', 'Print or save as PDF'), 'x.print', { ic: 'print' })}</div>`)
-    + card(L('الأرقام', 'Numbers'), tbReady() ? `<div class="row">${btn(L('القوائم المالية Excel', 'Financial statements Excel'), 'fs.xlsx', { ic: 'down' })}${btn(L('طباعة القوائم والإيضاحات', 'Print statements and notes'), 'x.fs', { ic: 'print' })}${btn(L('الميزان بعد التسويات Excel', 'Adjusted trial balance Excel'), 'tb.xlsx', { ic: 'down' })}</div>` : `<p class="hint">${L('ارفع الميزان أولًا.', 'Import the trial balance first.')}</p>`)
-    + card(L('الخطابات والطلبات', 'Letters and requests'), `<div class="row">${btn(L('الخطابات التي بدأ العمل بها (Word)', 'Started letters (Word)'), 'x.docs', { ic: 'down' })}${btn(L('طلبات المستندات Excel', 'Document requests Excel'), 'pb.xlsx', { ic: 'down' })}</div>`)
-    + card(L('ملف الارتباط كاملًا', 'Whole engagement file'), `<p class="hint">${L('ملف مضغوط بكل البيانات والمرفقات وسجل العمليات، للحفظ أو النقل إلى جهاز آخر من صفحة النسخ الاحتياطي.', 'A zip with all data, attachments and the operation log, to keep or to import on another computer from the Backups page.')}</p>${btn(L('تنزيل ملف الارتباط', 'Download engagement file'), 'x.zip', { ic: 'box' })}`),
+    + '<div class="g2 xp">' + card(icon('file') + L('أوراق العمل', 'Working papers'), `<div class="filters"><select id="xsec" aria-label="${L('القسم', 'Section')}"><option value="">${L('كل الأقسام', 'All sections')}</option>${sections.map(s => `<option value="${s.id}">${esc(L(s.ar, s.en))}</option>`).join('')}</select><label class="ck"><input type="checkbox" id="xdone" checked><span>${L('الأوراق التي بها عمل فقط', 'Only papers with work')}</span></label></div><div class="row">${btn(L('Excel: ملف واحد بفهرس', 'Excel: one workbook with index'), 'x.papers', { ic: 'down', kind: 'pri' })}${btn(L('طباعة أو حفظ PDF', 'Print or save as PDF'), 'x.print', { ic: 'print' })}</div>`)
+    + card(icon('table') + L('الأرقام', 'Numbers'), tbReady() ? `<div class="row">${btn(L('القوائم المالية Excel', 'Financial statements Excel'), 'fs.xlsx', { ic: 'down' })}${btn(L('طباعة القوائم والإيضاحات', 'Print statements and notes'), 'x.fs', { ic: 'print' })}${btn(L('الميزان بعد التسويات Excel', 'Adjusted trial balance Excel'), 'tb.xlsx', { ic: 'down' })}</div>` : `<p class="hint">${L('ارفع الميزان أولًا.', 'Import the trial balance first.')}</p>`)
+    + card(icon('mail') + L('الخطابات والطلبات', 'Letters and requests'), `<div class="row">${btn(L('الخطابات التي بدأ العمل بها (Word)', 'Started letters (Word)'), 'x.docs', { ic: 'down' })}${btn(L('طلبات المستندات Excel', 'Document requests Excel'), 'pb.xlsx', { ic: 'down' })}</div>`)
+    + card(icon('save') + L('ملف الارتباط كاملًا', 'Whole engagement file'), `<p class="hint">${L('ملف مضغوط بكل البيانات والمرفقات وسجل العمليات، للحفظ أو النقل إلى جهاز آخر من صفحة النسخ الاحتياطي.', 'A zip with all data, attachments and the operation log, to keep or to import on another computer from the Backups page.')}</p>${btn(L('تنزيل ملف الارتباط', 'Download engagement file'), 'x.zip', { ic: 'box' })}`) + '</div>',
 });
 const none = () => { throw new Error(L('لا توجد أوراق بهذا الاختيار.', 'No papers match this selection.')); };
 act({

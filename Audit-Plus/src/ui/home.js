@@ -4,13 +4,13 @@ import { users } from '../core/auth.js';
 import { readTrail, saver } from '../core/data.js';
 import { L, T } from '../core/i18n.js';
 import { fmt0, fmtDT, today } from '../core/util.js';
-import { industries, procs, sections, templateBy, templates, items } from '../content/index.js';
-import { act, badge, bar, btn, card, empty, esc, level, LEVEL, note } from './dom.js';
+import { areaBy, industries, procs, sections, templateBy, templates, items } from '../content/index.js';
+import { act, avatar, badge, bar, btn, card, empty, esc, fold, level, LEVEL, note } from './dom.js';
 import { ring, segbar } from './charts.js';
 import { cov } from './coverage.js';
 import { field, select } from './fields.js';
 import { page } from './shell.js';
-import { cosoState, customPapers, dispOf, fs, href, ledger, liveAreas, liveRefs, mat, mis, paper, paperState, progress, riskOf, STATE, tbReady, titleOf, unitOf } from './model.js';
+import { cosoState, customPapers, dispOf, flags, fs, href, ledger, liveAreas, liveRefs, mat, mis, paper, paperState, progress, riskOf, STATE, tbReady, titleOf, unitOf } from './model.js';
 import { paperRow } from './paper.js';
 import { head, noteRow } from './records.js';
 import { ready } from './completion.js';
@@ -79,22 +79,33 @@ page('review', {
 /* ---------- سجل النشاط ---------- */
 let trail = null, tf = { u: '', q: '', n: 200 };
 const FN = { cc: ['الاستنتاج', 'Conclusion'], so: ['توقيع', 'Sign-off'], att: ['مرفق', 'Attachment'], cm: ['تعليق', 'Comment'], lk: ['رابط', 'Link'], sm: ['العينة', 'Sample'], cg: ['جدول', 'Table'], g: ['جدول', 'Table'], ck: ['قائمة فحص', 'Checklist'], excluded: ['الاستبعاد', 'Exclusion'], as: ['المكلَّف', 'Assignee'], due: ['الاستحقاق', 'Due date'] };
+const ENG = { mat: ['الأهمية النسبية', 'Materiality', 'materiality'], pm: ['أهمية الأداء', 'Performance materiality', 'materiality'], ct: ['حد التافه', 'Trivial threshold', 'materiality'], matlog: ['اعتماد الأهمية', 'Materiality approval', 'materiality'], bm: ['أساس الأهمية', 'Materiality benchmark', 'materiality'], bv: ['قيمة الأساس', 'Benchmark value', 'materiality'], mp: ['نسبة الأهمية', 'Materiality percentage', 'materiality'], pmp: ['نسبة أهمية الأداء', 'Performance percentage', 'materiality'], pmf: ['عوامل أهمية الأداء', 'Performance factors', 'materiality'], ctp: ['نسبة حد التافه', 'Trivial percentage', 'materiality'], sm: ['أهمية خاصة', 'Specific materiality', 'materiality'], year: ['السنة', 'Year'], period: ['نهاية الفترة', 'Period end'], fw: ['إطار التقرير', 'Framework'], ind: ['القطاع', 'Industry'], jur: ['الاختصاص', 'Jurisdiction'], partner: ['الشريك', 'Partner'], city: ['المدينة', 'City'], status: ['حالة الارتباط', 'Engagement status', 'completion'], rdate: ['تاريخ التقرير', 'Report date', 'completion'], eqreq: ['مراجعة الجودة', 'Quality review', 'completion'], eqr: ['مراجعة الجودة', 'Quality review', 'completion'], isarev: ['إصدار المعايير', 'Standards version', 'coverage'], reopened: ['إعادة الفتح', 'Reopening', 'completion'], archivedAt: ['وقت الأرشفة', 'Archive time', 'completion'] };
 /** وصف مقروء لمفتاح العملية. */
 export function describe(o) {
   const p = o.k.split('.'), h = p[0], ref = ['wp', 'wt'].includes(h) && (paper(unitOf(p[1])) ? unitOf(p[1]) : p[1]);
   if (ref) { const f = FN[p[2]] || FN[p[3]] || ['المحتوى', 'Content']; return [L(f[0], f[1]), href('paper', ref), `${dispOf(ref)} ${titleOf(ref)}`]; }
   if (h === 'st' || h === 'nt') return [L('إجراء', 'Procedure'), href('programme', procs[p[1]] ? `${procs[p[1]].src}~${procs[p[1]].sid}` : ''), T(procs[p[1]]?.tx || '').slice(0, 90)];
-  if (h === 'rmm' || h === 'inh') return [L('تقييم مخاطر', 'Risk assessment'), href('risks'), p[1]]; if (h === 'doc') return [L('مستند', 'Document'), href('document', p[1]), templateBy[p[1]] ? L(templateBy[p[1]].ar, templateBy[p[1]].en) : p[1]];
+  if (h === 'rmm' || h === 'inh') return [L('تقييم مخاطر', 'Risk assessment'), href('risks'), areaBy[p[1]] ? L(areaBy[p[1]].ar, areaBy[p[1]].en) : p[1]]; if (h === 'doc') return [L('مستند', 'Document'), href('document', p[1]), templateBy[p[1]] ? L(templateBy[p[1]].ar, templateBy[p[1]].en) : p[1]];
+  if (h === 'eng') { const fl = p[1] === 'app' && flags.find(x => x[0] === p[2]), e = ENG[p[1]]; return [L('بيانات الارتباط', 'Engagement data'), href(e?.[2] || 'setup'), fl ? T(fl[1]) : e ? L(e[0], e[1]) : '']; }
+  if (h === 'req') return [L('تغطية المعايير', 'Standards coverage'), href('coverage', p[1]), `ISA ${p[1]}.${p[2]}`];
+  if (h === 'tbv') return [L('إصدار الميزان', 'Trial balance version'), href('tb'), p[1] === 'active' ? L('الإصدار النشط', 'Active version') : L(`الإصدار ${p[1]}`, `Version ${p[1]}`)];
   const M = { f: ['ملاحظة', 'Finding', 'findings'], a: ['تسوية', 'Adjustment', 'adjustments'], r: ['ملاحظة مراجعة', 'Review note', 'review'], tbv: ['إصدار الميزان', 'Trial balance version', 'tb'], tbc: ['تبويب حساب', 'Account mapping', 'tb'], tbq: ['تبويب حساب', 'Account mapping', 'tb'], tba: ['مجال حساب', 'Account area', 'tb'], pbx: ['طلب مستند', 'Document request', 'requests'], iq: ['استفسار', 'Inquiry', 'inquiries'], coso: ['COSO', 'COSO', 'controls'], jet: ['اختبار القيود', 'Journal testing', 'jet'], eng: ['بيانات الارتباط', 'Engagement data', 'setup'], ml: ['خطاب الإدارة', 'Management letter', 'documents'] }[h];
   return M ? [L(M[0], M[1]), href(M[2]), h === 'f' || h === 'a' || h === 'r' ? G(`${h}.${p[1]}.title`) || G(`${h}.${p[1]}.desc`) || G(`${h}.${p[1]}.note`) || '' : p.slice(1).join(' ')] : [h, href(), p.slice(1).join(' ')];
 }
-const val = v => v == null ? L('(حُذف)', '(removed)') : typeof v === 'object' ? v.u ? users.nameOf(v.u) : v.name || '…' : String(v).slice(0, 120);
+const clock = t => new Date(t).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+/** يوم لكل بطاقة؛ والعمليات المتتالية المتشابهة لمستخدم واحد تُطوى في سطر واحد. */
+function days(l) {
+  const by = new Map(); for (const o of l) { const k = fmtDT(o.t).slice(0, 10), d = describe(o), g = by.get(k) || by.set(k, []).get(k), p = g.at(-1); if (p && p.u === o.u && p.d[0] === d[0] && Math.abs(p.t - o.t) < 36e5) p.l.push({ o, d }); else g.push({ u: o.u, t: o.t, d, l: [{ o, d }] }); }
+  const line = ({ o, d }) => `<a href="${d[1]}">${esc(d[2] || d[0])}</a>${val(o.v) && !/^tbv.*hasob$/.test(o.k) ? ` <bdi class="mut">${esc(val(o.v))}</bdi>` : ''}`;
+  return [...by].map(([k, gs]) => card(`<bdi>${esc(k)}</bdi>`, `<ul class="feed">${gs.map(g => `<li><time>${clock(g.t)}</time>${avatar(users.nameOf(g.u))}<div class="g"><b>${esc(users.nameOf(g.u))}</b> <span class="mut">${esc(g.d[0])}</span> ${g.l.length < 4 ? g.l.map(x => `<p>${line(x)}</p>`).join('') : fold(`ac:${g.t}:${g.u}:${g.d[0]}`, L(`عدد التعديلات: ${g.l.length}`, `${g.l.length} changes`), () => `<ul class="list">${g.l.map(x => `<li><time>${clock(x.o.t)}</time><span class="g">${line(x)}</span></li>`).join('')}</ul>`)}</div></li>`).join('')}</ul>`)).join('');
+}
+const val = v => v == null ? L('(حُذف)', '(removed)') : typeof v === 'object' ? v.u ? users.nameOf(v.u) : v.name || '' : typeof v === 'number' && v > 1e12 ? fmtDT(v) : typeof v === 'boolean' ? (v ? L('نعم', 'Yes') : L('لا', 'No')) : String(v).slice(0, 120);
 page('activity', {
   needs: 'eng', title: () => L('سجل النشاط', 'Activity log'),
   async before() { trail = null; tf.n = 200; await saver.flush(); trail = await readTrail(app.eng.path); },
   html() {
     const l = (trail || []).filter(o => (!tf.u || o.u === tf.u) && (!tf.q || o.k.includes(tf.q) || describe(o).join(' ').includes(tf.q)));
-    return head(L('سجل النشاط', 'Activity log'), L('كل تعديل بصاحبه ووقته. السجل يُضاف إليه فقط ولا يُعدَّل من البرنامج.', 'Every change with its author and time. The log is append-only.')) + `<div class="filters"><select data-act-ch="ac.f" data-f="u" aria-label="${L('المستخدم', 'User')}"><option value="">${L('كل المستخدمين', 'Everyone')}</option>${[...new Set((trail || []).map(o => o.u))].map(u => `<option value="${esc(u)}"${tf.u === u ? ' selected' : ''}>${esc(users.nameOf(u))}</option>`).join('')}</select><input type="search" data-act-ch="ac.f" data-f="q" value="${esc(tf.q)}" placeholder="${L('ورقة أو نوع ثم Enter', 'Paper or type, then Enter')}" aria-label="${L('بحث', 'Search')}"></div>` + (l.length ? card('', `<div class="tw"><table><thead><tr><th>${L('الوقت', 'Time')}</th><th>${L('المستخدم', 'User')}</th><th>${L('ما تغير', 'Change')}</th><th>${L('القيمة', 'Value')}</th></tr></thead><tbody>${l.slice(0, tf.n).map(o => { const d = describe(o); return `<tr><td>${fmtDT(o.t)}</td><td>${esc(users.nameOf(o.u))}</td><td>${esc(d[0])} <a href="${d[1]}">${esc(d[2])}</a></td><td>${esc(val(o.v))}</td></tr>`; }).join('')}</tbody></table></div>${l.length > tf.n ? btn(L(`عرض المزيد (${l.length - tf.n})`, `Show more (${l.length - tf.n})`), 'ac.more') : ''}`) : empty(L('لا نشاط مطابق', 'No matching activity')));
+    return head(L('سجل النشاط', 'Activity log'), L('كل تعديل بصاحبه ووقته. السجل يُضاف إليه فقط ولا يُعدَّل من البرنامج.', 'Every change with its author and time. The log is append-only.')) + `<div class="filters"><select data-act-ch="ac.f" data-f="u" aria-label="${L('المستخدم', 'User')}"><option value="">${L('كل المستخدمين', 'Everyone')}</option>${[...new Set((trail || []).map(o => o.u))].map(u => `<option value="${esc(u)}"${tf.u === u ? ' selected' : ''}>${esc(users.nameOf(u))}</option>`).join('')}</select><input type="search" data-act-ch="ac.f" data-f="q" value="${esc(tf.q)}" placeholder="${L('ورقة أو نوع', 'Paper or type')}" aria-label="${L('بحث', 'Search')}"></div>` + (l.length ? days(l.slice(0, tf.n)) + (l.length > tf.n ? btn(L(`عرض المزيد (${l.length - tf.n})`, `Show more (${l.length - tf.n})`), 'ac.more') : '') : empty(L('لا نشاط مطابق', 'No matching activity')));
   },
 });
 act({ 'ac.f': el => { tf[el.dataset.f] = el.value; app.redraw(); }, 'ac.more': () => { tf.n += 400; app.redraw(); } });
