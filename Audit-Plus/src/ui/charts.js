@@ -13,6 +13,13 @@ export function columns(data, { nameA = L('الحالي', 'Current'), nameB = L(
   const one = (v, x, c, n, l) => { if (v == null) return ''; const y0 = y(0), y1 = y(v), up = v >= 0; return `<path class="${c}" d="${rrect(x, Math.min(y0, y1), bw, Math.max(1, Math.abs(y1 - y0)), up)}"/><rect x="${x - 4}" y="${top}" width="${bw + 8}" height="${h - top - bot}" fill="transparent" data-tip="${esc(`${l} — ${n}: ${fmt(v)}`)}"/>${c === 'a' ? `<text class="v" x="${x + bw / 2}" y="${up ? y1 - 6 : y1 + 14}" text-anchor="middle" direction="ltr">${esc(label(v))}</text>` : ''}`; };
   return `${two ? legend(nameA, nameB) : ''}<svg class="viz" viewBox="0 0 ${W} ${h}" role="img" aria-label="${esc(data.map(d => `${d.label}: ${fmt(d.a)}`).join(SEP()))}"><line class="ax" x1="0" x2="${W}" y1="${y(0)}" y2="${y(0)}"/>${data.map((d, i) => { const cx = document.dir === 'rtl' ? W - (i + 0.5) * step : (i + 0.5) * step, s = document.dir === 'rtl' ? -1 : 1; return one(d.a, two ? cx + (s > 0 ? -bw - 1 : 1) : cx - bw / 2, 'a', nameA, d.label) + (two ? one(d.b, cx + (s > 0 ? 1 : -bw - 1), 'b', nameB, d.label) : '') + `<text x="${cx}" y="${h - 10}" text-anchor="middle">${esc(d.label)}</text>`; }).join('')}</svg>`;
 }
+/** شريط مجزأ بالحالات، مع قائمة أعداد مكتوبة. seg: [{k, n, l}] */
+export function segbar(seg, { mini = false } = {}) {
+  const l = seg.filter(s => s.n > 0), t = l.reduce((a, s) => a + s.n, 0);
+  return `<div class="sbar${mini ? ' mini' : ''}" role="img" aria-label="${esc(l.map(s => `${s.l}: ${s.n}`).join(SEP()))}">${l.map(s => `<i class="s-${s.k}" style="flex:${s.n}" data-tip="${esc(`${s.l}: ${s.n}/${t}`)}"></i>`).join('')}</div>${mini ? '' : `<ul class="sleg">${l.map(s => `<li><i class="s-${s.k}"></i>${esc(s.l)} <b>${s.n}</b></li>`).join('')}</ul>`}`;
+}
+/** حلقة تقدم برقم في الوسط. */
+export const ring = (pct, label) => { const r = 42, c = 2 * Math.PI * r, v = Math.max(0, Math.min(100, pct)); return `<svg class="ring" viewBox="0 0 100 100" role="img" aria-label="${esc(label)}: ${v}%"><circle cx="50" cy="50" r="${r}"/>${v ? `<circle class="v" cx="50" cy="50" r="${r}" stroke-dasharray="${v / 100 * c} ${c}" transform="rotate(-90 50 50)"/>` : ''}<text x="50" y="50" dy=".36em" text-anchor="middle" direction="ltr">${v}%</text></svg>`; };
 export function wireTips() {
   let t; document.addEventListener('pointermove', ev => {
     const el = ev.target.closest?.('[data-tip]'); if (!el) { t?.remove(); t = null; return; }

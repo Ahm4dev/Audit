@@ -8,7 +8,7 @@ export * as expr from './engine/expr.js'; export * as smp from './engine/samplin
 export * as sgn from './engine/tbsign.js'; export * as cls from './engine/classify.js'; export * as imp from './engine/tbimport.js'; export * as led from './engine/ledger.js';
 export * as st from './engine/statements.js'; export * as risk from './engine/risk.js'; export * as mis from './engine/misstatements.js';
 export * as jet from './engine/jet.js'; export * as docs from './engine/docs.js'; export * as ws from './engine/worksheets.js';
-export * as pbc from './engine/pbc.js'; export * as iq from './engine/inquiries.js'; export * as coso from './engine/coso.js'; export * as tax from './engine/tax.js';
+export * as cov from './engine/coverage.js'; export * as pbc from './engine/pbc.js'; export * as iq from './engine/inquiries.js'; export * as coso from './engine/coso.js'; export * as tax from './engine/tax.js';
 export * as xlsx from './io/xlsx.js'; export * as sheet from './io/sheet.js'; export * as docx from './io/docx.js'; export * as zip from './io/zip.js';
 `);
 const store = o => ({ get: (k, d) => o[k] ?? d, entries: function* (p = '') { for (const k in o) if (k.startsWith(p)) yield [k, o[k]]; }, records: () => [] });

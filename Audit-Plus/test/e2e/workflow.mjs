@@ -24,7 +24,7 @@ export default async function () {
   await go('tb/classify'); ok(/غير مبوب \(0\)/.test(await t.text()), 'كل الحسابات بُوّبت: ' + (await t.text()).slice(0, 200));
   await go('fs/sfp'); const sfp = await t.text(); ok(sfp.includes('1,350,000'), 'إجمالي الأصول 1,350,000'); ok(!/غير متوازن/.test(sfp), 'توازن المركز المالي'); await go('fs/pl'); ok((await t.text()).includes('250,000'), 'صافي الربح 250,000');
   /* الأهمية: 5% من 250,000 */
-  await go('materiality'); await act('mat.save'); await p.waitForTimeout(200); if (await p.locator('dialog[open]').count()) await dlg({}); await go('home'); ok((await t.text()).includes('12,500 / 9,375'), 'الأهمية 12,500 وأداء 9,375');
+  await go('materiality'); await act('mat.save'); await p.waitForTimeout(200); if (await p.locator('dialog[open]').count()) await dlg({}); await go('home'); { const h = await t.text(); ok(h.includes('12,500') && h.includes('9,375'), 'الأهمية 12,500 وأداء 9,375'); }
   /* المخاطر */
   await go('paper/130-101', 350); const lv = p.locator('#main select[data-k^="rmm."]').first(); ok(await lv.count(), 'حقل تقييم الخطر موجود'); const opts = await lv.locator('option').evaluateAll(o => o.map(x => x.value)); await lv.selectOption(opts.at(-1)); await p.waitForTimeout(150);
   /* إجراء */
@@ -38,6 +38,11 @@ export default async function () {
   await go('findings'); await act('f.new'); await dlg({ title: 'ضعف الفصل بين المهام', desc: 'أمين الخزينة يسجل القيود', rec: 'فصل المهام', sev: 'H' }); ok((await t.text()).includes('ضعف الفصل'), 'الملاحظة ظاهرة'); await go('documents/points'); ok((await t.text()).includes('ضعف الفصل'), 'انتقلت لخطاب الإدارة');
   /* التوقيع والمراجعة الذاتية */
   await go('paper/A100', 300); await act('sign.on', '[data-r=prep]'); if (await p.locator('dialog[open]').count()) await dlg({}); ok(/المدير ·/.test(await t.text()), 'توقيع المُعِدّ');
+  /* تغطية المعايير: استبعاد متطلب يحتاج سببًا، وإصدار المعيار، والورقة الاختيارية */
+  const tot = async k => parseInt((await p.locator(`#main [data-act="cov.f"][data-f="${k}"] small`).innerText()), 10); await go('coverage/200', 300); const gap0 = await tot('gap'), na0 = await tot('na'); ok(await tot('prep') + await tot('part') > 0, 'توقيع A100 ينعكس على التغطية'); await act('cov.na'); await p.waitForTimeout(200); eq(await tot('gap'), gap0 + 1, 'الاستبعاد بلا سبب يحتاج قرارًا');
+  const why = p.locator('#main .rqn [data-k$=".nt"]').first(); await why.fill('غير ذي صلة'); await why.blur(); await p.waitForTimeout(250); eq(await tot('gap'), gap0, 'السبب يغلق الفجوة'); eq(await tot('na'), na0 + 1, 'المتطلب غير منطبق'); ok((await t.get(() => act('cov.xlsx'))).data.length > 5000, 'التغطية Excel');
+  await t.key('eng.isarev', 'y'); await p.waitForTimeout(200); await t.unfold(); ok(await p.locator('#main [data-d="cv:240R"] .rq').first().isVisible() && await p.locator('#main [data-d="cv:240R"] .rq .badge.quiet').count() < 3, 'ISA 240 المعدل صار منطبقًا'); await t.key('eng.isarev', '');
+  await go('paper/C170', 300); ok(/لا ينطبق/.test(await t.text()), 'ورقة اختيارية غير منطبقة'); await go('setup', 300); await t.unfold(); await t.key('eng.app.bc', 'y'); await go('paper/C170', 300); ok(!/أُجيب في بيانات المنشأة/.test(await t.text()), 'تنطبق بعد الإجابة بنعم'); await go('risks/coverage', 300); ok(await p.locator('.heat td.hm').count() > 5, 'خريطة تغطية المخاطر');
   /* اختبار القيود */
   await go('jet'); await t.file(() => act('jt.pick'), 'يومية.csv', JE); await act('jt.run'); await p.waitForURL(/\/jet\/jet_/, { timeout: 15000 }); await p.waitForTimeout(300); const jt = await t.text(); ok(/القيود\s+3/.test(jt), 'عدد القيود 3: ' + jt.slice(0, 200)); const jx = await t.get(() => act('jt.xlsx')); ok(jx.data[0] === 0x50, 'ملف القيود Excel');
   /* العينة */

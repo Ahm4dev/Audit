@@ -1,0 +1,2472 @@
+{
+ "standards": [
+  {
+   "id": "200",
+   "ar": "الأهداف العامة للمراجع المستقل",
+   "en": "Overall objectives of the independent auditor",
+   "from": 14,
+   "to": 24,
+   "req": [
+    {
+     "p": "14",
+     "papers": [
+      "A200",
+      "A235"
+     ],
+     "ar": "الالتزام بالمتطلبات الأخلاقية بما فيها الاستقلال.",
+     "en": "Comply with ethical requirements, including independence."
+    },
+    {
+     "p": "15-16",
+     "papers": [
+      "A300",
+      "D350"
+     ],
+     "ar": "ممارسة الشك المهني والحكم المهني في التخطيط والتنفيذ.",
+     "en": "Exercise professional scepticism and judgement in planning and performance."
+    },
+    {
+     "p": "17",
+     "papers": [
+      "D310"
+     ],
+     "ar": "الحصول على أدلة كافية ومناسبة لخفض خطر المراجعة إلى مستوى منخفض مقبول.",
+     "en": "Obtain sufficient appropriate evidence to reduce audit risk to an acceptably low level."
+    },
+    {
+     "p": "18-23",
+     "papers": [
+      "A300",
+      "D615"
+     ],
+     "ar": "تطبيق كل المعايير ذات الصلة وتوثيق أي خروج استثنائي عن متطلب.",
+     "en": "Apply all relevant standards and document any exceptional departure from a requirement."
+    },
+    {
+     "p": "24",
+     "papers": [
+      "D310",
+      "D620"
+     ],
+     "ar": "تقييم أثر عدم تحقيق هدف معيار على الرأي أو الانسحاب.",
+     "en": "Evaluate the effect of an unachieved objective on the opinion or on withdrawal."
+    }
+   ]
+  },
+  {
+   "id": "210",
+   "ar": "الاتفاق على شروط الارتباط",
+   "en": "Agreeing the terms of audit engagements",
+   "from": 6,
+   "to": 21,
+   "req": [
+    {
+     "p": "6-8",
+     "papers": [
+      "A205"
+     ],
+     "ar": "التحقق من شروط القبول المسبقة: إطار مقبول وإقرار الإدارة بمسؤولياتها وعدم قيد النطاق.",
+     "en": "Establish preconditions: acceptable framework, management's acknowledgement and no scope limitation."
+    },
+    {
+     "p": "9-12",
+     "papers": [
+      "A205"
+     ],
+     "ar": "الاتفاق على الشروط وتسجيلها في خطاب ارتباط.",
+     "en": "Agree the terms and record them in an engagement letter."
+    },
+    {
+     "p": "13",
+     "papers": [
+      "A200",
+      "A205"
+     ],
+     "ar": "تقييم الحاجة إلى تعديل الشروط في الارتباط المتكرر وتذكير المنشأة بها.",
+     "en": "Assess whether terms need revising on a recurring audit and remind the entity of them."
+    },
+    {
+     "p": "14-17",
+     "papers": [
+      "A205",
+      "D630"
+     ],
+     "ar": "عدم قبول تغيير الشروط دون مبرر معقول وتقييم الانسحاب عند الخلاف.",
+     "en": "Do not accept a change in terms without reasonable justification; consider withdrawal on disagreement."
+    },
+    {
+     "p": "18-21",
+     "papers": [
+      "A205",
+      "D430"
+     ],
+     "ar": "معالجة تعارض القانون مع الإطار أو مع صيغة التقرير المقررة.",
+     "en": "Deal with conflicts between law and the framework or the prescribed report wording."
+    }
+   ]
+  },
+  {
+   "id": "220",
+   "ar": "إدارة الجودة لمراجعة القوائم المالية",
+   "en": "Quality management for an audit",
+   "from": 13,
+   "to": 41,
+   "req": [
+    {
+     "p": "13-15",
+     "papers": [
+      "A345",
+      "D640"
+     ],
+     "ar": "تولي الشريك المسؤولية الكلية عن الجودة وثقافة الارتباط ومتابعة ما أسنده لغيره.",
+     "en": "Partner takes overall responsibility for quality and culture and follows up assigned tasks."
+    },
+    {
+     "p": "16-21",
+     "papers": [
+      "A200",
+      "A235"
+     ],
+     "ar": "فهم المتطلبات الأخلاقية ومعالجة التهديدات والمخالفات واستنتاج الاستقلال قبل التقرير.",
+     "en": "Understand ethical requirements, address threats and breaches, and conclude on independence before the report."
+    },
+    {
+     "p": "22-24",
+     "papers": [
+      "A100",
+      "A200"
+     ],
+     "ar": "التأكد من سلامة إجراءات القبول والاستمرار واستخدام معلوماتها.",
+     "en": "Determine that acceptance and continuance procedures were followed and use the information obtained."
+    },
+    {
+     "p": "25-28",
+     "papers": [
+      "A335",
+      "A345"
+     ],
+     "ar": "التأكد من كفاية وملاءمة الموارد البشرية والتقنية ومعالجة النقص.",
+     "en": "Determine that human and technological resources are sufficient and appropriate and act on shortfalls."
+    },
+    {
+     "p": "29-34",
+     "papers": [
+      "A345",
+      "D350",
+      "D640"
+     ],
+     "ar": "التوجيه والإشراف ومراجعة الأمور والأحكام الهامة والقوائم والاتصالات الرسمية.",
+     "en": "Direct, supervise and review significant matters, judgements, statements and formal communications."
+    },
+    {
+     "p": "35",
+     "papers": [
+      "C155"
+     ],
+     "ar": "إجراء الاستشارات في الأمور الصعبة وتنفيذ استنتاجاتها.",
+     "en": "Consult on difficult matters and implement the conclusions."
+    },
+    {
+     "p": "36",
+     "papers": [
+      "D305"
+     ],
+     "cond": "eqr",
+     "ar": "التعاون مع مراجع جودة الارتباط وعدم تأريخ التقرير قبل اكتمال المراجعة.",
+     "en": "Cooperate with the engagement quality reviewer and do not date the report before completion."
+    },
+    {
+     "p": "37-38",
+     "papers": [
+      "D320"
+     ],
+     "ar": "حل اختلافات الرأي وفق سياسة المكتب قبل التقرير.",
+     "en": "Resolve differences of opinion under firm policy before the report."
+    },
+    {
+     "p": "39",
+     "papers": [
+      "D640"
+     ],
+     "ar": "الاستفادة من نتائج المتابعة والمعالجة وإبلاغ المكتب بما يخصه.",
+     "en": "Consider monitoring and remediation results and inform the firm of relevant matters."
+    },
+    {
+     "p": "40",
+     "papers": [
+      "D640"
+     ],
+     "ar": "التأكد قبل التقرير من كفاية مشاركة الشريك.",
+     "en": "Determine before the report that partner involvement was sufficient."
+    },
+    {
+     "p": "41",
+     "papers": [
+      "D615",
+      "D640"
+     ],
+     "ar": "توثيق أمور الجودة والاستقلال والاستشارات.",
+     "en": "Document quality, independence and consultation matters."
+    }
+   ]
+  },
+  {
+   "id": "230",
+   "ar": "توثيق أعمال المراجعة",
+   "en": "Audit documentation",
+   "from": 7,
+   "to": 16,
+   "req": [
+    {
+     "p": "7",
+     "papers": [
+      "D615"
+     ],
+     "ar": "إعداد التوثيق في الوقت المناسب.",
+     "en": "Prepare documentation on a timely basis."
+    },
+    {
+     "p": "8-11",
+     "papers": [
+      "D600",
+      "D615"
+     ],
+     "ar": "توثيق كافٍ لمراجع خبير يبين المنفذ والمراجع والتواريخ والأمور الهامة والتعارض.",
+     "en": "Documentation sufficient for an experienced auditor, showing who, when, significant matters and inconsistencies."
+    },
+    {
+     "p": "12",
+     "papers": [
+      "D615"
+     ],
+     "ar": "توثيق أي خروج استثنائي عن متطلب والإجراء البديل.",
+     "en": "Document any exceptional departure and the alternative procedure."
+    },
+    {
+     "p": "13",
+     "papers": [
+      "D635"
+     ],
+     "ar": "توثيق الإجراءات الجديدة بعد تاريخ التقرير.",
+     "en": "Document new procedures after the report date."
+    },
+    {
+     "p": "14-16",
+     "papers": [
+      "D615",
+      "D635"
+     ],
+     "ar": "تجميع الملف في الموعد وعدم الحذف وتوثيق أي إضافة لاحقة.",
+     "en": "Assemble the file on time, delete nothing and document any later addition."
+    }
+   ]
+  },
+  {
+   "id": "240",
+   "ar": "مسؤوليات المراجع المتعلقة بالغش",
+   "en": "Responsibilities relating to fraud",
+   "from": 13,
+   "to": 48,
+   "cond": "old",
+   "req": [
+    {
+     "p": "13-15",
+     "papers": [
+      "A410",
+      "B405"
+     ],
+     "ar": "الشك المهني وفحص المستندات المشكوك فيها والإجابات المتعارضة.",
+     "en": "Maintain scepticism; investigate doubtful documents and inconsistent answers."
+    },
+    {
+     "p": "16",
+     "papers": [
+      "A400",
+      "A410"
+     ],
+     "ar": "مناقشة الفريق لقابلية القوائم للتحريف بسبب الغش.",
+     "en": "Team discussion of susceptibility to fraud."
+    },
+    {
+     "p": "17-22",
+     "papers": [
+      "B405",
+      "A410"
+     ],
+     "ar": "الاستفسار من الإدارة والمراجعة الداخلية والمكلفين بالحوكمة عن الغش وإشرافهم عليه.",
+     "en": "Inquire of management, internal audit and those charged with governance about fraud and oversight."
+    },
+    {
+     "p": "23-25",
+     "papers": [
+      "B100",
+      "B405"
+     ],
+     "ar": "تقييم العلاقات غير المتوقعة والمعلومات الأخرى وعوامل خطر الغش.",
+     "en": "Evaluate unexpected relationships, other information and fraud risk factors."
+    },
+    {
+     "p": "26-28",
+     "papers": [
+      "B400",
+      "B405"
+     ],
+     "ar": "تحديد مخاطر الغش كمخاطر مهمة مع افتراض الغش في الإيراد.",
+     "en": "Identify fraud risks as significant risks, presuming fraud in revenue recognition."
+    },
+    {
+     "p": "29-31",
+     "papers": [
+      "C100",
+      "C110"
+     ],
+     "ar": "استجابات عامة ومحددة تشمل تكليف الفريق وعنصر المفاجأة.",
+     "en": "Overall and specific responses, including staffing and unpredictability."
+    },
+    {
+     "p": "32-34",
+     "papers": [
+      "C145",
+      "A330",
+      "C136"
+     ],
+     "ar": "اختبار القيود ومراجعة تحيز التقديرات وتقييم المعاملات غير المعتادة.",
+     "en": "Test journals, review estimates for bias and evaluate unusual transactions."
+    },
+    {
+     "p": "35-38",
+     "papers": [
+      "D100",
+      "D625",
+      "C124"
+     ],
+     "ar": "تقييم التحليلات الختامية والتحريفات كمؤشر على الغش وأثرها.",
+     "en": "Evaluate final analytics and misstatements as indicators of fraud and their effect."
+    },
+    {
+     "p": "39",
+     "papers": [
+      "C124",
+      "D630"
+     ],
+     "ar": "تقييم القدرة على الاستمرار في الارتباط عند الغش.",
+     "en": "Evaluate the ability to continue the engagement when fraud arises."
+    },
+    {
+     "p": "40",
+     "papers": [
+      "D545"
+     ],
+     "ar": "إقرارات مكتوبة عن الغش.",
+     "en": "Written representations about fraud."
+    },
+    {
+     "p": "41-44",
+     "papers": [
+      "C124",
+      "D505"
+     ],
+     "ar": "إبلاغ الإدارة والمكلفين بالحوكمة وتحديد واجب الإبلاغ الخارجي.",
+     "en": "Communicate to management and governance and determine external reporting duties."
+    },
+    {
+     "p": "45-48",
+     "papers": [
+      "A410",
+      "C145",
+      "C124"
+     ],
+     "ar": "توثيق المناقشة والمخاطر والاستجابات والاتصالات ودحض افتراض الإيراد.",
+     "en": "Document discussion, risks, responses, communications and any rebuttal of the revenue presumption."
+    }
+   ]
+  },
+  {
+   "id": "240R",
+   "ar": "مسؤوليات المراجع المتعلقة بالغش (المعدل)",
+   "en": "Responsibilities relating to fraud (Revised)",
+   "from": 19,
+   "to": 68,
+   "cond": "new",
+   "req": [
+    {
+     "p": "19-22",
+     "papers": [
+      "A410",
+      "B405"
+     ],
+     "ar": "الشك المهني والتنبه لعوامل خطر الغش والمستندات غير الأصلية.",
+     "en": "Scepticism and alertness to fraud risk factors and records that may not be authentic."
+    },
+    {
+     "p": "23-24",
+     "papers": [
+      "A345"
+     ],
+     "ar": "كفاءة الفريق والمهارات المتخصصة والإشراف في ضوء مخاطر الغش.",
+     "en": "Team competence, specialised skills and supervision in light of fraud risks."
+    },
+    {
+     "p": "25",
+     "papers": [
+      "C124",
+      "D505"
+     ],
+     "ar": "اتصال مستمر بالإدارة والمكلفين بالحوكمة بشأن أمور الغش.",
+     "en": "Ongoing communication with management and governance on fraud."
+    },
+    {
+     "p": "26-30",
+     "papers": [
+      "A400",
+      "A410",
+      "B260",
+      "B100"
+     ],
+     "ar": "منظور الغش في تقييم المخاطر: المناقشة والمراجعة بأثر رجعي والعلاقات غير المتوقعة.",
+     "en": "Fraud lens in risk assessment: discussion, retrospective review and unexpected relationships."
+    },
+    {
+     "p": "31-38",
+     "papers": [
+      "B405",
+      "B300",
+      "B315",
+      "B340"
+     ],
+     "ar": "فهم عوامل خطر الغش وكل مكونات الرقابة من منظور الغش وأوجه قصورها.",
+     "en": "Understand fraud risk factors and every control component through a fraud lens, and deficiencies."
+    },
+    {
+     "p": "39-41",
+     "papers": [
+      "B400",
+      "B405"
+     ],
+     "ar": "تحديد مخاطر الغش وتجاوز الإدارة وافتراض الغش في الإيراد.",
+     "en": "Identify fraud risks, management override and the revenue presumption."
+    },
+    {
+     "p": "42-46",
+     "papers": [
+      "C100",
+      "C110"
+     ],
+     "ar": "استجابات تشمل عنصر المفاجأة وإجراءات محددة لمخاطر الغش.",
+     "en": "Responses including unpredictability and specific procedures."
+    },
+    {
+     "p": "47-52",
+     "papers": [
+      "C145",
+      "A330",
+      "C142",
+      "C136"
+     ],
+     "ar": "اختبار القيود وتقييم التحيز والمعاملات خارج السياق المعتاد.",
+     "en": "Test journals, evaluate bias and transactions outside the normal course."
+    },
+    {
+     "p": "53-54",
+     "papers": [
+      "D310",
+      "D625"
+     ],
+     "ar": "التحليلات الختامية والتقييم الكلي للأدلة من منظور الغش.",
+     "en": "Final analytics and overall evaluation of evidence from a fraud perspective."
+    },
+    {
+     "p": "55-59",
+     "papers": [
+      "C124",
+      "D630"
+     ],
+     "ar": "فهم الغش المكتشف أو المشتبه به وأثره على المراجعة والرأي والاستمرار.",
+     "en": "Understand identified or suspected fraud and its effect on the audit, opinion and continuance."
+    },
+    {
+     "p": "60-62",
+     "papers": [
+      "D360"
+     ],
+     "cond": "pub",
+     "ar": "تحديد أمور المراجعة الرئيسية المتعلقة بالغش وعرضها بعنوان واضح.",
+     "en": "Determine fraud-related key audit matters and present them under a clear heading."
+    },
+    {
+     "p": "63",
+     "papers": [
+      "D545"
+     ],
+     "ar": "إقرارات مكتوبة عن الغش.",
+     "en": "Written representations about fraud."
+    },
+    {
+     "p": "64-67",
+     "papers": [
+      "C124",
+      "D505"
+     ],
+     "ar": "إبلاغ الغش للإدارة والمكلفين بالحوكمة والجهات المختصة حيث يلزم.",
+     "en": "Report fraud to management, governance and authorities where required."
+    },
+    {
+     "p": "68",
+     "papers": [
+      "A410",
+      "C145",
+      "C124"
+     ],
+     "ar": "توثيق مناقشة الفريق والمخاطر والاستجابات والحالات.",
+     "en": "Document team discussion, risks, responses and cases."
+    }
+   ]
+  },
+  {
+   "id": "250",
+   "ar": "مراعاة القوانين واللوائح",
+   "en": "Laws and regulations",
+   "from": 13,
+   "to": 30,
+   "req": [
+    {
+     "p": "13",
+     "papers": [
+      "A600",
+      "B205"
+     ],
+     "ar": "فهم الإطار القانوني وكيفية التزام المنشأة به.",
+     "en": "Understand the legal framework and how the entity complies."
+    },
+    {
+     "p": "14",
+     "papers": [
+      "A600",
+      "A610",
+      "D425"
+     ],
+     "ar": "أدلة على الالتزام بالقوانين ذات الأثر المباشر على المبالغ.",
+     "en": "Evidence of compliance with laws having a direct effect on amounts."
+    },
+    {
+     "p": "15-16",
+     "papers": [
+      "C126",
+      "C130",
+      "B237"
+     ],
+     "ar": "استفسارات وفحص مراسلات للكشف عن عدم الالتزام والبقاء متنبهًا.",
+     "en": "Inquiries and inspection of correspondence to identify non-compliance; remain alert."
+    },
+    {
+     "p": "17-18",
+     "papers": [
+      "D545"
+     ],
+     "ar": "إقرارات مكتوبة عن حالات عدم الالتزام المعروفة.",
+     "en": "Written representations about known non-compliance."
+    },
+    {
+     "p": "19-22",
+     "papers": [
+      "C126"
+     ],
+     "ar": "فهم الحالة ومناقشتها وتقييم أثرها على المخاطر والإقرارات.",
+     "en": "Understand the matter, discuss it and evaluate the effect on risks and representations."
+    },
+    {
+     "p": "23-25",
+     "papers": [
+      "C126",
+      "D505"
+     ],
+     "ar": "إبلاغ المكلفين بالحوكمة وتصعيد ما يخص الإدارة العليا.",
+     "en": "Communicate to governance and escalate matters involving senior management."
+    },
+    {
+     "p": "26-29",
+     "papers": [
+      "C126",
+      "D620"
+     ],
+     "ar": "أثر عدم الالتزام على الرأي وتحديد واجب الإبلاغ الخارجي.",
+     "en": "Effect on the opinion and external reporting duty."
+    },
+    {
+     "p": "30",
+     "papers": [
+      "C126"
+     ],
+     "ar": "توثيق الحالات والمناقشات والاستنتاجات.",
+     "en": "Document instances, discussions and conclusions."
+    }
+   ]
+  },
+  {
+   "id": "260",
+   "ar": "الاتصال بالمكلفين بالحوكمة",
+   "en": "Communication with those charged with governance",
+   "from": 11,
+   "to": 24,
+   "req": [
+    {
+     "p": "11-13",
+     "papers": [
+      "D500",
+      "D510"
+     ],
+     "ar": "تحديد الأشخاص المناسبين في هيكل الحوكمة.",
+     "en": "Determine the appropriate persons in the governance structure."
+    },
+    {
+     "p": "14-15",
+     "papers": [
+      "A340",
+      "D500"
+     ],
+     "ar": "إبلاغ مسؤوليات المراجع ونطاق وتوقيت المراجعة والمخاطر المهمة.",
+     "en": "Communicate responsibilities, planned scope and timing and significant risks."
+    },
+    {
+     "p": "16",
+     "papers": [
+      "D505",
+      "D520",
+      "D525"
+     ],
+     "ar": "إبلاغ النتائج الهامة والجوانب النوعية والصعوبات.",
+     "en": "Communicate significant findings, qualitative aspects and difficulties."
+    },
+    {
+     "p": "17-18",
+     "papers": [
+      "A235",
+      "D505"
+     ],
+     "ar": "إبلاغ متطلبات الاستقلال والعلاقات والضمانات.",
+     "en": "Communicate independence requirements, relationships and safeguards."
+    },
+    {
+     "p": "19-22",
+     "papers": [
+      "D510",
+      "D500"
+     ],
+     "ar": "شكل الاتصال وتوقيته والكتابة حيث يلزم.",
+     "en": "Form and timing of communication, in writing where required."
+    },
+    {
+     "p": "23",
+     "papers": [
+      "D535"
+     ],
+     "ar": "تقييم كفاية الاتصال المتبادل.",
+     "en": "Evaluate the adequacy of two-way communication."
+    },
+    {
+     "p": "24",
+     "papers": [
+      "D535",
+      "D500"
+     ],
+     "ar": "توثيق الاتصالات الشفهية والمكتوبة.",
+     "en": "Document oral and written communications."
+    }
+   ]
+  },
+  {
+   "id": "265",
+   "ar": "إبلاغ أوجه القصور في الرقابة الداخلية",
+   "en": "Communicating deficiencies in internal control",
+   "from": 7,
+   "to": 11,
+   "req": [
+    {
+     "p": "7-8",
+     "papers": [
+      "D530"
+     ],
+     "ar": "تحديد أوجه القصور وما إذا كانت مهمة.",
+     "en": "Identify deficiencies and determine whether they are significant."
+    },
+    {
+     "p": "9",
+     "papers": [
+      "D530"
+     ],
+     "ar": "إبلاغ أوجه القصور المهمة كتابةً للمكلفين بالحوكمة.",
+     "en": "Communicate significant deficiencies in writing to governance."
+    },
+    {
+     "p": "10",
+     "papers": [
+      "D515"
+     ],
+     "ar": "إبلاغ الإدارة بأوجه القصور الأخرى.",
+     "en": "Communicate other deficiencies to management."
+    },
+    {
+     "p": "11",
+     "papers": [
+      "D530"
+     ],
+     "ar": "تضمين الوصف والأثر وسياق المراجعة في الخطاب.",
+     "en": "Include description, effect and context in the letter."
+    }
+   ]
+  },
+  {
+   "id": "300",
+   "ar": "تخطيط المراجعة",
+   "en": "Planning an audit",
+   "from": 5,
+   "to": 13,
+   "req": [
+    {
+     "p": "5",
+     "papers": [
+      "A400"
+     ],
+     "ar": "إشراك الشريك والأعضاء الرئيسيين في التخطيط.",
+     "en": "Involve the partner and key members in planning."
+    },
+    {
+     "p": "6",
+     "papers": [
+      "A200",
+      "A100"
+     ],
+     "ar": "أنشطة تمهيدية: الاستمرار والأخلاقيات والشروط.",
+     "en": "Preliminary activities: continuance, ethics and terms."
+    },
+    {
+     "p": "7-8",
+     "papers": [
+      "A300"
+     ],
+     "ar": "وضع استراتيجية عامة للنطاق والتوقيت والموارد.",
+     "en": "Establish an overall strategy for scope, timing and resources."
+    },
+    {
+     "p": "9-11",
+     "papers": [
+      "A300",
+      "A345"
+     ],
+     "ar": "خطة تفصيلية وتحديثها وتخطيط الإشراف.",
+     "en": "Develop and update a detailed plan and plan supervision."
+    },
+    {
+     "p": "12",
+     "papers": [
+      "A300"
+     ],
+     "ar": "توثيق الاستراتيجية والخطة وتغييراتهما.",
+     "en": "Document the strategy, plan and changes."
+    },
+    {
+     "p": "13",
+     "papers": [
+      "A215",
+      "A220"
+     ],
+     "cond": "first",
+     "ar": "أنشطة إضافية في الارتباط الأول.",
+     "en": "Additional activities in an initial audit."
+    }
+   ]
+  },
+  {
+   "id": "315",
+   "ar": "تحديد وتقييم مخاطر التحريف الجوهري",
+   "en": "Identifying and assessing risks of material misstatement",
+   "from": 13,
+   "to": 38,
+   "req": [
+    {
+     "p": "13-16",
+     "papers": [
+      "A405",
+      "B100"
+     ],
+     "ar": "إجراءات تقييم المخاطر: الاستفسار والتحليل والملاحظة ومعلومات القبول والسنوات السابقة.",
+     "en": "Risk assessment procedures: inquiry, analysis, observation, acceptance and prior-year information."
+    },
+    {
+     "p": "17-18",
+     "papers": [
+      "A400"
+     ],
+     "ar": "مناقشة الفريق لتطبيق الإطار وقابلية القوائم للتحريف.",
+     "en": "Team discussion on the framework and susceptibility to misstatement."
+    },
+    {
+     "p": "19-20",
+     "papers": [
+      "B200",
+      "B205",
+      "B210",
+      "B215",
+      "B220",
+      "B225",
+      "B230",
+      "B235"
+     ],
+     "ar": "فهم المنشأة وبيئتها والإطار والسياسات وعوامل الخطر الملازم.",
+     "en": "Understand the entity, environment, framework, policies and inherent risk factors."
+    },
+    {
+     "p": "21-24",
+     "papers": [
+      "B300",
+      "B340"
+     ],
+     "ar": "فهم بيئة الرقابة وتقييم المنشأة للمخاطر ومتابعة الرقابة.",
+     "en": "Understand the control environment, risk assessment process and monitoring."
+    },
+    {
+     "p": "25",
+     "papers": [
+      "B330",
+      "B335"
+     ],
+     "ar": "فهم نظام المعلومات والاتصال وتدفق المعاملات.",
+     "en": "Understand the information system, communication and transaction flows."
+    },
+    {
+     "p": "26",
+     "papers": [
+      "B305",
+      "B310",
+      "B320",
+      "B325"
+     ],
+     "ar": "فهم أنشطة الرقابة وضوابط تقنية المعلومات وتقييم تصميمها وتنفيذها.",
+     "en": "Understand control activities and IT controls; evaluate design and implementation."
+    },
+    {
+     "p": "27",
+     "papers": [
+      "B315",
+      "D530"
+     ],
+     "ar": "تحديد أوجه القصور من فهم مكونات الرقابة.",
+     "en": "Identify deficiencies from understanding the control components."
+    },
+    {
+     "p": "28-30",
+     "papers": [
+      "B400",
+      "A415"
+     ],
+     "ar": "تحديد المخاطر على مستوى القوائم والتأكيدات والحسابات الهامة.",
+     "en": "Identify risks at statement and assertion level and significant accounts."
+    },
+    {
+     "p": "31-34",
+     "papers": [
+      "B400",
+      "A415",
+      "B460"
+     ],
+     "ar": "تقييم الخطر الملازم والمخاطر المهمة وخطر الرقابة وما لا تكفي له الإجراءات الجوهرية وحدها.",
+     "en": "Assess inherent risk, significant risks, control risk and where substantive procedures alone are not enough."
+    },
+    {
+     "p": "35-37",
+     "papers": [
+      "B460"
+     ],
+     "ar": "التقييم الشامل للأدلة وإعادة النظر في البنود الجوهرية وتعديل التقييم.",
+     "en": "Stand back on evidence, reconsider material items and revise assessments."
+    },
+    {
+     "p": "38",
+     "papers": [
+      "A400",
+      "B450",
+      "B500"
+     ],
+     "ar": "توثيق المناقشة والفهم والمخاطر وأسبابها.",
+     "en": "Document discussion, understanding, risks and rationale."
+    }
+   ]
+  },
+  {
+   "id": "320",
+   "ar": "الأهمية النسبية",
+   "en": "Materiality",
+   "from": 10,
+   "to": 14,
+   "req": [
+    {
+     "p": "10-11",
+     "papers": [
+      "A500"
+     ],
+     "ar": "تحديد الأهمية النسبية وأهمية الأداء ومستويات البنود الخاصة.",
+     "en": "Determine materiality, performance materiality and specific levels."
+    },
+    {
+     "p": "12-13",
+     "papers": [
+      "A500",
+      "D200"
+     ],
+     "ar": "تعديل الأهمية مع تقدم العمل وأثر ذلك على الإجراءات.",
+     "en": "Revise materiality as work progresses and its effect on procedures."
+    },
+    {
+     "p": "14",
+     "papers": [
+      "A500"
+     ],
+     "ar": "توثيق المبالغ والعوامل والتعديلات.",
+     "en": "Document amounts, factors and revisions."
+    }
+   ]
+  },
+  {
+   "id": "330",
+   "ar": "استجابات المراجع للمخاطر المقيّمة",
+   "en": "Responses to assessed risks",
+   "from": 5,
+   "to": 30,
+   "req": [
+    {
+     "p": "5",
+     "papers": [
+      "C110"
+     ],
+     "ar": "استجابات عامة للمخاطر على مستوى القوائم.",
+     "en": "Overall responses to statement-level risks."
+    },
+    {
+     "p": "6-7",
+     "papers": [
+      "C100",
+      "@areas"
+     ],
+     "ar": "إجراءات إضافية مرتبطة بالمخاطر على مستوى التأكيد.",
+     "en": "Further procedures linked to assertion-level risks."
+    },
+    {
+     "p": "8-11",
+     "papers": [
+      "C050",
+      "C055",
+      "C060",
+      "C065",
+      "C070",
+      "C075",
+      "C080",
+      "C085",
+      "C090"
+     ],
+     "ar": "اختبار فاعلية الضوابط عند الاعتماد عليها.",
+     "en": "Test operating effectiveness of controls relied on."
+    },
+    {
+     "p": "12-15",
+     "papers": [
+      "C112"
+     ],
+     "ar": "استخدام أدلة مرحلية أو من سنوات سابقة وضوابط المخاطر المهمة.",
+     "en": "Use of interim or prior-audit evidence and controls over significant risks."
+    },
+    {
+     "p": "16-17",
+     "papers": [
+      "C090",
+      "D530"
+     ],
+     "ar": "تقييم الانحرافات في الضوابط وأثرها على الاعتماد.",
+     "en": "Evaluate control deviations and their effect on reliance."
+    },
+    {
+     "p": "18-19",
+     "papers": [
+      "@areas",
+      "C120"
+     ],
+     "ar": "إجراءات جوهرية لكل بند جوهري والنظر في المصادقات.",
+     "en": "Substantive procedures for every material item and consideration of confirmations."
+    },
+    {
+     "p": "20",
+     "papers": [
+      "C160"
+     ],
+     "ar": "مطابقة القوائم مع السجلات وفحص قيود الإعداد الهامة.",
+     "en": "Agree statements to records and examine material closing entries."
+    },
+    {
+     "p": "21",
+     "papers": [
+      "C100",
+      "@areas"
+     ],
+     "ar": "إجراءات جوهرية موجهة لكل خطر مهم.",
+     "en": "Substantive procedures specific to each significant risk."
+    },
+    {
+     "p": "22-23",
+     "papers": [
+      "C112"
+     ],
+     "ar": "تمديد العمل المرحلي إلى نهاية الفترة.",
+     "en": "Extend interim work to period end."
+    },
+    {
+     "p": "24",
+     "papers": [
+      "C160"
+     ],
+     "ar": "تقييم العرض العام والإفصاح.",
+     "en": "Evaluate overall presentation and disclosure."
+    },
+    {
+     "p": "25-27",
+     "papers": [
+      "D310"
+     ],
+     "ar": "التقييم الختامي للمخاطر وكفاية الأدلة وأثر النقص على الرأي.",
+     "en": "Final evaluation of risks and sufficiency of evidence, and the effect of gaps on the opinion."
+    },
+    {
+     "p": "28-30",
+     "papers": [
+      "C100",
+      "D600"
+     ],
+     "ar": "توثيق الاستجابات وربطها بالمخاطر ونتائجها.",
+     "en": "Document responses, their link to risks and results."
+    }
+   ]
+  },
+  {
+   "id": "402",
+   "ar": "المنشآت التي تستخدم منظمة خدمية",
+   "en": "Entities using a service organisation",
+   "from": 9,
+   "to": 22,
+   "cond": "svc",
+   "req": [
+    {
+     "p": "9-12",
+     "papers": [
+      "A315",
+      "A315-1",
+      "A315-2"
+     ],
+     "ar": "فهم خدمات المنظمة وضوابطها وأثرها على الرقابة.",
+     "en": "Understand the services, controls and effect on internal control."
+    },
+    {
+     "p": "13-14",
+     "papers": [
+      "A315-2",
+      "A315-3"
+     ],
+     "ar": "تقييم تقرير النوع الأول أو الثاني والضوابط المكمّلة.",
+     "en": "Evaluate the type 1 or type 2 report and complementary controls."
+    },
+    {
+     "p": "15-17",
+     "papers": [
+      "A315-3",
+      "A315-4"
+     ],
+     "ar": "الحصول على أدلة وتقييم تقرير فاعلية الضوابط.",
+     "en": "Obtain evidence and evaluate the report on operating effectiveness."
+    },
+    {
+     "p": "18-19",
+     "papers": [
+      "A315-4"
+     ],
+     "ar": "المنظمات الفرعية المستبعدة والاستفسار عن الغش وعدم الالتزام.",
+     "en": "Carved-out subservice organisations and inquiry on fraud and non-compliance."
+    },
+    {
+     "p": "20-22",
+     "papers": [
+      "A315-4",
+      "D620"
+     ],
+     "ar": "أثر عدم كفاية الأدلة على الرأي والإشارة إلى مراجع المنظمة.",
+     "en": "Effect of insufficient evidence on the opinion and reference to the service auditor."
+    }
+   ]
+  },
+  {
+   "id": "450",
+   "ar": "تقييم التحريفات المكتشفة",
+   "en": "Evaluation of misstatements",
+   "from": 5,
+   "to": 15,
+   "req": [
+    {
+     "p": "5",
+     "papers": [
+      "D200"
+     ],
+     "ar": "تجميع التحريفات عدا التافه منها.",
+     "en": "Accumulate misstatements other than clearly trivial."
+    },
+    {
+     "p": "6-7",
+     "papers": [
+      "D100"
+     ],
+     "ar": "تقييم الحاجة لتعديل الخطة وفحص ما صححته الإدارة.",
+     "en": "Consider revising the plan and examine corrections made by management."
+    },
+    {
+     "p": "8-9",
+     "papers": [
+      "D100"
+     ],
+     "ar": "إبلاغ الإدارة وطلب التصحيح وفهم أسباب الرفض.",
+     "en": "Communicate to management, request correction and understand refusals."
+    },
+    {
+     "p": "10-11",
+     "papers": [
+      "D200",
+      "D100"
+     ],
+     "ar": "إعادة تقييم الأهمية وتحديد جوهرية غير المصحح كمًا ونوعًا.",
+     "en": "Reassess materiality and evaluate uncorrected misstatements in size and nature."
+    },
+    {
+     "p": "12-13",
+     "papers": [
+      "D505"
+     ],
+     "ar": "إبلاغ المكلفين بالحوكمة بغير المصحح وأثره.",
+     "en": "Communicate uncorrected misstatements and their effect to governance."
+    },
+    {
+     "p": "14",
+     "papers": [
+      "D545"
+     ],
+     "ar": "إقرار مكتوب بعدم جوهرية غير المصحح.",
+     "en": "Written representation on immateriality of uncorrected misstatements."
+    },
+    {
+     "p": "15",
+     "papers": [
+      "D200"
+     ],
+     "ar": "توثيق حد الضآلة والتحريفات والاستنتاج.",
+     "en": "Document the trivial threshold, misstatements and conclusion."
+    }
+   ]
+  },
+  {
+   "id": "500",
+   "ar": "أدلة المراجعة",
+   "en": "Audit evidence",
+   "from": 6,
+   "to": 11,
+   "req": [
+    {
+     "p": "6-7",
+     "papers": [
+      "C118"
+     ],
+     "ar": "إجراءات مناسبة وتقييم ملاءمة وموثوقية المعلومات.",
+     "en": "Appropriate procedures and evaluation of relevance and reliability."
+    },
+    {
+     "p": "8",
+     "papers": [
+      "C122"
+     ],
+     "ar": "تقييم عمل خبير الإدارة.",
+     "en": "Evaluate the work of management's expert."
+    },
+    {
+     "p": "9",
+     "papers": [
+      "C118"
+     ],
+     "ar": "اختبار اكتمال ودقة المعلومات المنتجة من المنشأة.",
+     "en": "Test completeness and accuracy of entity-produced information."
+    },
+    {
+     "p": "10",
+     "papers": [
+      "@areas"
+     ],
+     "ar": "اختيار بنود الاختبار بطريقة فعالة.",
+     "en": "Select items for testing effectively."
+    },
+    {
+     "p": "11",
+     "papers": [
+      "C118"
+     ],
+     "ar": "حل تعارض الأدلة والشك في موثوقيتها.",
+     "en": "Resolve inconsistent or doubtful evidence."
+    }
+   ]
+  },
+  {
+   "id": "501",
+   "ar": "اعتبارات خاصة لبنود مختارة",
+   "en": "Specific considerations for selected items",
+   "from": 4,
+   "to": 13,
+   "req": [
+    {
+     "p": "4-8",
+     "papers": [
+      "110-101",
+      "110-110"
+     ],
+     "cond": "inv",
+     "ar": "حضور جرد المخزون واختبار السجلات والمخزون لدى الغير.",
+     "en": "Attend the inventory count, test records and inventory held by others."
+    },
+    {
+     "p": "9-12",
+     "papers": [
+      "C130"
+     ],
+     "ar": "إجراءات القضايا والمطالبات والاتصال بالمستشار القانوني.",
+     "en": "Litigation and claims procedures and communication with legal counsel."
+    },
+    {
+     "p": "13",
+     "papers": [
+      "C134"
+     ],
+     "cond": "pub",
+     "ar": "أدلة على عرض المعلومات القطاعية.",
+     "en": "Evidence on segment information."
+    }
+   ]
+  },
+  {
+   "id": "505",
+   "ar": "المصادقات الخارجية",
+   "en": "External confirmations",
+   "from": 7,
+   "to": 16,
+   "req": [
+    {
+     "p": "7",
+     "papers": [
+      "C120"
+     ],
+     "ar": "السيطرة على طلبات المصادقة وإرسالها ومتابعتها.",
+     "en": "Maintain control over confirmation requests."
+    },
+    {
+     "p": "8-9",
+     "papers": [
+      "C120"
+     ],
+     "ar": "معالجة رفض الإدارة إرسال المصادقة.",
+     "en": "Deal with management's refusal to allow a confirmation."
+    },
+    {
+     "p": "10-14",
+     "papers": [
+      "C120"
+     ],
+     "ar": "تقييم موثوقية الردود والإجراءات البديلة والاستثناءات.",
+     "en": "Evaluate reliability of responses, alternative procedures and exceptions."
+    },
+    {
+     "p": "15-16",
+     "papers": [
+      "C120"
+     ],
+     "ar": "قيود المصادقات السلبية وتقييم النتائج.",
+     "en": "Limits of negative confirmations and evaluation of results."
+    }
+   ]
+  },
+  {
+   "id": "510",
+   "ar": "الارتباطات الأولى — الأرصدة الافتتاحية",
+   "en": "Initial engagements — opening balances",
+   "from": 5,
+   "to": 13,
+   "cond": "first",
+   "req": [
+    {
+     "p": "5-7",
+     "papers": [
+      "A220",
+      "A215"
+     ],
+     "ar": "قراءة القوائم السابقة واختبار الأرصدة الافتتاحية.",
+     "en": "Read prior statements and test opening balances."
+    },
+    {
+     "p": "8-9",
+     "papers": [
+      "A220",
+      "C132"
+     ],
+     "ar": "اتساق السياسات وتقييم تعديل رأي المراجع السابق.",
+     "en": "Consistency of policies and predecessor's modified opinion."
+    },
+    {
+     "p": "10-13",
+     "papers": [
+      "A220",
+      "D620"
+     ],
+     "ar": "أثر الأرصدة الافتتاحية على الرأي.",
+     "en": "Effect of opening balances on the opinion."
+    }
+   ]
+  },
+  {
+   "id": "520",
+   "ar": "الإجراءات التحليلية",
+   "en": "Analytical procedures",
+   "from": 5,
+   "to": 7,
+   "req": [
+    {
+     "p": "5",
+     "papers": [
+      "@areas"
+     ],
+     "ar": "تحليلات جوهرية بتوقع مستقل وحد مقبول.",
+     "en": "Substantive analytics with an independent expectation and threshold."
+    },
+    {
+     "p": "6",
+     "papers": [
+      "D625"
+     ],
+     "ar": "تحليلات قرب نهاية المراجعة لدعم الاستنتاج العام.",
+     "en": "Analytics near the end to support the overall conclusion."
+    },
+    {
+     "p": "7",
+     "papers": [
+      "@areas",
+      "D625"
+     ],
+     "ar": "التحقيق في الفروق بأدلة مؤيدة.",
+     "en": "Investigate differences with corroborating evidence."
+    }
+   ]
+  },
+  {
+   "id": "530",
+   "ar": "العينات في المراجعة",
+   "en": "Audit sampling",
+   "from": 6,
+   "to": 15,
+   "req": [
+    {
+     "p": "6-8",
+     "papers": [
+      "@areas"
+     ],
+     "ar": "تصميم العينة وحجمها واختيارها.",
+     "en": "Sample design, size and selection."
+    },
+    {
+     "p": "9-11",
+     "papers": [
+      "@areas"
+     ],
+     "ar": "تنفيذ الإجراء على كل بند ومعالجة ما تعذر اختباره.",
+     "en": "Perform the procedure on each item and deal with untested items."
+    },
+    {
+     "p": "12-13",
+     "papers": [
+      "@areas",
+      "D100"
+     ],
+     "ar": "فحص طبيعة الانحرافات والحالات الشاذة.",
+     "en": "Investigate deviations and anomalies."
+    },
+    {
+     "p": "14-15",
+     "papers": [
+      "D100",
+      "@areas"
+     ],
+     "ar": "إسقاط التحريفات وتقييم نتائج العينة.",
+     "en": "Project misstatements and evaluate results."
+    }
+   ]
+  },
+  {
+   "id": "540",
+   "ar": "مراجعة التقديرات المحاسبية",
+   "en": "Auditing accounting estimates",
+   "from": 13,
+   "to": 39,
+   "req": [
+    {
+     "p": "13",
+     "papers": [
+      "B250",
+      "B255"
+     ],
+     "ar": "فهم التقديرات وطرقها وافتراضاتها وبياناتها وضوابطها.",
+     "en": "Understand estimates, methods, assumptions, data and controls."
+    },
+    {
+     "p": "14",
+     "papers": [
+      "B260",
+      "B265"
+     ],
+     "ar": "مراجعة نتائج تقديرات الفترة السابقة.",
+     "en": "Review the outcome of prior-period estimates."
+    },
+    {
+     "p": "15",
+     "papers": [
+      "B255",
+      "A305"
+     ],
+     "ar": "تحديد الحاجة لمهارات متخصصة.",
+     "en": "Determine the need for specialised skills."
+    },
+    {
+     "p": "16-17",
+     "papers": [
+      "B400",
+      "A415"
+     ],
+     "ar": "تقييم عدم التأكد والتعقيد والحكم وتحديد المخاطر المهمة.",
+     "en": "Assess uncertainty, complexity and subjectivity and determine significant risks."
+    },
+    {
+     "p": "18-30",
+     "papers": [
+      "C142",
+      "C182",
+      "@areas"
+     ],
+     "ar": "اختبار التقدير بالأحداث اللاحقة أو طريقة الإدارة أو تقدير مستقل.",
+     "en": "Test estimates through later events, management's method or an independent estimate."
+    },
+    {
+     "p": "31",
+     "papers": [
+      "C142"
+     ],
+     "ar": "اختبار إفصاحات التقديرات.",
+     "en": "Test disclosures about estimates."
+    },
+    {
+     "p": "32",
+     "papers": [
+      "A330",
+      "C142"
+     ],
+     "ar": "تقييم مؤشرات تحيز الإدارة.",
+     "en": "Evaluate indicators of management bias."
+    },
+    {
+     "p": "33-36",
+     "papers": [
+      "C142"
+     ],
+     "ar": "التقييم الشامل ومعقولية التقدير والإفصاح.",
+     "en": "Overall evaluation and reasonableness of estimate and disclosure."
+    },
+    {
+     "p": "37",
+     "papers": [
+      "D545"
+     ],
+     "ar": "إقرارات مكتوبة عن التقديرات.",
+     "en": "Written representations on estimates."
+    },
+    {
+     "p": "38",
+     "papers": [
+      "D505"
+     ],
+     "ar": "الاتصال بالحوكمة عن التقديرات.",
+     "en": "Communicate with governance about estimates."
+    },
+    {
+     "p": "39",
+     "papers": [
+      "B250",
+      "C142"
+     ],
+     "ar": "توثيق الفهم والأحكام ومؤشرات التحيز.",
+     "en": "Document understanding, judgements and bias indicators."
+    }
+   ]
+  },
+  {
+   "id": "550",
+   "ar": "الأطراف ذات العلاقة",
+   "en": "Related parties",
+   "from": 11,
+   "to": 28,
+   "req": [
+    {
+     "p": "11-14",
+     "papers": [
+      "C140",
+      "A400"
+     ],
+     "ar": "فهم العلاقات والمعاملات والاستفسار ومناقشة الفريق.",
+     "en": "Understand relationships and transactions; inquiry and team discussion."
+    },
+    {
+     "p": "15-17",
+     "papers": [
+      "C140",
+      "B237"
+     ],
+     "ar": "التنبه لمعاملات غير معلنة ومشاركة المعلومات مع الفريق.",
+     "en": "Remain alert for undisclosed transactions and share information with the team."
+    },
+    {
+     "p": "18-19",
+     "papers": [
+      "B400",
+      "C140"
+     ],
+     "ar": "تحديد المخاطر ومعاملة غير المعتاد منها كخطر مهم.",
+     "en": "Identify risks and treat unusual significant transactions as significant risks."
+    },
+    {
+     "p": "20-24",
+     "papers": [
+      "C140",
+      "C136"
+     ],
+     "ar": "الاستجابة للعلاقات غير المعلنة والمعاملات غير المعتادة وتأكيد شروط السوق.",
+     "en": "Respond to undisclosed relationships, unusual transactions and arm's-length assertions."
+    },
+    {
+     "p": "25",
+     "papers": [
+      "C140"
+     ],
+     "ar": "تقييم المحاسبة والإفصاح.",
+     "en": "Evaluate accounting and disclosure."
+    },
+    {
+     "p": "26",
+     "papers": [
+      "D545"
+     ],
+     "ar": "إقرارات مكتوبة بالإفصاح عن الأطراف والمعاملات.",
+     "en": "Written representations on parties and transactions."
+    },
+    {
+     "p": "27",
+     "papers": [
+      "D505"
+     ],
+     "ar": "إبلاغ المكلفين بالحوكمة بالأمور الهامة.",
+     "en": "Communicate significant matters to governance."
+    },
+    {
+     "p": "28",
+     "papers": [
+      "C140"
+     ],
+     "ar": "توثيق أسماء الأطراف وطبيعة العلاقات.",
+     "en": "Document names and nature of relationships."
+    }
+   ]
+  },
+  {
+   "id": "560",
+   "ar": "الأحداث اللاحقة",
+   "en": "Subsequent events",
+   "from": 6,
+   "to": 17,
+   "req": [
+    {
+     "p": "6-8",
+     "papers": [
+      "C135",
+      "B237"
+     ],
+     "ar": "إجراءات تحديد الأحداث حتى تاريخ التقرير ومعالجتها.",
+     "en": "Identify and evaluate events up to the report date."
+    },
+    {
+     "p": "9",
+     "papers": [
+      "D545"
+     ],
+     "ar": "إقرار مكتوب بشأن الأحداث اللاحقة.",
+     "en": "Written representation on subsequent events."
+    },
+    {
+     "p": "10-13",
+     "papers": [
+      "D635"
+     ],
+     "ar": "وقائع تُعلم بعد التقرير وقبل الإصدار.",
+     "en": "Facts known after the report but before issue."
+    },
+    {
+     "p": "14-17",
+     "papers": [
+      "D635"
+     ],
+     "ar": "وقائع تُعلم بعد الإصدار.",
+     "en": "Facts known after issue."
+    }
+   ]
+  },
+  {
+   "id": "570",
+   "ar": "الاستمرارية",
+   "en": "Going concern",
+   "from": 10,
+   "to": 26,
+   "cond": "old",
+   "req": [
+    {
+     "p": "10-11",
+     "papers": [
+      "B600"
+     ],
+     "ar": "تحديد الأحداث والظروف والتنبه لها طوال المراجعة.",
+     "en": "Identify events and conditions and remain alert throughout."
+    },
+    {
+     "p": "12-14",
+     "papers": [
+      "B610",
+      "C115"
+     ],
+     "ar": "تقييم تقدير الإدارة وفترته.",
+     "en": "Evaluate management's assessment and its period."
+    },
+    {
+     "p": "15",
+     "papers": [
+      "B610"
+     ],
+     "ar": "الاستفسار عما بعد فترة التقييم.",
+     "en": "Inquire about events beyond the assessment period."
+    },
+    {
+     "p": "16",
+     "papers": [
+      "B610",
+      "C115"
+     ],
+     "ar": "إجراءات إضافية على الخطط والتوقعات والتمويل.",
+     "en": "Additional procedures on plans, forecasts and financing."
+    },
+    {
+     "p": "17-20",
+     "papers": [
+      "C115"
+     ],
+     "ar": "الاستنتاج بشأن الأساس وعدم التأكد الجوهري والإفصاح.",
+     "en": "Conclude on the basis, material uncertainty and disclosure."
+    },
+    {
+     "p": "21-24",
+     "papers": [
+      "D620",
+      "D610"
+     ],
+     "ar": "أثر الاستمرارية على التقرير.",
+     "en": "Effect of going concern on the report."
+    },
+    {
+     "p": "25",
+     "papers": [
+      "D505"
+     ],
+     "ar": "إبلاغ المكلفين بالحوكمة.",
+     "en": "Communicate with governance."
+    },
+    {
+     "p": "26",
+     "papers": [
+      "C115"
+     ],
+     "ar": "الاستفسار عن التأخر الهام في اعتماد القوائم.",
+     "en": "Inquire about significant delay in approval."
+    }
+   ]
+  },
+  {
+   "id": "570R",
+   "ar": "الاستمرارية (المعدل 2024)",
+   "en": "Going concern (Revised 2024)",
+   "from": 11,
+   "to": 44,
+   "cond": "new",
+   "req": [
+    {
+     "p": "11-15",
+     "papers": [
+      "B600",
+      "B300"
+     ],
+     "ar": "إجراءات تقييم المخاطر المتعلقة بالاستمرارية وضوابطها.",
+     "en": "Risk assessment procedures on going concern and related controls."
+    },
+    {
+     "p": "16-19",
+     "papers": [
+      "B610",
+      "C115"
+     ],
+     "ar": "اختبار تقدير الإدارة: الطريقة والافتراضات والبيانات في كل الأحوال.",
+     "en": "Test management's assessment: method, assumptions and data in all cases."
+    },
+    {
+     "p": "20-24",
+     "papers": [
+      "B610",
+      "C115"
+     ],
+     "ar": "فترة لا تقل عن اثني عشر شهرًا من تاريخ الاعتماد ومعالجة رفض التمديد.",
+     "en": "Period of at least twelve months from approval and refusal to extend."
+    },
+    {
+     "p": "25-29",
+     "papers": [
+      "B610",
+      "C115"
+     ],
+     "ar": "تقييم خطط الإدارة ونيتها وقدرتها والدعم المالي والمعلومات اللاحقة.",
+     "en": "Evaluate plans, intent, ability, financial support and later information."
+    },
+    {
+     "p": "30-32",
+     "papers": [
+      "C115"
+     ],
+     "ar": "الاستنتاج بشأن الأساس وعدم التأكد الجوهري والإفصاح.",
+     "en": "Conclude on the basis, material uncertainty and disclosure."
+    },
+    {
+     "p": "33-38",
+     "papers": [
+      "D620",
+      "D610"
+     ],
+     "ar": "قسم الاستمرارية في التقرير في كل الحالات.",
+     "en": "Going concern section in the report in every case."
+    },
+    {
+     "p": "39",
+     "papers": [
+      "D545"
+     ],
+     "ar": "إقرارات مكتوبة عن الخطط.",
+     "en": "Written representations on plans."
+    },
+    {
+     "p": "40-42",
+     "papers": [
+      "D505"
+     ],
+     "ar": "إبلاغ الحوكمة وتحديد الإبلاغ الخارجي.",
+     "en": "Communicate with governance and determine external reporting."
+    },
+    {
+     "p": "43-44",
+     "papers": [
+      "C115",
+      "D635"
+     ],
+     "ar": "التوثيق والاعتبارات الخاصة بالتأخر أو التعديل.",
+     "en": "Documentation and specific considerations."
+    }
+   ]
+  },
+  {
+   "id": "580",
+   "ar": "الإقرارات المكتوبة",
+   "en": "Written representations",
+   "from": 9,
+   "to": 20,
+   "req": [
+    {
+     "p": "9-13",
+     "papers": [
+      "D545"
+     ],
+     "ar": "إقرارات عن مسؤوليات الإدارة وكل ما تطلبه المعايير الأخرى.",
+     "en": "Representations on management's responsibilities and as required by other standards."
+    },
+    {
+     "p": "14-15",
+     "papers": [
+      "D545"
+     ],
+     "ar": "تاريخ الإقرارات وفترتها وشكلها.",
+     "en": "Date, period and form of representations."
+    },
+    {
+     "p": "16-20",
+     "papers": [
+      "D545",
+      "D620"
+     ],
+     "ar": "الشك في الإقرارات أو رفضها وأثره على الرأي.",
+     "en": "Doubtful or refused representations and the effect on the opinion."
+    }
+   ]
+  },
+  {
+   "id": "600",
+   "ar": "مراجعة القوائم المالية للمجموعات",
+   "en": "Group audits",
+   "from": 16,
+   "to": 59,
+   "cond": "grp",
+   "req": [
+    {
+     "p": "16-21",
+     "papers": [
+      "B510",
+      "A360"
+     ],
+     "ar": "مسؤولية شريك المجموعة والقبول والوصول للمعلومات.",
+     "en": "Group partner responsibility, acceptance and access to information."
+    },
+    {
+     "p": "22-29",
+     "papers": [
+      "B510",
+      "A360",
+      "C205"
+     ],
+     "ar": "استراتيجية المجموعة وكفاءة مراجعي المكونات والتواصل معهم.",
+     "en": "Group strategy, competence of component auditors and communication."
+    },
+    {
+     "p": "30-34",
+     "papers": [
+      "B510"
+     ],
+     "ar": "فهم المجموعة وتقييم مخاطرها.",
+     "en": "Understand the group and assess its risks."
+    },
+    {
+     "p": "35-36",
+     "papers": [
+      "B510"
+     ],
+     "ar": "أهمية أداء المكونات وحد الإبلاغ.",
+     "en": "Component performance materiality and communication threshold."
+    },
+    {
+     "p": "37-44",
+     "papers": [
+      "C210",
+      "205-101",
+      "SUP-U"
+     ],
+     "ar": "الاستجابة للمخاطر واختبار عملية التجميع.",
+     "en": "Respond to risks and test the consolidation process."
+    },
+    {
+     "p": "45-48",
+     "papers": [
+      "C165"
+     ],
+     "ar": "تقييم اتصالات مراجعي المكونات وكفاية عملهم.",
+     "en": "Evaluate component auditors' communications and adequacy of work."
+    },
+    {
+     "p": "49-50",
+     "papers": [
+      "C135",
+      "C165"
+     ],
+     "ar": "الأحداث اللاحقة لدى المكونات.",
+     "en": "Subsequent events at components."
+    },
+    {
+     "p": "51-53",
+     "papers": [
+      "C165",
+      "D310"
+     ],
+     "ar": "كفاية أدلة المجموعة والإشارة إلى مراجع المكون.",
+     "en": "Sufficiency of group evidence and reference to component auditors."
+    },
+    {
+     "p": "54-58",
+     "papers": [
+      "D505",
+      "D500"
+     ],
+     "ar": "الاتصال بإدارة المجموعة والمكلفين بحوكمتها.",
+     "en": "Communicate with group management and governance."
+    },
+    {
+     "p": "59",
+     "papers": [
+      "B510",
+      "C165"
+     ],
+     "ar": "توثيق مراجعة المجموعة.",
+     "en": "Group audit documentation."
+    }
+   ]
+  },
+  {
+   "id": "610",
+   "ar": "استخدام عمل المراجعين الداخليين",
+   "en": "Using the work of internal auditors",
+   "from": 15,
+   "to": 37,
+   "cond": "ia",
+   "req": [
+    {
+     "p": "15-20",
+     "papers": [
+      "A320"
+     ],
+     "ar": "تحديد إمكانية استخدام عمل المراجعة الداخلية ومداه.",
+     "en": "Determine whether and to what extent internal audit work can be used."
+    },
+    {
+     "p": "21-25",
+     "papers": [
+      "A320",
+      "D300"
+     ],
+     "ar": "تنفيذ إجراءات على العمل المستخدم وتقييمه.",
+     "en": "Perform procedures on the work used and evaluate it."
+    },
+    {
+     "p": "26-35",
+     "papers": [
+      "A320"
+     ],
+     "ar": "شروط المساعدة المباشرة والإشراف عليها.",
+     "en": "Conditions for and supervision of direct assistance."
+    },
+    {
+     "p": "36-37",
+     "papers": [
+      "A320",
+      "D300"
+     ],
+     "ar": "توثيق الاستخدام والتقييم.",
+     "en": "Document use and evaluation."
+    }
+   ]
+  },
+  {
+   "id": "620",
+   "ar": "استخدام عمل خبير المراجع",
+   "en": "Using the work of an auditor's expert",
+   "from": 7,
+   "to": 15,
+   "cond": "exp",
+   "req": [
+    {
+     "p": "7-8",
+     "papers": [
+      "A305"
+     ],
+     "ar": "تحديد الحاجة للخبير وطبيعة الإجراءات.",
+     "en": "Determine the need for an expert and the procedures."
+    },
+    {
+     "p": "9-11",
+     "papers": [
+      "A305"
+     ],
+     "ar": "الكفاءة والموضوعية وفهم المجال والاتفاق.",
+     "en": "Competence, objectivity, understanding of the field and agreement."
+    },
+    {
+     "p": "12-13",
+     "papers": [
+      "A305",
+      "D300"
+     ],
+     "ar": "تقييم كفاية عمل الخبير.",
+     "en": "Evaluate the adequacy of the expert's work."
+    },
+    {
+     "p": "14-15",
+     "papers": [
+      "D300",
+      "D610"
+     ],
+     "ar": "الإشارة إلى الخبير في التقرير.",
+     "en": "Reference to the expert in the report."
+    }
+   ]
+  },
+  {
+   "id": "700",
+   "ar": "تكوين الرأي والتقرير",
+   "en": "Forming an opinion and reporting",
+   "from": 10,
+   "to": 54,
+   "req": [
+    {
+     "p": "10-15",
+     "papers": [
+      "D600",
+      "D310",
+      "C160"
+     ],
+     "ar": "تكوين الرأي وتقييم القوائم والسياسات والإفصاح.",
+     "en": "Form the opinion and evaluate statements, policies and disclosure."
+    },
+    {
+     "p": "16-19",
+     "papers": [
+      "D620",
+      "D610"
+     ],
+     "ar": "شكل الرأي وتقييم العرض العادل.",
+     "en": "Form of opinion and fair presentation."
+    },
+    {
+     "p": "20-28",
+     "papers": [
+      "D610",
+      "D620"
+     ],
+     "ar": "عنوان التقرير ومخاطبه وقسما الرأي والأساس.",
+     "en": "Title, addressee, opinion and basis sections."
+    },
+    {
+     "p": "29-32",
+     "papers": [
+      "D610"
+     ],
+     "ar": "أقسام الاستمرارية وأمور المراجعة والمعلومات الأخرى.",
+     "en": "Going concern, key audit matters and other information sections."
+    },
+    {
+     "p": "33-42",
+     "papers": [
+      "D610"
+     ],
+     "ar": "مسؤوليات الإدارة والمراجع.",
+     "en": "Responsibilities of management and the auditor."
+    },
+    {
+     "p": "43-45",
+     "papers": [
+      "D430",
+      "D610"
+     ],
+     "ar": "مسؤوليات التقرير الأخرى بموجب القانون.",
+     "en": "Other reporting responsibilities under law."
+    },
+    {
+     "p": "46-49",
+     "papers": [
+      "D610",
+      "D620"
+     ],
+     "ar": "اسم الشريك والتوقيع والعنوان والتاريخ.",
+     "en": "Partner name, signature, address and date."
+    },
+    {
+     "p": "50-52",
+     "papers": [
+      "D610",
+      "D430"
+     ],
+     "ar": "التقرير وفق أنظمة محلية ومعايير متعددة.",
+     "en": "Reports prescribed by law or under more than one set of standards."
+    },
+    {
+     "p": "53-54",
+     "papers": [
+      "D610",
+      "D420"
+     ],
+     "ar": "المعلومات التكميلية المعروضة مع القوائم.",
+     "en": "Supplementary information presented with the statements."
+    }
+   ]
+  },
+  {
+   "id": "701",
+   "ar": "أمور المراجعة الرئيسية",
+   "en": "Key audit matters",
+   "from": 9,
+   "to": 18,
+   "cond": "pub",
+   "req": [
+    {
+     "p": "9-10",
+     "papers": [
+      "D360"
+     ],
+     "ar": "تحديد أمور المراجعة الرئيسية من الأمور المبلغة للحوكمة.",
+     "en": "Determine key audit matters from matters communicated to governance."
+    },
+    {
+     "p": "11-16",
+     "papers": [
+      "D360",
+      "D620"
+     ],
+     "ar": "وصف كل أمر وسببه وكيفية معالجته.",
+     "en": "Describe each matter, why and how it was addressed."
+    },
+    {
+     "p": "17",
+     "papers": [
+      "D505"
+     ],
+     "ar": "إبلاغ الحوكمة بالأمور المحددة.",
+     "en": "Communicate the matters to governance."
+    },
+    {
+     "p": "18",
+     "papers": [
+      "D360"
+     ],
+     "ar": "توثيق أسباب الاختيار والاستبعاد.",
+     "en": "Document reasons for inclusion and exclusion."
+    }
+   ]
+  },
+  {
+   "id": "705",
+   "ar": "التعديلات على الرأي",
+   "en": "Modifications to the opinion",
+   "from": 6,
+   "to": 30,
+   "req": [
+    {
+     "p": "6-10",
+     "papers": [
+      "D620"
+     ],
+     "ar": "تحديد الحاجة للتعديل ونوعه.",
+     "en": "Determine whether and how to modify the opinion."
+    },
+    {
+     "p": "11-14",
+     "papers": [
+      "D620",
+      "D630"
+     ],
+     "ar": "قيد الإدارة على النطاق بعد القبول.",
+     "en": "Management-imposed limitation after acceptance."
+    },
+    {
+     "p": "15-29",
+     "papers": [
+      "D620",
+      "D610"
+     ],
+     "ar": "شكل ومحتوى التقرير المعدل.",
+     "en": "Form and content of the modified report."
+    },
+    {
+     "p": "30",
+     "papers": [
+      "D505"
+     ],
+     "ar": "إبلاغ الحوكمة بالتعديل المتوقع.",
+     "en": "Communicate the expected modification to governance."
+    }
+   ]
+  },
+  {
+   "id": "706",
+   "ar": "فقرات لفت الانتباه والأمور الأخرى",
+   "en": "Emphasis of matter and other matter paragraphs",
+   "from": 8,
+   "to": 12,
+   "req": [
+    {
+     "p": "8-9",
+     "papers": [
+      "D620"
+     ],
+     "ar": "فقرة لفت الانتباه.",
+     "en": "Emphasis of matter paragraph."
+    },
+    {
+     "p": "10-11",
+     "papers": [
+      "D620"
+     ],
+     "ar": "فقرة أمور أخرى.",
+     "en": "Other matter paragraph."
+    },
+    {
+     "p": "12",
+     "papers": [
+      "D505"
+     ],
+     "ar": "إبلاغ الحوكمة بالفقرات المتوقعة.",
+     "en": "Communicate expected paragraphs to governance."
+    }
+   ]
+  },
+  {
+   "id": "710",
+   "ar": "المعلومات المقارنة",
+   "en": "Comparative information",
+   "from": 7,
+   "to": 19,
+   "req": [
+    {
+     "p": "7-9",
+     "papers": [
+      "C132",
+      "D545"
+     ],
+     "ar": "عرض المقارنات وفحص تحريفها والإقرارات.",
+     "en": "Comparatives' presentation, possible misstatement and representations."
+    },
+    {
+     "p": "10-14",
+     "papers": [
+      "C132",
+      "D620"
+     ],
+     "ar": "التقرير على أرقام المقارنة.",
+     "en": "Reporting on corresponding figures."
+    },
+    {
+     "p": "15-19",
+     "papers": [
+      "C132",
+      "D620"
+     ],
+     "ar": "التقرير على القوائم المقارنة.",
+     "en": "Reporting on comparative statements."
+    }
+   ]
+  },
+  {
+   "id": "720",
+   "ar": "المعلومات الأخرى",
+   "en": "Other information",
+   "from": 13,
+   "to": 25,
+   "req": [
+    {
+     "p": "13",
+     "papers": [
+      "D420"
+     ],
+     "ar": "تحديد المعلومات الأخرى والحصول عليها.",
+     "en": "Identify and obtain other information."
+    },
+    {
+     "p": "14-15",
+     "papers": [
+      "D420"
+     ],
+     "ar": "قراءتها ومقارنتها بالقوائم وبمعرفة المراجع.",
+     "en": "Read it and compare with statements and the auditor's knowledge."
+    },
+    {
+     "p": "16-20",
+     "papers": [
+      "D420"
+     ],
+     "ar": "معالجة عدم الاتساق أو التحريف.",
+     "en": "Respond to inconsistencies or misstatements."
+    },
+    {
+     "p": "21-24",
+     "papers": [
+      "D610",
+      "D420"
+     ],
+     "ar": "قسم المعلومات الأخرى في التقرير.",
+     "en": "Other information section in the report."
+    },
+    {
+     "p": "25",
+     "papers": [
+      "D420"
+     ],
+     "ar": "التوثيق.",
+     "en": "Documentation."
+    }
+   ]
+  },
+  {
+   "id": "800",
+   "ar": "أطر الغرض الخاص",
+   "en": "Special purpose frameworks",
+   "from": 8,
+   "to": 14,
+   "cond": "spr",
+   "req": [
+    {
+     "p": "8",
+     "papers": [
+      "D435",
+      "A205"
+     ],
+     "ar": "قبول إطار الغرض الخاص.",
+     "en": "Acceptability of the special purpose framework."
+    },
+    {
+     "p": "9-10",
+     "papers": [
+      "D435"
+     ],
+     "ar": "اعتبارات التخطيط والتفسيرات الهامة للعقد.",
+     "en": "Planning considerations and significant contract interpretations."
+    },
+    {
+     "p": "11-14",
+     "papers": [
+      "D435",
+      "D620"
+     ],
+     "ar": "تكوين الرأي وفقرة لفت الانتباه لأساس الإعداد.",
+     "en": "Form the opinion and include emphasis on the basis of preparation."
+    }
+   ]
+  },
+  {
+   "id": "805",
+   "ar": "قائمة منفردة أو عنصر محدد",
+   "en": "Single statements and specific elements",
+   "from": 7,
+   "to": 17,
+   "cond": "spr",
+   "req": [
+    {
+     "p": "7-10",
+     "papers": [
+      "D435",
+      "A205"
+     ],
+     "ar": "قبول الارتباط وتطبيق المعايير على القائمة أو العنصر.",
+     "en": "Acceptance and application of the ISAs to the statement or element."
+    },
+    {
+     "p": "11-13",
+     "papers": [
+      "D435",
+      "D620"
+     ],
+     "ar": "الرأي المنفصل وتمييز العرض.",
+     "en": "Separate opinion and distinct presentation."
+    },
+    {
+     "p": "14-17",
+     "papers": [
+      "D435",
+      "D620"
+     ],
+     "ar": "أثر التعديل في تقرير القوائم الكاملة.",
+     "en": "Effect of modifications in the report on complete statements."
+    }
+   ]
+  },
+  {
+   "id": "810",
+   "ar": "القوائم المالية الملخصة",
+   "en": "Summary financial statements",
+   "from": 5,
+   "to": 27,
+   "cond": "spr",
+   "req": [
+    {
+     "p": "5-7",
+     "papers": [
+      "D435"
+     ],
+     "ar": "القبول والأسس المطبقة.",
+     "en": "Acceptance and applied criteria."
+    },
+    {
+     "p": "8",
+     "papers": [
+      "D435"
+     ],
+     "ar": "إجراءات اشتقاق الملخص واتساقه.",
+     "en": "Procedures on derivation and consistency of the summary."
+    },
+    {
+     "p": "9-21",
+     "papers": [
+      "D435",
+      "D620"
+     ],
+     "ar": "الرأي والتقرير وتاريخه وأثر التعديلات.",
+     "en": "Opinion, report, dating and effect of modifications."
+    },
+    {
+     "p": "22-27",
+     "papers": [
+      "D435"
+     ],
+     "ar": "قيود التوزيع والمقارنات والإشارة إلى المراجع.",
+     "en": "Distribution restrictions, comparatives and auditor association."
+    }
+   ]
+  },
+  {
+   "id": "ISQM2",
+   "ar": "مراجعات جودة الارتباط",
+   "en": "Engagement quality reviews",
+   "from": 14,
+   "to": 30,
+   "cond": "eqr",
+   "req": [
+    {
+     "p": "14-20",
+     "papers": [
+      "D305"
+     ],
+     "ar": "أهلية مراجع الجودة وموضوعيته وفترة التهدئة.",
+     "en": "Eligibility, objectivity and cooling-off of the reviewer."
+    },
+    {
+     "p": "21-23",
+     "papers": [
+      "D305"
+     ],
+     "ar": "مسؤولية المراجع ومعالجة ما ينقص أهليته.",
+     "en": "Responsibility and impairment of eligibility."
+    },
+    {
+     "p": "24-27",
+     "papers": [
+      "D305"
+     ],
+     "ar": "تنفيذ المراجعة: الأحكام الهامة والاستقلال والقوائم والتقرير.",
+     "en": "Performance: significant judgements, independence, statements and report."
+    },
+    {
+     "p": "28-30",
+     "papers": [
+      "D305",
+      "D615"
+     ],
+     "ar": "توثيق مراجعة الجودة.",
+     "en": "Document the quality review."
+    }
+   ]
+  }
+ ]
+}
