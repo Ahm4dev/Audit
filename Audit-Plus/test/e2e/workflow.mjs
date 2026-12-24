@@ -57,7 +57,10 @@ export default async function () {
   await go('review'); ok((await t.text()).includes('A100'), 'الورقة في قائمة المراجعة'); await go('paper/A100', 300); await act('sign.on', '[data-r=rev]'); ok(/سمر ·/.test(await t.text()), 'توقيع المراجع'); await go('#/users'); ok(!(await p.locator('#main [data-act="us.new"]').count()), 'المراجع لا يدير المستخدمين');
   /* تعديل بعد التوقيع يظهر */
   await go('paper/A100', 300); const ta = p.locator('#main textarea[data-k^="wp.A100"]').first(); await p.waitForTimeout(1200); await ta.fill('تعديل لاحق'); await ta.blur(); await p.waitForTimeout(400); await go('review'); ok(/عُدّلت بعد التوقيع/.test(await t.text()), 'التعديل بعد التوقيع مُنبَّه عنه');
-  await go('activity', 500); ok((await t.text()).includes('سمر'), 'السجل يذكر المستخدم');
+  await go('activity', 500); { await t.unfold(); const x = await t.text(); ok(x.includes('سمر'), 'السجل يذكر المستخدم'); ok(!/matlog|hasob|\bpm\b/.test(x), 'السجل بلا رموز داخلية'); }
+  /* البحث أثناء الكتابة دون فقد التركيز */
+  await go('tb/accounts', 300); const sq = p.locator('#main input[type=search]'); await sq.click(); await p.keyboard.type('110', { delay: 30 }); await p.waitForTimeout(500); eq(await p.locator('#main input[type=search]:focus').inputValue(), '110', 'البحث الفوري يحافظ على التركيز'); await p.keyboard.type('zz'); await p.waitForTimeout(500); ok(!(await p.locator('#main tbody .ref').count()), 'البحث الفوري يصفّي'); await p.keyboard.press('Control+a'); await p.keyboard.press('Backspace'); await p.waitForTimeout(500);
+  await go('#/', 400); ok(await p.locator('#main .resume').count() === 1, 'بطاقة متابعة آخر ارتباط');
   /* نسخة وتحقق واستعادة وأرشفة وترحيل بحساب المدير */
   await p.locator('[data-act=logout]').click(); await p.waitForSelector('[name=u]'); await p.fill('[name=u]', 'admin'); await p.fill('[name=p]', 'wrong-pass'); await p.click('button[type=submit]'); await p.waitForSelector('.toast.bad'); await p.fill('[name=p]', PW); await p.click('button[type=submit]'); await p.waitForSelector('#main'); await p.waitForTimeout(400);
   await go('#/backup', 400); await act('bk.new'); await p.waitForTimeout(900); await act('bk.check'); await p.waitForSelector('.toast.ok:has-text("سليمة")');

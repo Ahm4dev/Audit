@@ -2,13 +2,13 @@
 import { app, can, G } from '../core/app.js';
 import { companies, presence, saver, undo, engagementAt } from '../core/data.js';
 import { users } from '../core/auth.js';
-import { logErr } from '../core/fs.js';
+import { logErr, LS } from '../core/fs.js';
 import { getLang, isEn, L, T } from '../core/i18n.js';
 import { normAr } from '../core/util.js';
 import { items, library, order, papers, resolveRef, templates } from '../content/index.js';
-import { $, $$, act, btn, dialog, esc, icon, lazy, openSet, refreshSlots, slots, toast } from './dom.js';
+import { $, $$, act, bar, btn, dialog, esc, icon, lazy, openSet, PAGE_IC, refreshSlots, slots, toast } from './dom.js';
 import { commitAll, grow, refreshGrids, wireFields } from './fields.js';
-import { dispOf, href, ledger, liveRefs, loadTb, paperState, tbReady, titleOf } from './model.js';
+import { dispOf, href, ledger, liveRefs, loadTb, paperState, progress, tbReady, titleOf } from './model.js';
 
 function fillFold(z, id) {
   delete z.dataset.lazy;
@@ -37,19 +37,21 @@ export function counts() {
 }
 const nav = { open: 'plan', at: '' };
 function navHtml() {
-  const c = counts(), at = { paper: 'papers', document: 'documents' }[app.route.page] || app.route.page, groups = app.eng ? NAV() : [], firm = GLOBAL().filter(x => !x[3] || can(x[3]));
+  const c = counts(), pg = app.eng ? progress() : null, at = { paper: 'papers', document: 'documents' }[app.route.page] || app.route.page, groups = app.eng ? NAV() : [], firm = GLOBAL().filter(x => !x[3] || can(x[3]));
   if (nav.at !== at) { nav.at = at; const g = groups.find(x => x[3].some(y => y[0] === at)); if (g) nav.open = g[0]; else if (app.eng && firm.some(x => (x[0] || 'companies') === at)) nav.open = 'firm'; }
-  const item = (h, id, ic, label, n) => `<a class="i${ic ? '' : ' s'}" href="${h}"${at === id ? ' aria-current="page"' : ''}>${ic ? icon(ic) : ''}<span>${esc(label)}</span>${n ? `<b>${n}</b>` : ''}</a>`;
+  const item = (h, id, ic, label, n) => `<a class="i${ic ? '' : ' s'}" href="${h}"${at === id ? ' aria-current="page"' : ''}>${icon(ic || PAGE_IC[id] || 'file')}<span>${esc(label)}</span>${n ? `<b>${n}</b>` : ''}</a>`;
   const group = (id, ic, label, n, inner) => { const o = nav.open === id; return `<button type="button" class="ng" data-act="nav.g" data-g="${id}" aria-expanded="${o}">${icon(ic)}<span>${esc(label)}</span>${n && !o ? `<b>${n}</b>` : ''}${icon('chev', 'cv')}</button>${o ? `<div class="gs">${inner}</div>` : ''}`; };
   const firmItems = sub => firm.map(x => item('#/' + x[0], x[0] || 'companies', sub ? '' : x[1], x[2])).join('');
-  return `<a class="brand" href="#/"><i>A+</i>Audit-Plus</a>${!app.eng ? firmItems() : `<a class="co" href="#/company/${encodeURIComponent(app.company.id)}">${esc(app.company.name)}<small>${L('السنة المالية', 'Fiscal year')} ${esc(G('eng.year', ''))}${G('eng.status') === 'archived' ? ' · ' + L('مؤرشف', 'Archived') : ''}</small></a>${TOP().map(x => item(href(x[0]), x[0], x[1], x[2])).join('')}<hr>${groups.map(g => group(g[0], g[1], g[2], g[3].reduce((a, x) => a + (c[x[0]] || 0), 0), g[3].map(x => item(href(x[0]), x[0], '', x[1], c[x[0]])).join(''))).join('')}<span class="sp"></span><hr>${group('firm', 'building', L('المكتب والإعدادات', 'Firm and settings'), 0, firmItems(true))}`}`;
+  return `<a class="brand" href="#/"><i>A+</i>Audit-Plus</a>${!app.eng ? firmItems() : `<a class="co" href="#/company/${encodeURIComponent(app.company.id)}">${esc(app.company.name)}<small>${L('السنة المالية', 'Fiscal year')} ${esc(G('eng.year', ''))}${G('eng.status') === 'archived' ? ' · ' + L('مؤرشف', 'Archived') : ''}</small>${bar(pg.pct)}<small class="pc">${L('أوراق أُعدت', 'Papers prepared')} <b>${pg.prepared}/${pg.total}</b></small></a>${TOP().map(x => item(href(x[0]), x[0], x[1], x[2])).join('')}<hr>${groups.map(g => group(g[0], g[1], g[2], g[3].reduce((a, x) => a + (c[x[0]] || 0), 0), g[3].map(x => item(href(x[0]), x[0], '', x[1], c[x[0]])).join(''))).join('')}<span class="sp"></span><hr>${group('firm', 'building', L('المكتب والإعدادات', 'Firm and settings'), 0, firmItems(true))}`}`;
 }
 export const saveHtml = () => { const s = saver.state; return `${icon(s === 'error' ? 'alert' : s === 'saving' ? 'clock' : 'check')}<span>${s === 'error' ? esc(L('تعذر الحفظ: ', 'Not saved: ') + saver.err) : s === 'saving' ? L('جارٍ الحفظ…', 'Saving…') : L('محفوظ', 'Saved')}</span>`; };
 function shellHtml() {
   return `<a class="skip" href="#main">${L('إلى المحتوى', 'Skip to content')}</a><div class="shell"><nav class="nav" aria-label="${L('التنقل', 'Navigation')}"></nav><div><header class="top">${btn('', 'nav', { ic: 'menu', title: L('القائمة', 'Menu'), kind: 'menu-b' })}<button type="button" class="srch" data-act="search">${icon('search')}<span>${L('ابحث أو انتقل…', 'Search or jump to…')}</span><kbd>Ctrl K</kbd></button><div class="save" role="status"></div><div class="who"></div>${btn('', 'undo', { ic: 'undo', title: L('تراجع (Ctrl+Z)', 'Undo (Ctrl+Z)') })}${btn('', 'theme', { ic: document.documentElement.dataset.theme === 'dark' ? 'sun' : 'moon', title: L('الوضع الليلي', 'Dark mode') })}${btn(isEn() ? 'ع' : 'EN', 'lang', { kind: 'ghost', title: isEn() ? 'العربية' : 'English' })}${btn('', 'logout', { ic: 'out', title: L('خروج', 'Sign out') + ' — ' + users.nameOf(app.session.id) })}</header><main id="main" tabindex="-1"></main></div></div>`;
 }
+let last = '';
 function chrome() {
   $('.nav').innerHTML = navHtml(); const s = $('.save'); s.className = 'save ' + saver.state; s.innerHTML = saveHtml();
+  if (app.eng && last !== app.eng.path) { last = app.eng.path; LS.set('meap.last', last); }
   $('.who').innerHTML = (app.eng ? presence.list : []).map(p => `<span title="${esc(users.nameOf(p.u) + (p.wp ? ' — ' + dispOf(p.wp) : ''))}">${esc(users.nameOf(p.u).slice(0, 1))}</span>`).join('');
   $('[data-act=undo]').disabled = !undo.list.length;
 }
@@ -57,14 +59,14 @@ function chrome() {
 /* ---------- الرسم ---------- */
 export function draw({ keep = true } = {}) {
   const m = $('#main'); if (!m) return;
-  const def = pages[app.route.page] || pages.missing, a = document.activeElement, focus = keep && m.contains(a) ? { k: a.dataset.k, act: a.dataset.act, id: a.id, s: a.selectionStart, e: a.selectionEnd, key: a.dataset.key, v: a.dataset.v } : null, y = scrollY, wraps = keep ? $$('.tw', m).map(w => w.scrollLeft) : [];
+  const def = pages[app.route.page] || pages.missing, a = document.activeElement, focus = keep && m.contains(a) ? { k: a.dataset.k, act: a.dataset.actCh && a.type === 'search' ? a.dataset.actCh : '', id: a.id, s: a.selectionStart, e: a.selectionEnd, key: a.dataset.key, v: a.dataset.v } : null, y = scrollY, wraps = keep ? $$('.tw', m).map(w => w.scrollLeft) : [];
   slots.clear(); lazy.clear(); let h;
   try { h = def.html(app.route.arg, app.route); } catch (e) { logErr('page ' + def.id, e); h = `<div class="note bad">${icon('alert')}<div>${L('تعذر عرض الصفحة: ', 'This page could not be shown: ')}${esc(e.message)}</div></div>`; }
   m.innerHTML = h; $$('textarea', m).forEach(grow); refreshGrids(); chrome(); def.after?.(app.route.arg);
   document.title = [typeof def.title === 'function' ? def.title(app.route.arg) : def.title, app.company?.name, 'Audit-Plus'].filter(Boolean).join(' — ');
   if (keep) {
     scrollTo(0, y); $$('.tw', m).forEach((w, i) => { if (wraps[i]) w.scrollLeft = wraps[i]; });
-    if (focus) { const el = focus.k ? $(`[data-k="${CSS.escape(focus.k)}"]`, m) : focus.id ? document.getElementById(focus.id) : focus.key ? $(`[data-key="${CSS.escape(focus.key)}"]${focus.v ? `[data-v="${focus.v}"]` : ''}`, m) : null; if (el) { el.focus({ preventScroll: true }); try { if (focus.s != null) el.setSelectionRange(focus.s, focus.e); } catch { /* حقول بلا تحديد نص */ } } }
+    if (focus) { const el = focus.k ? $(`[data-k="${CSS.escape(focus.k)}"]`, m) : focus.id ? document.getElementById(focus.id) : focus.key ? $(`[data-key="${CSS.escape(focus.key)}"]${focus.v ? `[data-v="${focus.v}"]` : ''}`, m) : focus.act ? $(`input[type=search][data-act-ch="${focus.act}"]`, m) : null; if (el) { el.focus({ preventScroll: true }); try { if (focus.s != null) el.setSelectionRange(focus.s, focus.e); } catch { /* حقول بلا تحديد نص */ } } }
   } else { scrollTo(0, 0); m.focus({ preventScroll: true }); }
 }
 app.redraw = () => { commitAll(); draw(); };

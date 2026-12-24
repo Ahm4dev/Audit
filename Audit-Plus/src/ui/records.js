@@ -5,7 +5,7 @@ import { L, T } from '../core/i18n.js';
 import { fmt0, fmt2, fmtDT, fmtStore, num, parseNum } from '../core/util.js';
 import { entryBalanced, entryLines } from '../engine/ledger.js';
 import { entrySize } from '../engine/misstatements.js';
-import { $, $$, act, ask, badge, btn, card, confirm, dialog, empty, esc, formHtml, icon, note, toast } from './dom.js';
+import { $, $$, act, ask, badge, btn, card, confirm, dialog, empty, esc, formHtml, icon, note, PAGE_IC, toast } from './dom.js';
 import { page } from './shell.js';
 import { accountName, accountsText, entries, href, ledger, mat, mis, paperLink, tbReady } from './model.js';
 
@@ -62,7 +62,7 @@ act({
 });
 
 /* ---------- الصفحات ---------- */
-const head = (t, d, a = '') => `<div class="ph"><div><h1>${t}</h1><p>${d}</p></div>${a}</div>`;
+const head = (t, d, a = '') => { const ic = PAGE_IC[app.route.page]; return `<div class="ph">${ic ? `<span class="pi">${icon(ic)}</span>` : ''}<div><h1>${t}</h1><p>${d}</p></div>${a}</div>`; };
 export { head };
 let ff = 'open';
 page('findings', {
