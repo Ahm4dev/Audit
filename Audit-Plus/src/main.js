@@ -14,7 +14,7 @@ import { wireTips } from './ui/charts.js';
 import { dropTb } from './ui/tb.js';
 import { dropJet } from './ui/jet.js';
 import { checkPw } from './ui/global.js';
-import './ui/paper.js'; import './ui/home.js'; import './ui/fsview.js'; import './ui/risk.js'; import './ui/controls.js'; import './ui/programme.js'; import './ui/docs.js'; import './ui/completion.js'; import './ui/exports.js';
+import './ui/paper.js'; import './ui/home.js'; import './ui/fsview.js'; import './ui/risk.js'; import './ui/controls.js'; import './ui/programme.js'; import './ui/docs.js'; import './ui/coverage.js'; import './ui/completion.js'; import './ui/exports.js';
 
 app.version = __VERSION__;
 app.prefs = { lang: 'ar', theme: 'auto', font: 15, ...LS.get('meap.prefs', {}) }; if (!(+app.prefs.font >= 12 && +app.prefs.font <= 22)) app.prefs.font = 15;

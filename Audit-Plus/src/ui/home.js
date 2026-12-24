@@ -5,10 +5,12 @@ import { readTrail, saver } from '../core/data.js';
 import { L, T } from '../core/i18n.js';
 import { fmt0, fmtDT, today } from '../core/util.js';
 import { industries, procs, sections, templateBy, templates, items } from '../content/index.js';
-import { act, badge, bar, btn, card, empty, esc, note } from './dom.js';
+import { act, badge, bar, btn, card, empty, esc, level, LEVEL, note } from './dom.js';
+import { ring, segbar } from './charts.js';
+import { cov } from './coverage.js';
 import { field, select } from './fields.js';
 import { page } from './shell.js';
-import { cosoState, customPapers, dispOf, fs, href, ledger, liveAreas, liveRefs, mat, mis, paper, paperState, progress, riskOf, tbReady, titleOf, unitOf } from './model.js';
+import { cosoState, customPapers, dispOf, fs, href, ledger, liveAreas, liveRefs, mat, mis, paper, paperState, progress, riskOf, STATE, tbReady, titleOf, unitOf } from './model.js';
 import { paperRow } from './paper.js';
 import { head, noteRow } from './records.js';
 import { ready } from './completion.js';
@@ -22,26 +24,34 @@ function steps() {
     [L('ارفع ميزان المراجعة', 'Import the trial balance'), tbReady(), 'tb', 'import', L('منه تُبنى القوائم وتُحدد الأوراق المنطبقة', 'Drives statements and applicable papers')],
     [L('راجع تبويب الحسابات', 'Review account mapping'), tbReady() && !un, 'tb', 'classify', un ? `${un} ${L('غير مبوب', 'unmapped')}` : ''],
     [L('اعتمد الأهمية النسبية', 'Approve materiality'), mat().om > 0, 'materiality', '', mat().om ? fmt0(mat().om) : ''],
-    [L('قيّم المخاطر', 'Assess risks'), as.length > 0 && ra === as.length, 'risks', '', `${ra} / ${as.length} ${L('مجال', 'areas')}`],
-    [L('افهم الرقابة الداخلية', 'Understand internal control'), cosoState().verdict !== 'open', 'controls', '', `${cosoState().done} / 17`],
+    [L('قيّم المخاطر', 'Assess risks'), as.length > 0 && ra === as.length, 'risks', '', `${ra}/${as.length} ${L('مجال', 'areas')}`],
+    [L('افهم الرقابة الداخلية', 'Understand internal control'), cosoState().verdict !== 'open', 'controls', '', `${cosoState().done}/17`],
     [L('اختبر قيود اليومية', 'Test journal entries'), jet, 'jet', '', ''],
-    [L('أعدّ أوراق العمل', 'Prepare working papers'), p.total > 0 && p.prepared === p.total, 'papers', '', `${p.prepared} / ${p.total}`],
-    [L('راجع وأغلق الملاحظات', 'Review and clear notes'), p.total > 0 && p.reviewed === p.total, 'review', '', `${p.reviewed} / ${p.total}`],
+    [L('أعدّ أوراق العمل', 'Prepare working papers'), p.total > 0 && p.prepared === p.total, 'papers', '', `${p.prepared}/${p.total}`],
+    [L('راجع وأغلق الملاحظات', 'Review and clear notes'), p.total > 0 && p.reviewed === p.total, 'review', '', `${p.reviewed}/${p.total}`],
     [L('أصدر التقرير', 'Issue the report'), !r.blocking.length, 'completion', '', r.blocking.length ? `${r.blocking.length} ${L('بند لازم', 'required items')}` : ''],
   ];
 }
-const kpi = (l, v) => `<div><span>${l}</span><b>${v}</b></div>`;
+const kpi = (l, v, h = '', sub = '') => `<${h ? `a href="${h}"` : 'div'}><span>${l}</span><b>${v}</b>${sub ? `<small>${sub}</small>` : ''}</${h ? 'a' : 'div'}>`;
+const PSEG = [['done', 'reviewed'], ['prep', 'prepared'], ['part', 'started'], ['gap', 'back'], ['none', 'new']];
+/** المجالات الأعلى خطرًا أولًا، ثم الأكبر رصيدًا. */
+function riskMap() {
+  const V = { H: 3, M: 2, L: 1 }, l = ledger(), rows = liveAreas().map(a => ({ a, r: riskOf(a.id), v: Math.abs(l?.areas.get(a.id)?.cy || 0) })).sort((x, y) => V[y.r.level] - V[x.r.level] || y.r.significant - x.r.significant || y.v - x.v), n = k => rows.filter(x => x.r.level === k).length;
+  return card(L('خريطة المخاطر', 'Risk map'), `${segbar([['H', 'gap'], ['M', 'part'], ['L', 'done']].map(([k, c]) => ({ k: c, n: n(k), l: L(LEVEL[k][0], LEVEL[k][1]) })))}<ul class="rmap">${rows.slice(0, 7).map(x => `<li><a href="${href('paper', x.a.main)}">${esc(L(x.a.ar, x.a.en))}</a>${x.r.significant ? badge(L('خطر مهم', 'Significant'), 'bad') : ''}<bdi class="mut">${x.v ? fmt0(x.v) : ''}</bdi>${level(x.r.level)}</li>`).join('')}</ul>`, { tools: `<a href="${href('risks', 'coverage')}">${L('تغطية المخاطر', 'Risk coverage')}</a>` });
+}
 page('home', {
   needs: 'eng', title: () => L('نظرة عامة', 'Overview'),
   html() {
-    const s = steps(), now = s.findIndex(x => !x[1]), p = progress(), m = mat(), me = app.session.id, x = mis(), mine = liveRefs().filter(r => { const q = paperState(r); return (q.as === me && !q.prepared) || (q.st === 'back' && (q.as === me || !q.as)); }), F = fs();
-    const secs = sections.map(q => { const refs = liveRefs().filter(r => (items[r]?.sec || customPapers().find(c => c.ref === r)?.sec2) === q.id), g = progress(refs); return { q, g }; }).filter(y => y.g.total);
+    const s = steps(), now = s.findIndex(x => !x[1]), p = progress(), m = mat(), me = app.session.id, x = mis(), live = liveRefs(), mine = live.filter(r => { const q = paperState(r); return (q.as === me && !q.prepared) || (q.st === 'back' && (q.as === me || !q.as)); }), F = fs(), c = cov(), cur = s[now];
+    const secs = sections.map(q => { const refs = live.filter(r => (items[r]?.sec || customPapers().find(c => c.ref === r)?.sec2) === q.id), g = progress(refs); return { q, g }; }).filter(y => y.g.total), cnt = live.reduce((o, r) => { const k = paperState(r).st; o[k] = (o[k] || 0) + 1; return o; }, {});
     return head(esc(app.company.name), `${L('السنة المالية', 'Fiscal year')} ${esc(G('eng.year', ''))}${G('eng.period') ? ` · ${L('المنتهية في', 'ended')} ${esc(G('eng.period'))}` : ''} · ${esc(T(G('eng.fw', '')))}`)
       + (G('eng.status') === 'archived' ? note(L('الارتباط مؤرشف ومتاح للقراءة فقط.', 'This engagement is archived and read-only.'), 'ok') : '')
-      + `<div class="kpis">${kpi(L('أوراق أُعدت', 'Papers prepared'), `${p.prepared} / ${p.total}`)}${kpi(L('أوراق روجعت', 'Papers reviewed'), `${p.reviewed} / ${p.total}`)}${kpi(L('الأهمية / الأداء', 'Materiality / performance'), m.om ? `${fmt0(m.om)} / ${fmt0(m.pm)}` : '—')}${kpi(L('تحريفات غير مصححة (ربح)', 'Uncorrected (profit)'), fmt0(x.net.profit))}${F ? kpi(L('صافي الربح', 'Net profit'), fmt0(F.total('PL').cy)) : ''}</div>
-      <div class="home"><div>${card(L('خطوات الارتباط', 'Engagement steps'), `<ol class="steps">${s.map((y, i) => `<li class="${y[1] ? 'done' : i === now ? 'now' : ''}"><a href="${href(y[2], y[3])}"><b>${y[0]}</b>${y[4] ? `<small>${esc(y[4])}</small>` : ''}</a>${i === now ? `<a class="btn pri sm" href="${href(y[2], y[3])}">${L('ابدأ', 'Start')}</a>` : ''}</li>`).join('')}</ol>`, { tools: `<span class="mut">${s.filter(y => y[1]).length} / ${s.length}</span>` })}</div>
-      <div>${card(L('المطلوب مني', 'Assigned to me'), mine.length ? `<ul class="wl">${mine.slice(0, 8).map(paperRow).join('')}</ul>${mine.length > 8 ? `<p class="hint">+${mine.length - 8}</p>` : ''}` : `<p class="hint">${L('لا أوراق مكلف بها. يحدد المدير المكلَّف والاستحقاق من رأس كل ورقة.', 'Nothing assigned to you. The assignee and due date are set at the top of each paper.')}</p>`)}
-      ${card(L('تقدم أوراق العمل', 'Working paper progress'), `<div class="prog">${secs.map(y => `<a href="${href('papers', y.q.id)}"><span>${esc(L(y.q.ar, y.q.en))}</span>${bar(y.g.pct)}<small>${y.g.prepared} / ${y.g.total}</small></a>`).join('')}</div>`)}</div></div>`;
+      + `<section class="hub"><div class="hr">${ring(p.pct, L('أوراق أُعدت', 'Papers prepared'))}<div class="g"><h2>${L('أوراق العمل', 'Working papers')}</h2><p>${L(`أُعدت ${p.prepared} من ${p.total} ورقة منطبقة، وروجعت ${p.reviewed}.`, `${p.prepared} of ${p.total} applicable papers prepared, ${p.reviewed} reviewed.`)}</p>${segbar(PSEG.map(([k, st]) => ({ k, n: cnt[st] || 0, l: L(STATE[st][0], STATE[st][1]) })))}</div></div>
+        ${cur ? `<div class="hn"><small>${L('الخطوة التالية', 'Next step')} · ${now + 1}/${s.length}</small><b>${cur[0]}</b>${cur[4] ? `<p>${esc(cur[4])}</p>` : ''}<a class="btn pri" href="${href(cur[2], cur[3])}">${L('متابعة', 'Continue')}</a></div>` : `<div class="hn"><small>${L('الخطوات', 'Steps')}</small><b>${L('اكتملت كل الخطوات', 'All steps complete')}</b><a class="btn pri" href="${href('completion', 'archive')}">${L('الأرشفة', 'Archive')}</a></div>`}</section>
+      <div class="kpis">${kpi(L('الأهمية النسبية', 'Materiality'), m.om ? fmt0(m.om) : '—', href('materiality'), m.pm ? `${L('أهمية الأداء', 'Performance')} <bdi>${fmt0(m.pm)}</bdi>` : L('لم تُعتمد', 'Not approved'))}${kpi(L('تحريفات غير مصححة (ربح)', 'Uncorrected (profit)'), fmt0(x.net.profit), href('adjustments'))}${F ? kpi(L('صافي الربح', 'Net profit'), fmt0(F.total('PL').cy), href('fs', 'pl')) : ''}${kpi(L('تغطية المعايير', 'Standards coverage'), `${c.pct}%`, href('coverage'), L(`${c.met} من ${c.need} متطلبًا`, `${c.met} of ${c.need} requirements`))}</div>
+      <div class="home"><div>${card(L('خطوات الارتباط', 'Engagement steps'), `<ol class="steps">${s.map((y, i) => `<li class="${y[1] ? 'done' : i === now ? 'now' : ''}"><a href="${href(y[2], y[3])}"><b>${y[0]}</b>${y[4] ? `<small>${esc(y[4])}</small>` : ''}</a></li>`).join('')}</ol>`, { tools: `<span class="mut">${s.filter(y => y[1]).length}/${s.length}</span>` })}
+      ${card(L('تقدم أوراق العمل', 'Working paper progress'), `<div class="prog">${secs.map(y => `<a href="${href('papers', y.q.id)}"><span>${esc(L(y.q.ar, y.q.en))}</span>${bar(y.g.pct)}<small>${y.g.prepared}/${y.g.total}</small></a>`).join('')}</div>`)}</div>
+      <div>${riskMap()}${card(L('المطلوب مني', 'Assigned to me'), mine.length ? `<ul class="wl">${mine.slice(0, 8).map(paperRow).join('')}</ul>${mine.length > 8 ? `<p class="hint">+${mine.length - 8}</p>` : ''}` : `<p class="hint">${L('لا أوراق مكلف بها. يحدد المدير المكلَّف والاستحقاق من رأس كل ورقة.', 'Nothing assigned to you. The assignee and due date are set at the top of each paper.')}</p>`)}</div></div>`;
   },
 });
 

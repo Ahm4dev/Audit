@@ -14,7 +14,7 @@ const showNum = v => { const n = parseNum(v); return v === '' || v == null || !N
 
 /** o: {label, t:'text'|'n'|'date'|'area', ph, dv(قيمة ظاهرة إن لم يُكتب شيء), hint, wide} */
 export function field(k, o = {}) {
-  const v = G(k, null) ?? o.dv ?? '', a = `data-k="${esc(k)}" aria-label="${esc(o.label || o.al || '')}" placeholder="${esc(o.ph || '')}"${ro()}`;
+  const v = G(k, null) ?? o.dv ?? '', a = `data-k="${esc(k)}" aria-label="${esc(o.label || o.al || '')}" placeholder="${esc(o.ph || '')}"${o.re ? ' data-re' : ''}${ro()}`;
   const el = o.t === 'area' ? `<textarea ${a} rows="${o.rows || 2}">${esc(v)}</textarea>` : `<input ${a} ${o.t === 'n' ? 'data-n inputmode="decimal" dir="ltr"' : ''} type="${o.t === 'date' ? 'date' : 'text'}" value="${esc(o.t === 'n' ? showNum(v) : v)}"${o.list ? ` list="${o.list}"` : ''}>`;
   return o.label ? `<label class="f${o.t === 'area' || o.wide ? ' wide' : ''}"><span>${esc(o.label)}</span>${el}${o.hint ? `<small>${esc(o.hint)}</small>` : ''}</label>` : el;
 }
@@ -103,7 +103,7 @@ act({
 /** kp: بادئة المفتاح، والإجابة في kp.ck.<بصمة> والتعليق في kp.ckc.<بصمة>. sep للقوائم العامة (ck.disc:…). */
 export function checklist(list, keyOf, noteOf) {
   const done = () => list.filter(q => G(keyOf(q), null)).length;
-  return `<div class="cl">${slot('cl:' + keyOf(list[0] || ''), () => `<div class="clh">${L('أُجيب', 'Answered')} ${done()} / ${list.length}</div>`)}${list.map((q, i) => {
+  return `<div class="cl">${slot('cl:' + keyOf(list[0] || ''), () => `<div class="clh">${L('أُجيب', 'Answered')} ${done()}/${list.length}</div>`)}${list.map((q, i) => {
     const k = keyOf(q), v = G(k, ''), n = noteOf(q), has = G(n, '');
     return `<div class="q${v ? ' v' + v : ''}" data-q><span class="qn">${i + 1}</span><p>${esc(T(q))}</p><div class="yn" role="group">${[['Y', L('نعم', 'Yes')], ['N', L('لا', 'No')], ['NA', L('لا ينطبق', 'N/A')]].map(([x, l]) => `<button type="button" data-act="ck.set" data-key="${esc(k)}" data-v="${x}" aria-pressed="${v === x}"${dis()}>${l}</button>`).join('')}</div><textarea data-k="${esc(n)}" rows="1" placeholder="${L('تعليق أو مرجع…', 'Comment or reference…')}"${ro()} class="${has ? '' : 'mt'}">${esc(has)}</textarea></div>`;
   }).join('')}</div>`;

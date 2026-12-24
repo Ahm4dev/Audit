@@ -15,6 +15,7 @@ import { special } from './special.js';
 import { procList } from './programme.js';
 import { inquiryList } from './client.js';
 import { entryRow, findingRow, noteRow } from './records.js';
+import { paperRequirements } from './coverage.js';
 
 export const isaTags = l => (l || []).slice(0, 5).map(x => `<a class="badge" href="#/library/isa">${/^\d/.test(x) ? 'ISA ' : ''}${esc(x)}</a>`).join(' ');
 export const stateBadge = ref => { const s = paperState(ref), x = STATE[s.st]; return badge(L(x[0], x[1]), x[2] || 'quiet') + (s.stale ? ' ' + badge(L('عُدّلت بعد التوقيع', 'Changed after sign-off'), 'bad') : ''); };
@@ -116,11 +117,11 @@ function shared(it) {
   return card(L('الاستنتاج', 'Conclusion'), field(`wp.${ref}.t.cc`, { al: L('الاستنتاج', 'Conclusion'), t: 'area', rows: 3, ph: L('بناءً على العمل المنفذ والأدلة الموثقة، ما استنتاجك؟', 'Based on the work done and evidence documented, what do you conclude?') }), { id: 'conclusion' })
     + card('', fold('rec:' + ref, L('الملاحظات والتسويات', 'Findings and adjustments'), () => `${n ? `<ul class="list">${R.f.map(findingRow).join('')}${R.a.map(entryRow).join('')}</ul>` : `<p class="hint">${L('لا يوجد ما هو مسجل على هذه الورقة.', 'Nothing recorded on this paper.')}</p>`}${readOnly() ? '' : `<div class="row">${btn(L('تسجيل ملاحظة', 'Record finding'), 'f.new', { ic: 'flag', data: { ref }, sm: 1 })}${btn(L('تسجيل تسوية', 'Record adjustment'), 'a.new', { ic: 'edit', data: { ref }, sm: 1 })}</div>`}`, open > 0, n ? badge(n, open ? 'warn' : '') : '')
       + fold('rn:' + ref, L('ملاحظات المراجعة', 'Review notes'), () => `<ul class="list">${R.r.map(noteRow).join('')}</ul>${can('review') ? btn(L('ملاحظة مراجعة', 'Add review note'), 'r.new', { ic: 'eye', data: { ref }, sm: 1 }) : ''}`, R.r.some(x => x.status !== 'Cleared'), R.r.length ? badge(R.r.length, R.r.some(x => x.status !== 'Cleared') ? 'warn' : 'ok') : '')
-      + (qs.length ? fold('iq:' + ref, L('الاستفسارات', 'Inquiries'), () => inquiryList(qs, ref), false, `${qs.filter(q => ['an', 'ok', 'na'].includes(q.st)).length} / ${qs.length}`) : '')
+      + (qs.length ? fold('iq:' + ref, L('الاستفسارات', 'Inquiries'), () => inquiryList(qs, ref), false, `${qs.filter(q => ['an', 'ok', 'na'].includes(q.st)).length}/${qs.length}`) : '')
       + fold('at:' + ref, L('المرفقات', 'Attachments'), () => attachBox(ref), attachments(ref).length > 0 || it.ty?.some(t => t.t === 'ATT'), attCount(ref))
       + fold('lk:' + ref, L('الروابط مع أوراق أخرى', 'Links to other papers'), () => linkBox(ref), false, links(ref).length ? badge(links(ref).length) : '')
       + fold('cm:' + ref, L('التعليقات', 'Comments'), () => commentBox(ref), comments(ref).length > 0, comments(ref).length ? badge(comments(ref).length) : '')
-      + fold('hd:' + ref, L('بيانات الورقة', 'Paper details'), () => `<div class="fgrid">${HEAD.map(h => field(`wp.${ref}.h.${h[0]}`, { label: L(h[1], h[2]), t: 'area', rows: 1 })).join('')}</div>${field(`wp.${ref}.t.rn`, { label: L('ملاحظات المراجِع العامة', 'Reviewer notes'), t: 'area' })}`));
+      + paperRequirements(ref) + fold('hd:' + ref, L('بيانات الورقة', 'Paper details'), () => `<div class="fgrid">${HEAD.map(h => field(`wp.${ref}.h.${h[0]}`, { label: L(h[1], h[2]), t: 'area', rows: 1 })).join('')}</div>${field(`wp.${ref}.t.rn`, { label: L('ملاحظات المراجِع العامة', 'Reviewer notes'), t: 'area' })}`));
 }
 const objective = it => { const p = it.ty?.find(t => t.t === 'L')?.p.split(',').map(r => papers[r.trim()]?.ob).find(Boolean); return it.ob || p || FORMS[it.ty?.find(t => t.t === 'F')?.p]?.obj || (it.area ? `الحصول على أدلة كافية ومناسبة بشأن «${areaBy[it.area].ar}» وفق المخاطر المقيّمة.` : ''); };
 const KIND = { main: ['المخاطر والإجراءات', 'Risks and procedures'], est: ['التقديرات', 'Estimates'], query: ['الاستفسارات', 'Inquiries'], an: ['الإجراءات التحليلية', 'Analytical procedures'], tod: ['العينات واختبار التفاصيل', 'Sampling and details'] };
@@ -167,7 +168,7 @@ act({
 /* ---------- قائمة الأوراق ---------- */
 const flt = { q: '', st: '', who: '', sec: '' };
 const matchPaper = r => { const s = paperState(r); return (!flt.st || (flt.st === 'stale' ? s.stale : flt.st === 'late' ? s.due && !s.reviewed && s.due < today() : s.st === flt.st)) && (!flt.who || s.as === flt.who); };
-export const paperRow = r => { const s = paperState(r), on = isOn(r); return `<li data-q="${esc((dispOf(r) + ' ' + titleOf(r)).toLowerCase())}"><a class="ref" href="${href('paper', r)}">${esc(dispOf(r))}</a><a class="n${on ? '' : ' off'}" href="${href('paper', r)}">${esc(titleOf(r))}</a><div class="m">${s.as ? `<small>${esc(users.nameOf(s.as))}</small>` : ''}${s.due && !s.reviewed ? `<small class="${s.due < today() ? 'badge bad' : ''}">${esc(s.due)}</small>` : ''}${on ? stateBadge(r) : badge(L('لا تنطبق', 'Not applicable')) + (readOnly() ? '' : btn(L('إدراج', 'Include'), 'paper.toggle', { data: { ref: r }, sm: 1 }))}</div></li>`; };
+export const paperRow = r => { const s = paperState(r), on = isOn(r); return `<li class="p-${on ? s.st : 'off'}" data-q="${esc((dispOf(r) + ' ' + titleOf(r)).toLowerCase())}"><a class="ref" href="${href('paper', r)}">${esc(dispOf(r))}</a><a class="n${on ? '' : ' off'}" href="${href('paper', r)}">${esc(titleOf(r))}</a><div class="m">${s.as ? `<small>${esc(users.nameOf(s.as))}</small>` : ''}${s.due && !s.reviewed ? `<small class="${s.due < today() ? 'badge bad' : ''}">${esc(s.due)}</small>` : ''}${on ? stateBadge(r) : badge(L('لا تنطبق', 'Not applicable')) + (readOnly() ? '' : btn(L('إدراج', 'Include'), 'paper.toggle', { data: { ref: r }, sm: 1 }))}</div></li>`; };
 const groupsOf = s => {
   const cus = customPapers().filter(c => (c.sec2 || c.sec) === s.id), gs = s.groups.map(g => ({ ...g, refs: [...g.items, ...areasIn(s, g)] }));
   return [...gs, { id: 'cus', ar: 'أوراق مخصصة', en: 'Custom papers', refs: cus.map(c => c.ref) }].map(g => ({ ...g, refs: g.refs.filter(r => unitOf(r) === r) })).filter(g => g.refs.length);

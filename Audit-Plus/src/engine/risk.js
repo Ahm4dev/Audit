@@ -42,7 +42,10 @@ export function paperApplies(get, ref, flags, ledger) {
   if (ex === false || ex === 0 || ex === '0') return { on: true, why: 'manual' };
   const it = items[ref];
   if (it?.area) return areaApplies(get, it.area, flags, ledger);
+  /* أوراق أُضيفت في الإصدار 4 لا تغيّر حالة ملف أُرشف قبلها */
+  if (it?.v && get('eng.status', '') === 'archived' && !(get('eng.archivedV', 0) >= it.v)) return { on: false, why: 'default' };
   const f = flags.find(x => x[3].some(r => resolveRef(r) === ref));
+  if (f?.[4] === 'opt' && get('eng.app.' + f[0], '') !== 'y') return { on: false, why: 'flag' };
   if (f && get('eng.app.' + f[0], '') === 'n') return { on: false, why: 'flag' };
   return { on: true, why: 'default' };
 }
